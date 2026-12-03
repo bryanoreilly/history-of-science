@@ -1,0 +1,9 @@
+# The Disappearing Spoon
+
+Sam Kean uses the periodic table to tell the history of the elements and the people who studied them. These notes follow the [original edition’s chapter order](https://samkean.com/books/the-disappearing-spoon/table-of-contents/).
+
+## Chapters
+
+- [Chapter 1 — Geography Is Destiny](chapter-1/README.md)
+
+[Back to Learning Paths](../README.md)

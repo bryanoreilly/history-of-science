@@ -10,6 +10,7 @@ TEC-0001 Technology
 MAT-0001 Mathematics
 PLC-0001 Place or institution
 SRC-0001 Source
+ELM-0018 Chemical element (atomic number 18)
 ```
 
 IDs should not be reused after deletion or major reclassification.

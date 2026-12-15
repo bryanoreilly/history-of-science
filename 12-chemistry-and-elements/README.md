@@ -12,12 +12,15 @@ This index grows as entries are researched; it is not a complete periodic table.
 | Atomic number | Symbol | Element | Chemistry in context |
 | --- | --- | --- | --- |
 | 8 | O | [Oxygen](elements/oxygen.md) | [Conservation of mass](../03-discoveries-and-theories/conservation-of-mass.md), [phlogiston theory](../03-discoveries-and-theories/phlogiston-theory.md) |
+| 14 | Si | [Silicon](elements/silicon.md) | Volcanic silicates, chip-grade silicon, and [the planar process](../02-people/jean-hoerni.md) |
 | 18 | Ar | [Argon](elements/argon.md) | [Noble gases](../03-discoveries-and-theories/noble-gases.md), [radiogenic isotopes](../03-discoveries-and-theories/radiogenic-isotopes.md), [fractional distillation](../03-discoveries-and-theories/fractional-distillation.md) |
+| 32 | Ge | [Germanium](elements/germanium.md) | [Periodic prediction](../03-discoveries-and-theories/periodic-table.md), zinc byproducts, and [Kilby’s circuit](../02-people/jack-kilby.md) |
 
 ## Follow the connections
 
 - **How did we know it was there?** Start with [Cavendish's residual gas](../02-people/henry-cavendish.md), then see how [Rayleigh and Ramsay identified argon](../04-experiments/argon-isolation.md).
 - **Where did it come from?** Compare [how argon forms and where it occurs](elements/argon.md#natural-formation-and-occurrence) with [how air-separation plants recover it](../05-technologies/cryogenic-air-separation.md).
+- **How does the same family produce different technologies?** Compare [silicon](elements/silicon.md) and [germanium](elements/germanium.md) in [The Disappearing Spoon, chapter 2](../01-learning-paths/the-disappearing-spoon/chapter-2/README.md).
 - **Where does it fit in the curriculum?** [The New Chemistry](../01-learning-paths/crash-course/18-the-new-chemistry.md) provides earlier historical context; [The Disappearing Spoon, chapter 1](../01-learning-paths/the-disappearing-spoon/chapter-1/README.md) provides periodic-table context. These are companion readings, not sources for the 1894 experiments.
 
 ## Add an element

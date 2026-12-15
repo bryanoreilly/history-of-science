@@ -5,5 +5,6 @@ Sam Kean uses the periodic table to tell the history of the elements and the peo
 ## Chapters
 
 - [Chapter 1 — Geography Is Destiny](chapter-1/README.md)
+- [Chapter 2 — Near Twins and Black Sheep: The Genealogy of Elements](chapter-2/README.md)
 
 [Back to Learning Paths](../README.md)

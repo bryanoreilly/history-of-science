@@ -49,3 +49,15 @@ Use typed relationships instead of generic related-to links.
 ```text
 source-id | relationship | target-id | evidence | source
 ```
+
+## Chapter 3 pilot terms
+
+- `historical-context-for`: Earlier work is useful context for the target. Does not assert that the later researcher knew or used it.
+- `independently-paralleled`: Two parties independently pursued related work. Store once; show from either end. Does not imply priority, mentorship, or influence.
+
+## Calculus and diffusion pilot terms
+
+- `uses-mathematics`: The target supplies a specific mathematical tool used in the source, not necessarily a historical influence.
+- `modeled-by`: The target equation or model makes a prediction about the source under stated conditions.
+- `transported-by-diffusion`: The source species is transported by diffusion in the cited setting.
+- `used-with-material`: The target is the host or working material for the stated application. Name its role in the evidence.

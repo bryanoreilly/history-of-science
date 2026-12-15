@@ -23,7 +23,7 @@ Ge occurs in minerals such as argyrodite (Ag₈GeS₆) and in small amounts in s
 
 ## Historical Discovery and Isolation
 
-In **1886, Freiberg, Saxony (now Germany)**, Clemens Winkler identified germanium in argyrodite from the nearby Himmelsfürst mine. Its observed properties matched Dmitri Mendeleev's predicted *eka-silicon*, an example of the [periodic table](../../03-discoveries-and-theories/periodic-table.md) guiding a testable prediction. [Winkler's 1886 paper](https://doi.org/10.1002/cber.18860190156) · [TU Bergakademie Freiberg](https://tu-freiberg.de/en/university/profile/history/personalities-history-bergakademie).
+In **1886, Freiberg, Saxony (now Germany)**, Clemens Winkler identified germanium in argyrodite from the nearby Himmelsfürst mine. Its observed properties matched [Dmitri Mendeleev's](../../02-people/dmitri-mendeleev.md) predicted *eka-silicon*, an example of the [periodic table](../../03-discoveries-and-theories/periodic-table.md) guiding a testable prediction. [Winkler's 1886 paper](https://doi.org/10.1002/cber.18860190156) · [TU Bergakademie Freiberg](https://tu-freiberg.de/en/university/profile/history/personalities-history-bergakademie).
 
 ## Modern Recovery
 

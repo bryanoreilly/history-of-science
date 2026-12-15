@@ -24,7 +24,7 @@ This area tracks concepts that may become interactive simulations later.
 ## Chemistry
 
 - Gas particles
-- Diffusion
+- [Diffusion](../03-discoveries-and-theories/diffusion.md) · [worked flux example](../06-mathematics/ficks-first-law.md#worked-example)
 
 ## Mathematics
 

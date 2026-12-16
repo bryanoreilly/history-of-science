@@ -14,6 +14,7 @@ This index grows as entries are researched; it is not a complete periodic table.
 | 8 | O | [Oxygen](elements/oxygen.md) | [Conservation of mass](../03-discoveries-and-theories/conservation-of-mass.md), [phlogiston theory](../03-discoveries-and-theories/phlogiston-theory.md) |
 | 14 | Si | [Silicon](elements/silicon.md) | Volcanic silicates, chip-grade silicon, and [the planar process](../02-people/jean-hoerni.md) |
 | 18 | Ar | [Argon](elements/argon.md) | [Noble gases](../03-discoveries-and-theories/noble-gases.md), [radiogenic isotopes](../03-discoveries-and-theories/radiogenic-isotopes.md), [fractional distillation](../03-discoveries-and-theories/fractional-distillation.md) |
+| 26 | Fe | [Iron](elements/iron.md) | [Nucleosynthesis](../03-discoveries-and-theories/nucleosynthesis.md), crustal ores, and steel |
 | 32 | Ge | [Germanium](elements/germanium.md) | [Periodic prediction](../03-discoveries-and-theories/periodic-table.md), zinc byproducts, and [Kilby’s circuit](../02-people/jack-kilby.md) |
 
 ## Follow the connections

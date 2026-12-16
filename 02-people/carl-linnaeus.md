@@ -27,6 +27,7 @@ Carl Linnaeus was a Swedish naturalist whose classification work helped organize
 - 1707: Born.
 - 1735: Publishes the first edition of `Systema Naturae`.
 - 1753: Publishes `Species Plantarum`.
+- 1758: The tenth edition of `Systema Naturae` becomes the standard starting point for most zoological names.
 - 1778: Dies.
 
 ## Major Ideas
@@ -43,3 +44,7 @@ Carl Linnaeus was a Swedish naturalist whose classification work helped organize
 
 - Encyclopaedia Britannica, "Carolus Linnaeus." https://www.britannica.com/biography/Carolus-Linnaeus
 - Crash Course History of Science #16.
+
+- [Episode 19: naming, collecting, and classification](../01-learning-paths/crash-course/19-biology-before-darwin.md).
+- [Linnean Society: the 1753 botanical work](https://www.linnean.org/news/2023/09/06/species-plantarum-at-270).
+- [ICZN: the 1758 zoological starting point](https://code.iczn.org/criteria-of-publication/article-3-starting-point/).

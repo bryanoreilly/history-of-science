@@ -13,6 +13,37 @@ roles:
   - natural philosopher
   - microscopist
 status: stub
+enrichment:
+  wikidata_id: Q336794
+  wikidata_url: https://www.wikidata.org/wiki/Q336794
+  wikipedia_url: https://en.wikipedia.org/wiki/Jan_Swammerdam
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1637-02-12T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1637-02-12'
+    year: 1637
+  birth_display: '1637-02-12'
+  death_claims:
+  - value: +1680-02-17T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1680-02-17'
+    year: 1680
+  death_display: '1680-02-17'
+  birthplaces:
+  - id: Q727
+    name: Amsterdam
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q727#P625
+    latitude: 52.36666666666667
+    longitude: 4.883333333333333
+    precision: 0.016666666666666666
+    maps_url: https://www.google.com/maps?q=52.36666666666667,4.883333333333333
+  media_note: Commonly circulated portrait is identified as a misattribution; no authentic portrait selected.
 ---
 
 # Jan Swammerdam

@@ -14,6 +14,45 @@ roles:
   - mathematician
   - imperial mathematician
 status: developing
+enrichment:
+  wikidata_id: Q8963
+  wikidata_url: https://www.wikidata.org/wiki/Q8963
+  wikipedia_url: https://en.wikipedia.org/wiki/Johannes_Kepler
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1571-12-27T00:00:00Z
+    precision: 11
+    calendar: Q1985786
+    rank: normal
+    display: 1571-12-27 (Julian)
+    year: 1571
+  birth_display: 1571-12-27 (Julian)
+  death_claims:
+  - value: +1630-11-15T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1630-11-15'
+    year: 1630
+  death_display: '1630-11-15'
+  birthplaces:
+  - id: Q505147
+    name: Weil der Stadt
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q505147#P625
+    latitude: 48.750833333333
+    longitude: 8.8705555555556
+    precision: 0.00027777777777778
+    maps_url: https://www.google.com/maps?q=48.750833333333,8.8705555555556
+  media:
+    file: Johannes Kepler by Hans von Aachen.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Johannes_Kepler_by_Hans_von_Aachen.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/8/8b/Johannes_Kepler_by_Hans_von_Aachen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: Hans von Aachen
+    caption: Historical portrait or depiction of Johannes Kepler
+    kind: historical depiction
 ---
 
 # Johannes Kepler

@@ -24,3 +24,5 @@ status: stub
 ## Connections
 
 ## Sources
+
+See [Biography and media enrichment](../_schemas/biography-and-media-enrichment.md) for source evidence and media metadata.

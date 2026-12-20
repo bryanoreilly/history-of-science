@@ -7,6 +7,46 @@ died: 1989
 fields: [solid-state physics]
 roles: [physicist]
 status: developing
+birthplace: "London"
+enrichment:
+  wikidata_id: Q163415
+  wikidata_url: https://www.wikidata.org/wiki/Q163415
+  wikipedia_url: https://en.wikipedia.org/wiki/William_Shockley
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1910-02-13T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1910-02-13'
+    year: 1910
+  birth_display: '1910-02-13'
+  death_claims:
+  - value: +1989-08-12T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1989-08-12'
+    year: 1989
+  death_display: '1989-08-12'
+  birthplaces:
+  - id: Q84
+    name: London
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q84#P625
+    latitude: 51.507222222222
+    longitude: -0.1275
+    precision: 0.00027777777777778
+    maps_url: https://www.google.com/maps?q=51.507222222222,-0.1275
+  media:
+    file: William Shockley, Stanford University.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:William_Shockley,_Stanford_University.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/f/f8/William_Shockley%2C_Stanford_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: CC BY 3.0
+    license_url: https://creativecommons.org/licenses/by/3.0
+    credit: Chuck Painter / Stanford News Service
+    caption: Historical portrait or depiction of William Shockley
+    kind: historical depiction
 ---
 
 # William Shockley

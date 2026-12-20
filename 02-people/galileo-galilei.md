@@ -14,6 +14,45 @@ roles:
   - mathematician
   - natural philosopher
 status: developing
+enrichment:
+  wikidata_id: Q307
+  wikidata_url: https://www.wikidata.org/wiki/Q307
+  wikipedia_url: https://en.wikipedia.org/wiki/Galileo_Galilei
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1564-02-15T00:00:00Z
+    precision: 11
+    calendar: Q1985786
+    rank: normal
+    display: 1564-02-15 (Julian)
+    year: 1564
+  birth_display: 1564-02-15 (Julian)
+  death_claims:
+  - value: +1642-01-08T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1642-01-08'
+    year: 1642
+  death_display: '1642-01-08'
+  birthplaces:
+  - id: Q13375
+    name: Pisa
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q13375#P625
+    latitude: 43.716666666667
+    longitude: 10.4
+    precision: 0.016666666666667
+    maps_url: https://www.google.com/maps?q=43.716666666667,10.4
+  media:
+    file: Galileo.arp.300pix.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Galileo.arp.300pix.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Galileo.arp.300pix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: Justus Sustermans
+    caption: Historical portrait or depiction of Galileo Galilei
+    kind: historical depiction
 ---
 
 # Galileo Galilei

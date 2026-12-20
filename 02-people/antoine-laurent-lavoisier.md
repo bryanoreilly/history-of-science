@@ -7,6 +7,67 @@ died: 1794
 fields: [chemistry]
 roles: [chemist]
 status: developing
+enrichment:
+  wikidata_id: Q39607
+  wikidata_url: https://www.wikidata.org/wiki/Q39607
+  wikipedia_url: https://en.wikipedia.org/wiki/Antoine_Lavoisier
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1743-08-26T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: Approx. 1743-08-26
+    year: 1743
+    qualifiers:
+      P1480:
+      - entity-type: item
+        numeric-id: 26877139
+        id: Q26877139
+  birth_display: Approx. 1743-08-26
+  death_claims:
+  - value: +1794-05-08T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: Approx. 1794-05-08
+    year: 1794
+    qualifiers:
+      P1480:
+      - entity-type: item
+        numeric-id: 26877139
+        id: Q26877139
+  death_display: Approx. 1794-05-08
+  birthplaces:
+  - id: Q90
+    name: Paris
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q90#P625
+    latitude: 48.85666666666667
+    longitude: 2.352222222222222
+    precision: 0.0002777777777777778
+    maps_url: https://www.google.com/maps?q=48.85666666666667,2.352222222222222
+  - id: Q213883
+    name: Villers-Cotterêts
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q213883#P625
+    latitude: 49.253055555556
+    longitude: 3.0902777777778
+    precision: 0.00027777777777778
+    maps_url: https://www.google.com/maps?q=49.253055555556,3.0902777777778
+  review_flags:
+  - Paris is supported by Encyclopaedia Britannica (1911); alternative Wikidata birthplace is retained for review.
+  media:
+    file: David - Portrait of Monsieur Lavoisier (cropped).jpg
+    source_url: https://commons.wikimedia.org/wiki/File:David_-_Portrait_of_Monsieur_Lavoisier_(cropped).jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/8/85/David_-_Portrait_of_Monsieur_Lavoisier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: Jacques-Louis David
+    caption: Historical portrait or depiction of Antoine-Laurent Lavoisier
+    kind: historical depiction
+  additional_sources:
+  - https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lavoisier%2C_Antoine_Laurent
 ---
 
 # Antoine-Laurent Lavoisier

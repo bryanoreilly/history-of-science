@@ -8,6 +8,46 @@ died: 1995
 fields: [geochemistry, isotope geochemistry]
 roles: [geochemist]
 status: developing
+birthplace: "Mitchellville"
+enrichment:
+  wikidata_id: Q289502
+  wikidata_url: https://www.wikidata.org/wiki/Q289502
+  wikipedia_url: https://en.wikipedia.org/wiki/Clair_Patterson
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1922-06-02T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1922-06-02'
+    year: 1922
+  birth_display: '1922-06-02'
+  death_claims:
+  - value: +1995-12-05T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1995-12-05'
+    year: 1995
+  death_display: '1995-12-05'
+  birthplaces:
+  - id: Q1914731
+    name: Mitchellville
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q1914731#P625
+    latitude: 41.667222222222
+    longitude: -93.360277777778
+    precision: 0.00027777777777778
+    maps_url: https://www.google.com/maps?q=41.667222222222,-93.360277777778
+  media:
+    file: Clair-patterson.jpg-e1660456364696.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Clair-patterson.jpg-e1660456364696.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/3/30/Clair-patterson.jpg-e1660456364696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: Unknown authorUnknown author
+    caption: Historical portrait or depiction of Clair Cameron Patterson
+    kind: historical depiction
 ---
 
 # Clair Patterson

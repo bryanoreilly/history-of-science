@@ -7,6 +7,38 @@ died: 2021
 fields: [solid-state physics]
 roles: [physicist]
 status: developing
+birthplace: "Butler"
+enrichment:
+  wikidata_id: Q1470145
+  wikidata_url: https://www.wikidata.org/wiki/Q1470145
+  wikipedia_url: https://en.wikipedia.org/wiki/Jay_Last
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1929-10-18T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1929-10-18'
+    year: 1929
+  birth_display: '1929-10-18'
+  death_claims:
+  - value: +2021-11-11T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '2021-11-11'
+    year: 2021
+  death_display: '2021-11-11'
+  birthplaces:
+  - id: Q1017948
+    name: Butler
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q1017948#P625
+    latitude: 40.861111111111114
+    longitude: -79.89527777777778
+    precision: 0.0002777777777777778
+    maps_url: https://www.google.com/maps?q=40.861111111111114,-79.89527777777778
+  media_note: No adequately sourced openly licensed portrait selected.
 ---
 
 # Jay Last

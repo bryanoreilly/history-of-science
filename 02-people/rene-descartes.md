@@ -14,6 +14,67 @@ roles:
   - mathematician
   - natural philosopher
 status: developing
+enrichment:
+  wikidata_id: Q9191
+  wikidata_url: https://www.wikidata.org/wiki/Q9191
+  wikipedia_url: https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1596-03-31T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: preferred
+    display: Approx. 1596-03-31
+    year: 1596
+    qualifiers:
+      P1480:
+      - entity-type: item
+        numeric-id: 26877139
+        id: Q26877139
+  - value: +1596-00-00T00:00:00Z
+    precision: 9
+    calendar: Q1985727
+    rank: normal
+    display: '1596'
+    year: 1596
+  birth_display: Approx. 1596-03-31
+  death_claims:
+  - value: +1650-02-11T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: preferred
+    display: Approx. 1650-02-11
+    year: 1650
+    qualifiers:
+      P1480:
+      - entity-type: item
+        numeric-id: 26877139
+        id: Q26877139
+  - value: +1650-00-00T00:00:00Z
+    precision: 9
+    calendar: Q1985727
+    rank: normal
+    display: '1650'
+    year: 1650
+  death_display: Approx. 1650-02-11
+  birthplaces:
+  - id: Q320299
+    name: Descartes
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q320299#P625
+    latitude: 46.973611111111
+    longitude: 0.69777777777778
+    precision: 0.00027777777777778
+    maps_url: https://www.google.com/maps?q=46.973611111111,0.69777777777778
+  media:
+    file: Frans Hals - Portret van René Descartes.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/7/73/Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: After Frans Hals
+    caption: Historical portrait or depiction of Rene Descartes
+    kind: historical depiction
 ---
 
 # Rene Descartes

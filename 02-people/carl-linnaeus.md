@@ -14,6 +14,68 @@ roles:
   - botanist
   - taxonomist
 status: developing
+enrichment:
+  wikidata_id: Q1043
+  wikidata_url: https://www.wikidata.org/wiki/Q1043
+  wikipedia_url: https://en.wikipedia.org/wiki/Carl_Linnaeus
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1707-05-23T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1707-05-23'
+    year: 1707
+  - value: +1707-05-12T00:00:00Z
+    precision: 11
+    calendar: Q1985786
+    rank: normal
+    display: 1707-05-12 (Julian)
+    year: 1707
+  birth_display: 1707-05-23 / 1707-05-12 (Julian)
+  death_claims:
+  - value: +1778-01-10T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1778-01-10'
+    year: 1778
+  - value: +1777-12-30T00:00:00Z
+    precision: 11
+    calendar: Q1985786
+    rank: normal
+    display: 1777-12-30 (Julian)
+    year: 1777
+  death_display: 1778-01-10 / 1777-12-30 (Julian)
+  birthplaces:
+  - id: Q927776
+    name: Råshult
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q927776#P625
+    latitude: 56.618
+    longitude: 14.202
+    precision: 2.777777777777778e-05
+    maps_url: https://www.google.com/maps?q=56.618,14.202
+  - id: Q10678401
+    name: Unresolved place label (Q10678401)
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q10678401#P625
+    latitude: 56.617097222222
+    longitude: 14.181972222222
+    precision: 2.7777777777778e-06
+    maps_url: https://www.google.com/maps?q=56.617097222222,14.181972222222
+  review_flags:
+  - Multiple birthplace claims; inspect candidate map locations.
+  - Multiple life-date years reported; preserve source evidence and review.
+  media:
+    file: Carl von Linné.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Carl_von_Linn%C3%A9.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/6/68/Carl_von_Linn%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: Alexander Roslin
+    caption: Historical portrait or depiction of Carl Linnaeus
+    kind: historical depiction
 ---
 
 # Carl Linnaeus

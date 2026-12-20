@@ -8,6 +8,20 @@ group: 16
 period: 2
 classification: nonmetal
 status: developing
+enrichment:
+  wikidata_id: Q629
+  wikidata_url: https://www.wikidata.org/wiki/Q629
+  wikipedia_url: https://en.wikipedia.org/wiki/Oxygen
+  retrieved: '2026-12-20'
+  media:
+    file: Liquid oxygen in a beaker 4.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_beaker_4.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/c/c3/Liquid_oxygen_in_a_beaker_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: U.S. Air Force/Staff Sgt. Jim Araos
+    caption: Liquid oxygen in a beaker
+    kind: specimen
 ---
 
 # Oxygen

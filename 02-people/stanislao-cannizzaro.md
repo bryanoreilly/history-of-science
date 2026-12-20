@@ -7,6 +7,46 @@ died: 1910
 fields: [chemistry]
 roles: [chemist]
 status: developing
+birthplace: "Palermo"
+enrichment:
+  wikidata_id: Q128759
+  wikidata_url: https://www.wikidata.org/wiki/Q128759
+  wikipedia_url: https://en.wikipedia.org/wiki/Stanislao_Cannizzaro
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1826-07-13T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1826-07-13'
+    year: 1826
+  birth_display: '1826-07-13'
+  death_claims:
+  - value: +1910-05-10T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1910-05-10'
+    year: 1910
+  death_display: '1910-05-10'
+  birthplaces:
+  - id: Q2656
+    name: Palermo
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q2656#P625
+    latitude: 38.115658055555556
+    longitude: 13.361261944444445
+    precision: 2.7777777777777776e-07
+    maps_url: https://www.google.com/maps?q=38.115658055555556,13.361261944444445
+  media:
+    file: Stanislao Cannizzaro 01 (cropped).jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Stanislao_Cannizzaro_01_(cropped).jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/e/e6/Stanislao_Cannizzaro_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: unknown. Scanned, image processed and uploaded by Kuebi = Armin Kübelbeck
+    caption: Historical portrait or depiction of Stanislao Cannizzaro
+    kind: historical depiction
 ---
 
 # Stanislao Cannizzaro

@@ -9,6 +9,20 @@ period: 3
 classification: noble gas
 discovery_year: 1894
 status: developing
+enrichment:
+  wikidata_id: Q696
+  wikidata_url: https://www.wikidata.org/wiki/Q696
+  wikipedia_url: https://en.wikipedia.org/wiki/Argon
+  retrieved: '2026-12-20'
+  media:
+    file: ArTube.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:ArTube.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/2/2f/ArTube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: CC BY-SA 2.5
+    license_url: https://creativecommons.org/licenses/by-sa/2.5
+    credit: User:Pslawinski
+    caption: Argon discharge tube — energized gas, not a pure solid specimen
+    kind: specimen
 ---
 
 # Argon

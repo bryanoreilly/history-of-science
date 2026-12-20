@@ -9,6 +9,20 @@ period: 4
 classification: metalloid
 discovery_year: 1886
 status: developing
+enrichment:
+  wikidata_id: Q867
+  wikidata_url: https://www.wikidata.org/wiki/Q867
+  wikipedia_url: https://en.wikipedia.org/wiki/Germanium
+  retrieved: '2026-12-20'
+  media:
+    file: Germanium element.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Germanium_element.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/4/46/Germanium_element.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: CC BY-SA 3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0
+    credit: W. Oelen
+    caption: Elemental germanium specimen
+    kind: specimen
 ---
 
 # Germanium

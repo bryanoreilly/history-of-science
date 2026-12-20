@@ -7,6 +7,38 @@ died: 1997
 fields: [solid-state physics]
 roles: [physicist]
 status: developing
+birthplace: "Geneva"
+enrichment:
+  wikidata_id: Q952816
+  wikidata_url: https://www.wikidata.org/wiki/Q952816
+  wikipedia_url: https://en.wikipedia.org/wiki/Jean_Hoerni
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1924-09-26T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1924-09-26'
+    year: 1924
+  birth_display: '1924-09-26'
+  death_claims:
+  - value: +1997-01-12T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1997-01-12'
+    year: 1997
+  death_display: '1997-01-12'
+  birthplaces:
+  - id: Q71
+    name: Geneva
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q71#P625
+    latitude: 46.2
+    longitude: 6.15
+    precision: 0.016666666666667
+    maps_url: https://www.google.com/maps?q=46.2,6.15
+  media_note: No adequately sourced openly licensed portrait selected.
 ---
 
 # Jean Hoerni

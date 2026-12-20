@@ -8,6 +8,46 @@ died: 1895
 fields: [chemistry]
 roles: [chemist]
 status: developing
+birthplace: "Varel"
+enrichment:
+  wikidata_id: Q77073
+  wikidata_url: https://www.wikidata.org/wiki/Q77073
+  wikipedia_url: https://en.wikipedia.org/wiki/Lothar_Meyer
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1830-08-19T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1830-08-19'
+    year: 1830
+  birth_display: '1830-08-19'
+  death_claims:
+  - value: +1895-04-11T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1895-04-11'
+    year: 1895
+  death_display: '1895-04-11'
+  birthplaces:
+  - id: Q496056
+    name: Varel
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q496056#P625
+    latitude: 53.396944444444
+    longitude: 8.1361111111111
+    precision: 0.00027777777777778
+    maps_url: https://www.google.com/maps?q=53.396944444444,8.1361111111111
+  media:
+    file: Lothar Meyer 1883.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Lothar_Meyer_1883.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/6/60/Lothar_Meyer_1883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: Wilhelm Hornung
+    caption: Historical portrait or depiction of Julius Lothar Meyer
+    kind: historical depiction
 ---
 
 # Julius Lothar Meyer

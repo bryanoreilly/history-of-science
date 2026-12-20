@@ -8,6 +8,20 @@ group: 8
 period: 4
 classification: transition metal
 status: developing
+enrichment:
+  wikidata_id: Q677
+  wikidata_url: https://www.wikidata.org/wiki/Q677
+  wikipedia_url: https://en.wikipedia.org/wiki/Iron
+  retrieved: '2026-12-20'
+  media:
+    file: Iron electrolytic and 1cm3 cube.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Iron_electrolytic_and_1cm3_cube.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/a/ad/Iron_electrolytic_and_1cm3_cube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: FAL
+    license_url: http://artlibre.org/licence/lal/en
+    credit: Alchemist-hp (talk) (www.pse-mendelejew.de)
+    caption: Electrolytic iron and iron cube
+    kind: specimen
 ---
 
 # Iron

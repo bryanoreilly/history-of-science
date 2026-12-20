@@ -8,6 +8,66 @@ died: 1907
 fields: [chemistry, metrology]
 roles: [chemist, professor]
 status: developing
+birthplace: "Tobolsk"
+enrichment:
+  wikidata_id: Q9106
+  wikidata_url: https://www.wikidata.org/wiki/Q9106
+  wikipedia_url: https://en.wikipedia.org/wiki/Dmitri_Mendeleev
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1834-01-27T00:00:00Z
+    precision: 11
+    calendar: Q1985786
+    rank: preferred
+    display: 1834-01-27 (Julian)
+    year: 1834
+  - value: +1834-00-00T00:00:00Z
+    precision: 9
+    calendar: Q1985727
+    rank: normal
+    display: '1834'
+    year: 1834
+  - value: +1834-02-08T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1834-02-08'
+    year: 1834
+  birth_display: 1834-02-08 (Gregorian) / 1834-01-27 (Julian)
+  death_claims:
+  - value: +1907-01-20T00:00:00Z
+    precision: 11
+    calendar: Q1985786
+    rank: preferred
+    display: 1907-01-20 (Julian)
+    year: 1907
+  - value: +1907-02-02T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1907-02-02'
+    year: 1907
+  death_display: 1907-02-02 (Gregorian) / 1907-01-20 (Julian)
+  birthplaces:
+  - id: Q168782
+    name: Tobolsk
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q168782#P625
+    latitude: 58.195277777778
+    longitude: 68.258055555556
+    precision: 0.00027777777777778
+    maps_url: https://www.google.com/maps?q=58.195277777778,68.258055555556
+  media:
+    file: Dmitri Mendeleev.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/a/af/Dmitri_Mendeleev.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: 'Original:  Unknown authorUnknown author
+
+      Upload:  Germansociety2014'
+    caption: Historical portrait or depiction of Dmitri Ivanovich Mendeleev
+    kind: historical depiction
 ---
 
 # Dmitri Mendeleev

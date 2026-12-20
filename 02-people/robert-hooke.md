@@ -14,6 +14,56 @@ roles:
   - microscopist
   - curator of experiments
 status: developing
+enrichment:
+  wikidata_id: Q46830
+  wikidata_url: https://www.wikidata.org/wiki/Q46830
+  wikipedia_url: https://en.wikipedia.org/wiki/Robert_Hooke
+  retrieved: '2026-12-20'
+  birth_claims:
+  - value: +1635-07-18T00:00:00Z
+    precision: 11
+    calendar: Q1985786
+    rank: preferred
+    display: 1635-07-18 (Julian)
+    year: 1635
+    qualifiers: {}
+  - value: +1635-07-28T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1635-07-28'
+    year: 1635
+  - value: +1635-00-00T00:00:00Z
+    precision: 9
+    calendar: Q1985727
+    rank: normal
+    display: '1635'
+    year: 1635
+  birth_display: 1635-07-18 (Julian)
+  death_claims:
+  - value: +1703-03-03T00:00:00Z
+    precision: 11
+    calendar: Q1985786
+    rank: preferred
+    display: 1703-03-03 (Julian)
+    year: 1703
+  - value: +1703-03-14T00:00:00Z
+    precision: 11
+    calendar: Q1985727
+    rank: normal
+    display: '1703-03-14'
+    year: 1703
+  death_display: 1703-03-03 (Julian)
+  birthplaces:
+  - id: Q2428909
+    name: Freshwater
+    rank: normal
+    source: https://www.wikidata.org/wiki/Q2428909#P625
+    latitude: 50.682566666667
+    longitude: -1.5248833333333
+    precision: 0.00027777777777778
+    maps_url: https://www.google.com/maps?q=50.682566666667,-1.5248833333333
+  media_note: No securely established lifetime portrait selected; alleged likeness is disputed.
 ---
 
 # Robert Hooke

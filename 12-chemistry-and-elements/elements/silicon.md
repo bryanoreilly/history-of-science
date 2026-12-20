@@ -9,6 +9,20 @@ period: 3
 classification: metalloid
 discovery_year: 1824
 status: developing
+enrichment:
+  wikidata_id: Q670
+  wikidata_url: https://www.wikidata.org/wiki/Q670
+  wikipedia_url: https://en.wikipedia.org/wiki/Silicon
+  retrieved: '2026-12-20'
+  media:
+    file: SiliconCroda.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:SiliconCroda.jpg
+    original_url: https://upload.wikimedia.org/wikipedia/commons/e/e9/SiliconCroda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+    license: Public domain
+    license_url: ''
+    credit: Enricoros at English Wikipedia
+    caption: Elemental silicon specimen
+    kind: specimen
 ---
 
 # Silicon

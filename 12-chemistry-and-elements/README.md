@@ -14,6 +14,7 @@ This index grows as entries are researched; it is not a complete periodic table.
 
 | Atomic number | Symbol | Element | Chemistry in context |
 | --- | --- | --- | --- |
+| 1 | H | [Hydrogen](elements/hydrogen.md) | [Stellar fusion](../03-discoveries-and-theories/nucleosynthesis.md), water, and isotopes |
 | 2 | He | [Helium](elements/helium.md) | [Noble gases](../03-discoveries-and-theories/noble-gases.md), [superfluidity](../03-discoveries-and-theories/superfluidity.md) |
 | 8 | O | [Oxygen](elements/oxygen.md) | [Conservation of mass](../03-discoveries-and-theories/conservation-of-mass.md), [phlogiston theory](../03-discoveries-and-theories/phlogiston-theory.md) |
 | 14 | Si | [Silicon](elements/silicon.md) | Volcanic silicates, chip-grade silicon, and [the planar process](../02-people/jean-hoerni.md) |

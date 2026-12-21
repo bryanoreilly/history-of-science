@@ -8,3 +8,7 @@ Cities, regions, expedition sites, observatories, publication locations, and oth
 - [Leiden](leiden.md) — historical laboratory context.
 - [Nottingham](nottingham.md) — modern demonstration context.
 - [Royal Society Mond Laboratory, Cambridge](mond-laboratory-cambridge.md) — Allen and Misener’s publication affiliation.
+
+## Spectroscopy
+
+- [Guntur](guntur.md) — Janssen’s 1868 solar eclipse observations.

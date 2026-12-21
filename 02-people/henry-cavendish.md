@@ -58,6 +58,8 @@ did not remove, not a demonstrated identification of argon.
 
 ## Connections
 
+- [Hydrogen and the 1766 inflammable-air experiments](../12-chemistry-and-elements/elements/hydrogen.md#discovery-and-isolation).
+
 - `published` → [Experiments on Air (Royal Society manuscript)](https://makingscience.royalsociety.org/items/l-and-p_8_151/paper-experiments-on-air-by-henry-cavendish).
 - `connected-to` → [Isolation of argon](../04-experiments/argon-isolation.md), where the residue became a historical clue.
 

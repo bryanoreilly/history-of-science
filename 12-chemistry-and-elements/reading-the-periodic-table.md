@@ -17,7 +17,7 @@ The modern table counts up by **atomic number**, the number of protons in an ato
 
 An **orbital** describes where an electron is likely to be found, not a path it follows. One orbital can hold up to two electrons. The s, p, d, and f subshells contain 1, 3, 5, and 7 orbitals respectively, which accounts for the familiar block widths of 2, 6, 10, and 14. The two rows commonly drawn underneath are the lanthanide and actinide series from periods 6 and 7; drawing them below keeps the table compact. Electron filling has exceptions, so this is a way to read the pattern, not a rule for predicting every configuration. [OpenStax §6.4](https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations) · [IUPAC periodic table](https://iupac.org/what-we-do/periodic-table-of-elements/)
 
-**Try it with the first row.** A neutral [hydrogen atom](https://periodic-table.rsc.org/element/1/hydrogen) has one electron in its 1s orbital. Neutral [helium](elements/helium.md) has two, filling its first shell. Helium sits with the noble gases because its outer shell is full, even though its configuration is 1s², not a p-subshell configuration. Hydrogen is drawn above Group 1 but is not an alkali metal. [RSC: Helium](https://periodic-table.rsc.org/element/2/helium)
+**Try it with the first row.** A neutral [hydrogen atom](elements/hydrogen.md) has one electron in its 1s orbital. Neutral [helium](elements/helium.md) has two, filling its first shell. Helium sits with the noble gases because its outer shell is full, even though its configuration is 1s², not a p-subshell configuration. Hydrogen is drawn above Group 1 but is not an alkali metal. [RSC: Helium](https://periodic-table.rsc.org/element/2/helium)
 
 ## Atomic weight
 

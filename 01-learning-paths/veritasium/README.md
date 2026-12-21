@@ -7,6 +7,7 @@ A source-guided learning path through science and engineering videos. Link to ca
 | Video | Published | Editorial status |
 | --- | --- | --- |
 | [Stealth is so much weirder than I thought...](#stealth-is-so-much-weirder-than-i-thought) | 2026-12-07 | Developing — sources located; full review pending |
+| [Quantum physics with liquid helium](quantum-physics-liquid-helium.md) | 2026-11-04 | Developing — transcript sources and linked study notes |
 
 ## Stealth is so much weirder than I thought
 

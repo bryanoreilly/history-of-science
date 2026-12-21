@@ -30,7 +30,7 @@ _templates/                  Markdown templates for new records
 _schemas/                    Repository conventions and lightweight schemas
 ```
 
-Start at [Chemistry & Elements](12-chemistry-and-elements/README.md) to follow an element across people, concepts, experiments, technologies, and sources.
+Start at [Chemistry & Elements](12-chemistry-and-elements/README.md) to learn how to read the periodic table or browse individual element profiles.
 
 ## Working Rule
 

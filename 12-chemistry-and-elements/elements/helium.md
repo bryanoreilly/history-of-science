@@ -30,6 +30,8 @@ Helium-4 is the common stable isotope; helium-3 is also stable and exhibits diff
 
 ## Connections and sources
 
+- [Reading the periodic table: Why helium sits with the noble gases](../reading-the-periodic-table.md#why-the-table-has-this-shape).
+
 - [Royal Society of Chemistry element data](https://periodic-table.rsc.org/element/2/Helium).
 - [Superfluidity](../../03-discoveries-and-theories/superfluidity.md).
 - [Historical study](../../09-research-and-sources/primary-sources/quest-for-absolute-zero.md).

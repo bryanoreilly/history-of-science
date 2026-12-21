@@ -18,3 +18,4 @@ Bibliography, source records, research questions, and evidence notes.
 ## Chemistry reading
 
 - [Theodore Gray: The Elements](books/the-elements-theodore-gray.md)
+- [Henry Cavendish: Three Papers on Factitious Air (1766)](primary-sources/cavendish-factitious-air-1766.md)

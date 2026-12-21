@@ -28,6 +28,10 @@ A hypothetical flat layer is **0.010 m** thick, with concentration **2.0 mol/m³
 - The diffusive flux is `−(2.0 × 10⁻⁹)(−150) = +3.0 × 10⁻⁷ mol/(m²·s)`: to the right.
 - **Try it:** Double the layer thickness and hold the boundary concentrations and diffusivity fixed. With the linear profile assumption, the flux halves. It does not mean all diffusion processes simply take twice as long.
 
+## Next step: changing concentration
+
+Use [Fick's second law](ficks-second-law.md) when the concentration profile itself changes with time. The first law gives flux; local conservation of material gives the time evolution.
+
 ## Connections
 
 - [Diffusion](../03-discoveries-and-theories/diffusion.md): the physical process this equation models.

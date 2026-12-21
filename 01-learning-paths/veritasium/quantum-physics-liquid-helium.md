@@ -5,6 +5,7 @@ source: Veritasium
 sequence: 1
 title: "I finally saw quantum physics with my own eyes... (It's spookier than I expected)"
 video_id: KfODG5REyss
+published: 2026-11-04
 status: developing
 ---
 

@@ -10,3 +10,7 @@ Bibliography, source records, research questions, and evidence notes.
 - [Allen and Misener (1938)](primary-sources/allen-misener-helium-1938.md)
 - [Quest for absolute zero](primary-sources/quest-for-absolute-zero.md)
 - [Onnes: The Liquefaction of Helium (1908)](primary-sources/onnes-liquefaction-helium-1908.md)
+
+## Aviation and sensing
+
+- [Veritasium: F-117 episode and reference sources](primary-sources/veritasium-f-117.md)

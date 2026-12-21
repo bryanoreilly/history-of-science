@@ -18,3 +18,5 @@ status: developing
 ## Connections
 
 - [Veritasium learning entry](../../01-learning-paths/veritasium/quantum-physics-liquid-helium.md)
+
+The third-party transcript’s [9:27 monazite segment](https://www.youtube.com/watch?v=KfODG5REyss&t=567s) was checked on 2026-12-21 against [Onnes’s 1908 report, printed p. 170](onnes-liquefaction-helium-1908.md). This confirms the material and sourcing account, not the whole caption track.

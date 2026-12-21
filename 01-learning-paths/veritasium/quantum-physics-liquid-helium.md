@@ -22,12 +22,13 @@ status: developing
 
 Cooling matter changes which physical effects can be observed. Helium is useful because it remains liquid at unusually low temperatures and helium-4 exhibits superfluidity below about 2.17 K at saturated vapor pressure. A superfluid is not simply a colder ordinary liquid: collective quantum behavior becomes observable at the macroscopic scale. Superconductivity concerns electrical transport, whereas superfluidity concerns fluid behavior. Bose–Einstein condensation is related but an interacting liquid is not identical to an ideal Bose gas.
 
-## Video navigation (creator chapter starts, not transcript quotations)
+## Video navigation (creator chapter starts unless otherwise noted)
 
 | Time | Study topic |
 | --- | --- |
 | [1:59](https://www.youtube.com/watch?v=KfODG5REyss&t=119s) | Race to approach absolute zero |
 | [6:33](https://www.youtube.com/watch?v=KfODG5REyss&t=393s) | Liquefaction of helium |
+| [9:27](https://www.youtube.com/watch?v=KfODG5REyss&t=567s) | Monazite sand as a helium source (third-party transcript cue) |
 | [15:04](https://www.youtube.com/watch?v=KfODG5REyss&t=904s) | First liquid helium |
 | [19:08](https://www.youtube.com/watch?v=KfODG5REyss&t=1148s) | Solid helium |
 | [21:42](https://www.youtube.com/watch?v=KfODG5REyss&t=1302s) | Superconductivity |
@@ -37,6 +38,10 @@ Cooling matter changes which physical effects can be observed. Helium is useful 
 | [46:20](https://www.youtube.com/watch?v=KfODG5REyss&t=2780s) | Fountain effect |
 | [47:46](https://www.youtube.com/watch?v=KfODG5REyss&t=2866s) | Phonons |
 | [58:32](https://www.youtube.com/watch?v=KfODG5REyss&t=3512s) | Helium solidification |
+
+## Where the helium came from
+
+Onnes needed enough pure helium before he could cool it to a liquid. His brother Onno’s commercial office helped him obtain monazite sand. Helium had already formed by radioactive decay and was trapped within the mineral; cooling the recovered gas changed its phase, not its identity. [Onnes’s 1908 report, p. 170](../../09-research-and-sources/primary-sources/onnes-liquefaction-helium-1908.md) corroborates the story at [9:27](https://www.youtube.com/watch?v=KfODG5REyss&t=567s).
 
 ## Historical sequence and people
 
@@ -49,7 +54,7 @@ Cooling matter changes which physical effects can be observed. Helium is useful 
 
 - [Leiden, Netherlands](../../08-places-and-maps/places/leiden.md) — historic low-temperature laboratory and museum context.
 - [Nottingham, UK](../../08-places-and-maps/places/nottingham.md) — contemporary demonstration/research context credited by the video, not a historical discovery site.
-- Cambridge's Mond Laboratory appears in the Allen–Misener publication affiliation; precise site map remains pending.
+- [Royal Society Mond Laboratory, Cambridge](../../08-places-and-maps/places/mond-laboratory-cambridge.md) — Allen and Misener’s 1938 affiliation; building pin, not the exact room.
 
 ## Learn first and potential connections
 
@@ -70,4 +75,4 @@ Cooling matter changes which physical effects can be observed. Helium is useful 
 
 ## Research queue
 
-Develop sourced canonical biographies for Onnes, Kapitsa, Allen, Misener and Landau, and entries for superconductivity, Bose–Einstein condensation, phonons and cryogenics. Verify precise historical laboratory coordinates before adding site-level pins. See [typed connection pilot](../../07-connections/concept-trees/liquid-helium.md).
+Develop sourced canonical biographies for Onnes, Kapitsa, Allen, Misener and Landau, and entries for superconductivity, Bose–Einstein condensation, phonons and cryogenics. Keep unverified historical rooms and other sites separate from the documented building and commemorative-marker pins. See [typed connection pilot](../../07-connections/concept-trees/liquid-helium.md).

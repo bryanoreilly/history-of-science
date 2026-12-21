@@ -13,7 +13,7 @@ A source-guided learning path through science and engineering videos. Link to ca
 ### Sources
 
 - [Original Veritasium video](https://www.youtube.com/watch?v=A_5xGnBny0k), published 2026-12-07.
-- [Timestamped English transcript](https://aivideotranscript.com/video/stealth-is-so-much-weirder-than-i-thought-A_5xGnBny0k) — third-party caption transcript, approximately 37 minutes; wording and completeness have not been checked against the official captions.
+- [AI Video Transcript — timestamped English transcript](https://aivideotranscript.com/video/stealth-is-so-much-weirder-than-i-thought-A_5xGnBny0k) — transcript reference provider: AI Video Transcript; listed as derived from the video's captions, added 2026-12-08, duration 37:27. Retrieved 2026-12-20. Caption accuracy and completeness have not been independently verified.
 - [YouTube transcript viewer instructions](https://support.google.com/youtube/answer/15930243) — use the original video captions when available.
 - [Ruhr University Bochum: Veritasium visit](https://etit.ruhr-uni-bochum.de/en/news/details/science-channel-veritasium-visits-our-faculty/) — institutional confirmation of the filmed research visit.
 
@@ -22,6 +22,20 @@ The transcript is linked, not reproduced: no redistribution license has been ver
 ### Original study overview
 
 The video uses the history of stealth aircraft as a case study in the interaction between physics, technological development and aircraft engineering. Its description covers radar sensing, experimental measurement, materials and flight stability. Ruhr University Bochum confirms that its researchers assisted the video team with demonstrations. The learning connections below are an introductory study plan, not a transcript or a claim that every topic appeared in the episode.
+
+### Historical geography: Lockheed Skunk Works
+
+These map links use approximate city-level coordinates for historical context, not verified building footprints or present-day facility entrances.
+
+| Place | Date and historical association | Map and evidence |
+| --- | --- | --- |
+| Burbank, California, USA | Original Skunk Works location associated with F-117 development and the 1978 production contract. Burbank's municipal environmental history identifies the former B-6 plant as the principal historical Skunk Works development site from 1945 through 1992. | [Google Maps: Burbank](https://www.google.com/maps?q=34.18028,-118.32833) • [City coordinate reference](https://en.wikipedia.org/wiki/Burbank,_California) • [U.S. Department of Defense historical fact sheet](https://gulflink.osd.mil/al_muth/al_muth_refs/n58en040/F_117A_Nighthawk.html) • [Lockheed Martin historical statement](https://news.lockheedmartin.com/2007-06-17-Twenty-Five-Years-of-Stealth-and-Sustainment-Experience-Supports-Lockheed-Martin-5th-Generation-Systems) |
+| Palmdale, California, USA | Later Skunk Works location: the division relocated from Burbank in 1992, according to the city's historical assessment. Separately documented F-117 test activity occurred in Palmdale. Do not conflate this later location with the original 1978 development and production contract in Burbank. | [Google Maps: Palmdale](https://www.google.com/maps?q=34.57943,-118.11646) • [GeoNames city coordinates](https://www.geonames.org/5380698) • [Strategic Air Command & Aerospace Museum historical record](https://www.sacmuseum.org/visit/exhibit/f-117-nighthawk/) |
+
+- [City of Burbank, Avion project draft environmental impact report, historical resources discussion, PDF p. 144](https://www.burbankca.gov/documents/173607/1137641/20210301_CityofBurbankAvionDraftEIR_Avion.pdf/99b1734f-0488-a854-3dca-167d2f7daf98?download=true&t=1617220176270#page=144) — former plant history and relocation.
+- [Lockheed Martin: F-117 history](https://www.lockheedmartin.com/en-us/news/features/history/f-117.html) — manufacturer's historical overview.
+
+The geographic associations above are source references in this learning path, not new canonical place IDs. A future dedicated place-record update should verify duplicates and retain the distinction between historical development, testing, and later relocation.
 
 ### Learning connections
 

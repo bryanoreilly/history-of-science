@@ -19,6 +19,8 @@ The modern periodic table orders elements by atomic number. Recurring electron c
 
 ## Connections
 
+- [Start here: Reading the periodic table](../12-chemistry-and-elements/reading-the-periodic-table.md).
+
 - `connected-to` -> [Lewis acids and bases](lewis-acids-and-bases.md)
 
 - `connected-to` -> [Building the periodic table: sourced connection thread](../07-connections/concept-trees/periodic-table.md).

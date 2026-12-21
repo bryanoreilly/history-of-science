@@ -14,3 +14,7 @@ Bibliography, source records, research questions, and evidence notes.
 ## Aviation and sensing
 
 - [Veritasium: F-117 episode and reference sources](primary-sources/veritasium-f-117.md)
+
+## Chemistry reading
+
+- [Theodore Gray: The Elements](books/the-elements-theodore-gray.md)

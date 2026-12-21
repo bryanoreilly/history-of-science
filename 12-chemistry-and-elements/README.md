@@ -1,9 +1,12 @@
 # Chemistry & Elements
 
-Use this section to move from a chemistry question to the people, experiments,
-and industrial processes that help answer it. Element profiles live here;
-concepts, people, experiments, technologies, and sources stay in their own
-canonical sections. Link to them rather than copying their records.
+## Start here
+
+1. **[Read the periodic table](reading-the-periodic-table.md).** Learn why the table has its shape and what atomic weight, density, and radius mean before comparing individual elements.
+2. **[Read along with Theodore Gray’s *The Elements*](../01-learning-paths/theodore-gray-the-elements/README.md).** Use the book’s opening pages to practice reading the table and its element profiles.
+3. **[Browse element profiles](#element-index).** Jump straight to a researched element if you already know what you want.
+
+Element profiles live here. Historical concepts, people, experiments, technologies, and sources stay in their existing canonical sections.
 
 ## Element index
 

@@ -24,3 +24,11 @@ Bibliography, source records, research questions, and evidence notes.
 
 - [Research hierarchy and learning-path routes](research-routing.md)
 - [Categorized source and tool registry](../developer-roadmap/resources.md)
+
+## Lead, fuel and atmospheric chemistry
+
+- [Veritasium: Thomas Midgley episode, transcript and technical references](primary-sources/veritasium-midgley.md)
+- [Patterson: Age of meteorites and the earth (1956)](primary-sources/patterson-age-meteorites-earth-1956.md)
+- [McFarland et al.: childhood lead exposure (2022)](primary-sources/mcfarland-lead-exposure-2022.md)
+- [WHO: Lead poisoning](primary-sources/who-lead-poisoning.md)
+- [UNEP: global leaded petrol phaseout (2021)](primary-sources/unep-leaded-petrol-2021.md)

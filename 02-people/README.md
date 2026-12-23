@@ -12,3 +12,8 @@ Canonical records for historical figures in science, mathematics, medicine, tech
 
 - [Antoine-Laurent Lavoisier](antoine-laurent-lavoisier.md): 1789 list of simple substances and experimental criteria.
 - [Dmitri Mendeleev](dmitri-mendeleev.md): periodic law, atomic weights and element predictions.
+
+## Industrial chemistry and environmental geochemistry
+
+- [Thomas Midgley Jr.](thomas-midgley-jr.md) — leaded gasoline and CFC refrigerants.
+- [Clair Patterson](clair-patterson.md) — isotope dating and environmental lead.

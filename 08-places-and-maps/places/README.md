@@ -12,3 +12,8 @@ Cities, regions, expedition sites, observatories, publication locations, and oth
 ## Spectroscopy
 
 - [Guntur](guntur.md) — Janssen’s 1868 solar eclipse observations.
+
+## Leaded fuel
+
+- [Beaver Falls, Pennsylvania](beaver-falls.md) — Midgley's birthplace.
+- [Dayton, Ohio](dayton-ohio.md) — early automotive research and fuel sale.

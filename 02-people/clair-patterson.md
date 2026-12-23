@@ -65,3 +65,10 @@ Avoiding stray lead in samples was essential to that work. Patterson later studi
 
 - [Patterson’s 1956 paper](https://doi.org/10.1016/0016-7037(56)90036-9).
 - [National Academy of Sciences biographical memoir](https://www.nationalacademies.org/read/6201/chapter/16).
+
+## Lead pollution and the Veritasium study guide
+
+At the [University of Chicago](../08-places-and-maps/institutions/university-of-chicago.md) Patterson completed doctoral work in 1951; at [Caltech](../08-places-and-maps/institutions/caltech.md) from 1952 he established highly sensitive measurement techniques and studied industrial lead pollution. See [Caltech's biography](https://www.gps.caltech.edu/people/clair-c-patterson), accessed 2026-12-23. His work helped build the case against contamination from leaded gasoline, not only improve geological dating.
+- [1956 paper source record](../09-research-and-sources/primary-sources/patterson-age-meteorites-earth-1956.md).
+- [Lead](../12-chemistry-and-elements/elements/lead.md) and [leaded gasoline](../05-technologies/leaded-gasoline.md).
+- [Veritasium study guide](../01-learning-paths/veritasium/thomas-midgley-leaded-fuel.md).

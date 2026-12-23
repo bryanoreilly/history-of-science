@@ -10,6 +10,12 @@ CREATE TABLE entity_labels (
   label TEXT NOT NULL, PRIMARY KEY(entity_id, kind, label)
 );
 CREATE INDEX labels_lookup ON entity_labels(label COLLATE NOCASE);
+CREATE TABLE external_identifiers (
+  entity_id TEXT NOT NULL REFERENCES entities(id),
+  namespace TEXT NOT NULL, value TEXT NOT NULL, origin TEXT NOT NULL,
+  PRIMARY KEY(entity_id, namespace, value, origin)
+);
+CREATE INDEX external_id_lookup ON external_identifiers(namespace,value);
 CREATE TABLE relationship_types (predicate TEXT PRIMARY KEY);
 CREATE TABLE relationships (
   edge_key TEXT PRIMARY KEY,

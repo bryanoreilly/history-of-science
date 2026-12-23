@@ -38,6 +38,31 @@ def coords(lat, lon):
     except (TypeError,ValueError): pass
     return None
 
+EXTERNAL_PATTERNS = {
+    "wikidata": r"Q[1-9][0-9]*", "doi": r"10\.\d{4,9}/\S+",
+    "orcid": r"[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]",
+    "pubchem_cid": r"[1-9][0-9]*", "cas": r"[0-9]{2,7}-[0-9]{2}-[0-9]",
+    "geonames": r"[1-9][0-9]*", "youtube": r"[A-Za-z0-9_-]{11}",
+}
+
+def external_ids(meta):
+    """Yield explicit identity claims without silently merging or guessing."""
+    enrichment=meta.get("enrichment")
+    if isinstance(enrichment,dict) and enrichment.get("wikidata_id"):
+        yield "wikidata",enrichment["wikidata_id"],"enrichment.wikidata_id"
+    external=meta.get("external_ids",{})
+    if isinstance(external,dict):
+        for key,value in external.items():
+            yield key,value,"external_ids"
+
+def normalize_external(namespace,value):
+    if not isinstance(value,str) or namespace not in EXTERNAL_PATTERNS:
+        return None
+    value=value.strip()
+    if namespace in ("wikidata","orcid"): value=value.upper()
+    if namespace=="doi": value=re.sub(r"^https?://(?:dx\.)?doi\.org/","",value,flags=re.I).lower()
+    return value if re.fullmatch(EXTERNAL_PATTERNS[namespace],value) else None
+
 def build(root, destination, revision=None):
     root = root.resolve()
     errors, warnings = [], []
@@ -81,6 +106,17 @@ def build(root, destination, revision=None):
         for ident,d in docs.items():
             m=d["metadata"]; rel=d["path"]
             db.execute("INSERT INTO entities VALUES (?,?,?,?,?,?,?,?)",(ident,d["type"],d["name"],rel,d["status"],dump(m),d["front"],d["body"]))
+            if "external_ids" in m and not isinstance(m["external_ids"],dict):
+                issue(warnings,rel,"external_ids must be a mapping")
+            for namespace,value,origin in external_ids(m):
+                normalized=normalize_external(namespace,value)
+                if normalized is None:
+                    issue(warnings,rel,f"Invalid or unsupported external ID: {namespace} ({origin})")
+                    continue
+                db.execute("INSERT OR IGNORE INTO external_identifiers VALUES (?,?,?,?)",
+                           (ident,namespace,normalized,origin))
+            for namespace, in db.execute("SELECT namespace FROM external_identifiers WHERE entity_id=? GROUP BY namespace HAVING count(DISTINCT value)>1",(ident,)):
+                issue(warnings,rel,f"Conflicting external identity claims: {namespace}")
             labels = sorted({(k,str(v)) for k in ("aliases","fields","tags","roles","symbol","classification") for v in values(m.get(k)) if v not in (None,"")})
             db.executemany("INSERT INTO entity_labels VALUES (?,?,?)",[(ident,k,v) for k,v in labels])
             db.execute("INSERT INTO entity_search VALUES (?,?,?,?)",(ident,d["name"]," ".join(v for k,v in labels),d["body"]))
@@ -133,17 +169,19 @@ def build(root, destination, revision=None):
                         db.execute("INSERT OR IGNORE INTO cross_references VALUES (?,?,?,?)",(ident,by_path[target_rel],href,n))
                     elif not target.exists() and target.suffix.lower()==".md":
                         issue(warnings,rel,f"Unresolved Markdown path: {href}")
+        for namespace,value,ids in db.execute("SELECT namespace,value,group_concat(DISTINCT entity_id) FROM external_identifiers GROUP BY namespace,value HAVING count(DISTINCT entity_id)>1 ORDER BY namespace,value"):
+            issue(warnings,"external_identifiers",f"Shared identity {namespace}:{value} — review {ids}; not automatically merged")
         db.commit()
         integrity=db.execute("PRAGMA integrity_check").fetchone()[0]
         foreign_errors=[list(row) for row in db.execute("PRAGMA foreign_key_check")]
         if integrity!="ok" or foreign_errors: issue(errors,"database","SQLite integrity or foreign-key check failed")
-        counts={table:db.execute(f"SELECT count(*) FROM {table}").fetchone()[0] for table in ("entities","relationships","relationship_origins","cross_references","entity_labels","dates","locations","media","relationship_types")}
-        manifest={"schema_version":1,"source_commit":revision,"markdown_files_scanned":len(paths),"counts":counts,
+        counts={table:db.execute(f"SELECT count(*) FROM {table}").fetchone()[0] for table in ("entities","relationships","relationship_origins","cross_references","entity_labels","dates","locations","media","relationship_types","external_identifiers")}
+        manifest={"schema_version":2,"source_commit":revision,"markdown_files_scanned":len(paths),"counts":counts,
                   "types":dict(db.execute("SELECT type,count(*) FROM entities GROUP BY type")),"integrity":integrity,
                   "foreign_key_errors":foreign_errors,"errors":errors,"warnings":warnings,
                   "scope":"Numbered directories and root Markdown; templates and schemas excluded from entities. Explicit connection-tree rows only; hyperlinks are separate; anchors not validated."}
         payload={"manifest":manifest}
-        for table in ("entities","relationship_details","cross_references","dates","locations","media","entity_labels"):
+        for table in ("entities","relationship_details","cross_references","dates","locations","media","entity_labels","external_identifiers"):
             columns="id,type,name,path,status,metadata_json" if table=="entities" else "*"
             payload[table]=[dict(row) for row in db.execute(f"SELECT {columns} FROM {table} ORDER BY 1,2")]
         for record in payload["entities"]: record["metadata"]=json.loads(record.pop("metadata_json"))

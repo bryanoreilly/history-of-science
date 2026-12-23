@@ -43,3 +43,18 @@ SELECT id,name,symbol,atomic_number FROM elements ORDER BY atomic_number;
 ## Next: visual query explorer
 
 A future Science Atlas view can show the search results, provenance and related entity graph; provide a timeline and map using date and location rows; and display query duration, indexed record count, source revision, and the difference between indexed lookup and a representative Markdown scan. Do not equate this with AI latency without actual measurements. First test a static JSON integration; browser SQLite/WASM or a read-only API can be evaluated separately.
+
+## Agent lookup CLI (schema version 2)
+
+Rebuild once for the current checkout; use bounded read-only JSON rather than reading every document. Use global `--limit` before the subcommand (1–50, default 12).
+
+```bash
+python tools/atlas-index/query.py find helium
+python tools/atlas-index/query.py find Q9106
+python tools/atlas-index/query.py --limit 8 related ELM-0002
+python tools/atlas-index/query.py sources ELM-0002
+python tools/atlas-index/query.py audit
+python tools/atlas-index/query.py route "Disappearing Spoon"
+```
+
+Exact IDs, names, labels and external identifiers are preferred; escaped FTS terms provide fallback. The related command separates explicit evidence-backed typed edges from Markdown cross-references, and sources returns linked canonical source records (not every external URL). Index schema v2 derives external identifiers from existing enrichment QIDs and optional `external_ids`; conflicting or shared identities are warnings, not automatic merges. No canonical schema migration is required. Source routing uses the registry without a database or network. Rebuild after changes (HEAD freshness is checked for the default index, but uncommitted edits require explicit rebuild). See the [developer roadmap](../../developer-roadmap/README.md).

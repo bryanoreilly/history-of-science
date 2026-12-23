@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "resources": [
+    {
+      "category": "Chemistry & materials",
+      "name": "IUPAC",
+      "url": "https://iupac.org/",
+      "purpose": "Terminology and nomenclature standards",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Chemistry & materials",
+      "name": "CIAAW",
+      "url": "https://ciaaw.org/",
+      "purpose": "Standard atomic weights and isotopic abundances",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Chemistry & materials",
+      "name": "NIST Chemistry WebBook",
+      "url": "https://webbook.nist.gov/chemistry/",
+      "purpose": "Thermochemical and spectroscopy measurements; check units and conditions",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Chemistry & materials",
+      "name": "PubChem",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/",
+      "purpose": "Element and chemical substance identity; inspect contributing sources",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Chemistry & materials",
+      "name": "Royal Society of Chemistry",
+      "url": "https://periodic-table.rsc.org/",
+      "purpose": "Element profiles, applications and history",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Chemistry & materials",
+      "name": "Materials Project",
+      "url": "https://materialsproject.org/",
+      "purpose": "Computed materials and crystalline structures; distinguish calculations from measurements",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Chemistry & materials",
+      "name": "Crystallography Open Database",
+      "url": "https://www.crystallography.net/cod/",
+      "purpose": "Crystallographic records and original references",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Chemistry & materials",
+      "name": "USGS mineral information",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center",
+      "purpose": "Extraction, resources and production",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "History, biography & geography",
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/",
+      "purpose": "Entity resolution, QIDs, sourced claims and date precision",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "History, biography & geography",
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/",
+      "purpose": "Orientation, aliases and bibliography discovery; not final authority",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "History, biography & geography",
+      "name": "Nobel Prize",
+      "url": "https://www.nobelprize.org/",
+      "purpose": "Prize records, original lectures and biographies",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "History, biography & geography",
+      "name": "Science History Institute",
+      "url": "https://www.sciencehistory.org/",
+      "purpose": "Chemistry history, biographies, artifacts and collections",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "History, biography & geography",
+      "name": "MacTutor",
+      "url": "https://mathshistory.st-andrews.ac.uk/",
+      "purpose": "Mathematics biographies and histories",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "History, biography & geography",
+      "name": "Smithsonian",
+      "url": "https://www.si.edu/",
+      "purpose": "Historical artifacts and museum collections",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "History, biography & geography",
+      "name": "GeoNames",
+      "url": "https://www.geonames.org/",
+      "purpose": "Place identities and locality coordinates; not historical association evidence",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "History, biography & geography",
+      "name": "Google Patents",
+      "url": "https://patents.google.com/",
+      "purpose": "Patent discovery; verify priority and status with original document",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Academic literature",
+      "name": "Crossref",
+      "url": "https://www.crossref.org/",
+      "purpose": "DOI and publication metadata verification, not verification of the paper’s claims",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Academic literature",
+      "name": "OpenAlex",
+      "url": "https://openalex.org/",
+      "purpose": "Discover papers, citation networks and researcher identifiers",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Academic literature",
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/",
+      "purpose": "Related papers and citation discovery",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Academic literature",
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "purpose": "Physics, mathematics and engineering preprints",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Academic literature",
+      "name": "ChemRxiv",
+      "url": "https://chemrxiv.org/",
+      "purpose": "Chemistry preprints; mark peer review status",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Academic literature",
+      "name": "Europe PMC",
+      "url": "https://europepmc.org/",
+      "purpose": "Life science literature and accessible full text",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Academic literature",
+      "name": "OSTI",
+      "url": "https://www.osti.gov/",
+      "purpose": "Energy, physics and government research",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Learning media",
+      "name": "Theodore Gray companion",
+      "url": "https://periodictable.com/",
+      "purpose": "Specimen photographs, element examples and context; check image rights",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Learning media",
+      "name": "YouTube",
+      "url": "https://www.youtube.com/",
+      "purpose": "Original creator metadata, captions and episode locator",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Learning media",
+      "name": "Crash Course",
+      "url": "https://thecrashcourse.com/",
+      "purpose": "Course identity and official learning content",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Learning media",
+      "name": "Veritasium",
+      "url": "https://www.veritasium.com/",
+      "purpose": "Creator notes, video metadata and associated references",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Learning media",
+      "name": "WorldCat",
+      "url": "https://search.worldcat.org/",
+      "purpose": "Book editions and bibliographic identity; not access to full text",
+      "kind": "research",
+      "status": "directory"
+    },
+    {
+      "category": "Scientific and research skills",
+      "name": "Scientific Agent Skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "purpose": "Evaluate individual chemistry, literature and data-source skills",
+      "kind": "repository",
+      "status": "candidate"
+    },
+    {
+      "category": "Scientific and research skills",
+      "name": "Research Agent Skills",
+      "url": "https://github.com/KalarisLabs/research-agent-skills",
+      "purpose": "Evaluate citation verification and literature workflows",
+      "kind": "repository",
+      "status": "candidate"
+    },
+    {
+      "category": "Agent ecosystem",
+      "name": "OpenAI Skills (archived guidance)",
+      "url": "https://github.com/openai/skills",
+      "purpose": "Legacy reference; README directs users to current plugin examples",
+      "kind": "repository",
+      "status": "candidate"
+    },
+    {
+      "category": "Agent ecosystem",
+      "name": "Anthropic Skills",
+      "url": "https://github.com/anthropics/skills",
+      "purpose": "Portable skill patterns",
+      "kind": "repository",
+      "status": "candidate"
+    },
+    {
+      "category": "Agent ecosystem",
+      "name": "MCP example servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "purpose": "Tool server patterns; do not install or grant permissions blindly",
+      "kind": "repository",
+      "status": "candidate"
+    },
+    {
+      "category": "Agent ecosystem",
+      "name": "AgentMem (candidate)",
+      "url": "https://github.com/philpoore/agentmem",
+      "purpose": "Previously suggested candidate; availability and suitability not verified",
+      "kind": "repository",
+      "status": "candidate"
+    },
+    {
+      "category": "Data quality and search",
+      "name": "LinkML",
+      "url": "https://github.com/linkml/linkml",
+      "purpose": "Machine-readable schema modeling",
+      "kind": "repository",
+      "status": "candidate"
+    },
+    {
+      "category": "Data quality and search",
+      "name": "ripgrep",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "purpose": "Fast fallback text lookup",
+      "kind": "repository",
+      "status": "candidate"
+    },
+    {
+      "category": "Data quality and search",
+      "name": "Datasette",
+      "url": "https://github.com/simonw/datasette",
+      "purpose": "Read-only SQLite exploration",
+      "kind": "repository",
+      "status": "candidate"
+    },
+    {
+      "category": "Data quality and search",
+      "name": "Lychee",
+      "url": "https://github.com/lycheeverse/lychee",
+      "purpose": "External link checking, preferably non-blocking",
+      "kind": "repository",
+      "status": "candidate"
+    }
+  ],
+  "routes": [
+    {
+      "name": "Element properties / Gray’s The Elements",
+      "order": [
+        "CIAAW",
+        "IUPAC",
+        "NIST Chemistry WebBook",
+        "PubChem",
+        "Royal Society of Chemistry",
+        "Theodore Gray companion",
+        "USGS mineral information",
+        "Materials Project"
+      ],
+      "query": "<element name or symbol> <property> <temperature pressure phase> ; <element> discovery isolation applications",
+      "rule": "Verify atomic number and conditions; identify isotope versus standard atomic weight; verify image licensing."
+    },
+    {
+      "name": "The Disappearing Spoon / chemistry history",
+      "order": [
+        "WorldCat",
+        "Royal Society of Chemistry",
+        "Science History Institute",
+        "Nobel Prize",
+        "Wikidata",
+        "Crossref",
+        "OpenAlex"
+      ],
+      "query": "<author> <book> <edition> <chapter topic>; <scientist> <discovery> <year> original publication",
+      "rule": "Use recollection as prompts, not book text. Trace claims and locations to stronger evidence; mark actual chapter coverage."
+    },
+    {
+      "name": "Veritasium / Crash Course / YouTube",
+      "order": [
+        "YouTube",
+        "Veritasium",
+        "Crash Course",
+        "Crossref",
+        "OpenAlex",
+        "NIST Chemistry WebBook",
+        "arXiv",
+        "OSTI"
+      ],
+      "query": "<exact case-sensitive video ID> <title> transcript captions; <experiment or concept> original paper",
+      "rule": "Creator captions first; alternate transcript with provider, URL, timestamps and coverage; if unavailable, metadata-only stub. Select domain sources based on topic."
+    },
+    {
+      "name": "Biographies and places",
+      "order": [
+        "Wikidata",
+        "Wikipedia",
+        "Nobel Prize",
+        "Science History Institute",
+        "MacTutor",
+        "Smithsonian",
+        "GeoNames"
+      ],
+      "query": "<full name alias> <field> <institution> ; <person> <event> <historic site>",
+      "rule": "Resolve identity and QID; inspect dates/calendars and cited exchanges; verify historic association separately from coordinates. Use Commons file license and attribution."
+    },
+    {
+      "name": "New research / weekly briefing",
+      "order": [
+        "Crossref",
+        "OpenAlex",
+        "Semantic Scholar",
+        "ChemRxiv",
+        "arXiv",
+        "Europe PMC",
+        "OSTI",
+        "Materials Project"
+      ],
+      "query": "<element/material> <property/application> recent primary publication DOI",
+      "rule": "Check publication date, access, review status and limitations; trace historical precursors and prerequisites. Do not import unreviewed findings automatically."
+    },
+    {
+      "name": "Inventions and engineering",
+      "order": [
+        "Google Patents",
+        "Smithsonian",
+        "OSTI",
+        "Crossref",
+        "OpenAlex",
+        "NIST Chemistry WebBook"
+      ],
+      "query": "<technology> <inventor> <year> patent original technical report",
+      "rule": "Separate invention, patent, demonstration and commercialization; verify the materials, mechanism and historical location."
+    }
+  ]
+}

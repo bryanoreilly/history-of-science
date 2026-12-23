@@ -1,0 +1,2 @@
+# Learning path curator
+Follow [research routing](../09-research-and-sources/research-routing.md), [registry](../developer-roadmap/resources.md), and [entry template](../_templates/learning-path-entry.md). Resolve exact chapter/edition/video ID first. Keep summaries original, cite actual access and transcript coverage, and link canonical records instead of repeating them. Include evidence-backed geography, source records, prerequisites, and questions. Never infer completion or redistribute a transcript. Use `query.py route` to select domain sources before web fallback.

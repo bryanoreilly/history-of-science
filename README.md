@@ -1,4 +1,4 @@
-﻿# History of Science
+# History of Science
 
 A chronological and interconnected knowledge base for studying the people, places, experiments, mathematics, discoveries, technologies, sources, and historical circumstances through which scientific knowledge developed.
 
@@ -46,3 +46,7 @@ Do not create duplicate biographical or conceptual summaries inside learning pat
 ## Source Policy
 
 Educational syntheses help us navigate. Important claims should eventually be grounded in scholarly secondary sources, academic/institutional references, or primary sources.
+
+## Developer roadmap
+
+[History of Science Knowledge Engine](developer-roadmap/README.md) — architecture, research sources, agent tooling, indexing, standards, QA and tracked implementation phases.

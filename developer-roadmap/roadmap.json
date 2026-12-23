@@ -1,0 +1,151 @@
+{
+  "title": "History of Science Knowledge Engine",
+  "audit": {
+    "date": "2026-12-23",
+    "source_commit": "d540a2399c31d8d8d4a930c5e9d0ff56f2f6ecbd",
+    "markdown_scanned": 317,
+    "entities": 274,
+    "relationships": 61,
+    "cross_references": 1147,
+    "locations": 99,
+    "people": 56,
+    "elements": 14,
+    "wikidata_people": 55,
+    "wikidata_elements": 5,
+    "tests_passed": 3,
+    "errors": 0,
+    "warnings": 0,
+    "atlas_previous_commit": "87e5a3d04fce5a76b61a8d7e4b7e1f5d3b368b55",
+    "atlas_previous_entities": 254
+  },
+  "tasks": [
+    {
+      "id": "KE-01",
+      "title": "Architecture and ingest",
+      "status": "implemented",
+      "summary": "Use Markdown as canonical records; SQLite/FTS5 and JSON are derived. Intake resolves existing records, routes source searches, maps evidence, validates and releases.",
+      "evidence": "AGENTS.md; tools/atlas-index; scoped curator guides",
+      "next": "Keep existing skill workflows; no separate canonical database."
+    },
+    {
+      "id": "KE-02",
+      "title": "GitHub projects to evaluate",
+      "status": "partial",
+      "summary": "Categorized external repository map; review license, provenance, scripts, permissions and dependency pins before adopting.",
+      "evidence": "developer-roadmap/resources.json",
+      "next": "Audit individual candidates; none installed or trusted automatically."
+    },
+    {
+      "id": "KE-03",
+      "title": "Scientific source registry",
+      "status": "implemented",
+      "summary": "Category-based authoritative research resources and source-specific routing, with a clear web-search fallback.",
+      "evidence": "developer-roadmap/resources.json; 09-research-and-sources/research-routing.md",
+      "next": "Add API access notes and evidence from future use; registry is not a citation catalog."
+    },
+    {
+      "id": "KE-04",
+      "title": "Research hierarchy",
+      "status": "implemented",
+      "summary": "Check repository first for identity; rank evidence by claim type, primary evidence, standards, scholarly/institutional sources, discovery aids, general web.",
+      "evidence": "_schemas/source-and-citation-conventions.md; 09-research-and-sources/research-routing.md",
+      "next": "Track conflicting evidence and actual access."
+    },
+    {
+      "id": "KE-05",
+      "title": "External IDs and relations",
+      "status": "partial",
+      "summary": "Preserve canonical IDs; index existing enrichment Wikidata QIDs and optional external IDs. Flag duplicate claims, never merge automatically.",
+      "evidence": "_schemas/external-identifiers.md; tools/atlas-index",
+      "next": "Backfill missing element/person/place/source identifiers with verified attribution; model qualifiers and prerequisite edges later."
+    },
+    {
+      "id": "KE-06",
+      "title": "Indexed lookup / token efficiency",
+      "status": "partial",
+      "summary": "Extend existing SQLite/FTS5 prototype with bounded command-line lookup, evidence-backed relations, backlinks, source records and ID audit.",
+      "evidence": "tools/atlas-index/query.py",
+      "next": "Benchmark versus selective search; incremental index and optional semantic retrieval remain future work."
+    },
+    {
+      "id": "KE-07",
+      "title": "Focused curator skills",
+      "status": "partial",
+      "summary": "Portable research routing and indexed lookup skills; scoped instructions for learning paths, people and elements; reuse five existing HoS skills.",
+      "evidence": "AGENTS.md; .agents/skills/; scoped AGENTS.md",
+      "next": "Expand specialized concept, geography, technology, mathematics, citation and Atlas curator workflows as needed."
+    },
+    {
+      "id": "KE-08",
+      "title": "Knowledge management guidelines",
+      "status": "partial",
+      "summary": "Codify identity, source, chronology, geography, units, uncertainty, graph, freshness, copyright, security and regression policies.",
+      "evidence": "developer-roadmap/standards.md",
+      "next": "Machine-enforce more of these rules gradually with baseline-aware validation."
+    },
+    {
+      "id": "KE-09",
+      "title": "Automated QA",
+      "status": "partial",
+      "summary": "Existing GitHub Actions builds and tests SQLite; regression tests include lookup and external-ID behavior.",
+      "evidence": "tools/atlas-index/tests; .github/workflows/atlas-index.yml",
+      "next": "Add strict changed-only link and anchor checks, citation/measurement/graph checks and separate non-blocking external health jobs."
+    },
+    {
+      "id": "KE-10",
+      "title": "Repository layout",
+      "status": "implemented",
+      "summary": "Developer roadmap, research registry, scoped agent instructions and tools under existing structure, no folder migration.",
+      "evidence": "README.md; developer-roadmap/",
+      "next": "Keep generated index ignored and content under numbered folders."
+    },
+    {
+      "id": "KE-11",
+      "title": "Skills, plugins and scripts",
+      "status": "partial",
+      "summary": "Use skills for policy, scripts for deterministic operations, vetted APIs/plugins for external data, Actions for CI.",
+      "evidence": "AGENTS.md; developer-roadmap/standards.md",
+      "next": "Review API terms, caching, rate limits and permissions; optional read-only MCP."
+    },
+    {
+      "id": "KE-12",
+      "title": "Science Atlas and phased delivery",
+      "status": "partial",
+      "summary": "Roadmap and categorized resource explorer; static snapshot from approved commit.",
+      "evidence": "Science Atlas; developer-roadmap/",
+      "next": "Verify deployment separately; future incremental sync, richer prerequisite/timeline/map queries and measured retrieval improvements."
+    }
+  ],
+  "phases": [
+    {
+      "title": "1 · Audit and standards",
+      "status": "implemented",
+      "detail": "Pin base and inspect the actual schema, tests, metadata and index; establish repository rules."
+    },
+    {
+      "title": "2 · Research infrastructure",
+      "status": "partial",
+      "detail": "Registry and human-guided routes available; API adapters, source caching and evidence freshness next."
+    },
+    {
+      "title": "3 · Knowledge database engine",
+      "status": "partial",
+      "detail": "Full SQLite rebuild, FTS5 and bounded queries exist; incremental maintenance and prerequisite extraction next."
+    },
+    {
+      "title": "4 · Automated QA",
+      "status": "partial",
+      "detail": "Existing CI plus regression tests; stronger changed-only validators and separate external checks next."
+    },
+    {
+      "title": "5 · Agent integration",
+      "status": "partial",
+      "detail": "Portable skills and scoped instructions; future vetted plugins and a read-only MCP server."
+    },
+    {
+      "title": "6 · Science Atlas integration",
+      "status": "partial",
+      "detail": "Static explorer and roadmap; keep publication separate. Future query graphs and unattended sync require design and authorization."
+    }
+  ]
+}

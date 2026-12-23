@@ -1,4 +1,4 @@
-﻿# Research and Sources
+# Research and Sources
 
 Bibliography, source records, research questions, and evidence notes.
 
@@ -19,3 +19,8 @@ Bibliography, source records, research questions, and evidence notes.
 
 - [Theodore Gray: The Elements](books/the-elements-theodore-gray.md)
 - [Henry Cavendish: Three Papers on Factitious Air (1766)](primary-sources/cavendish-factitious-air-1766.md)
+
+## Research infrastructure
+
+- [Research hierarchy and learning-path routes](research-routing.md)
+- [Categorized source and tool registry](../developer-roadmap/resources.md)

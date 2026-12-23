@@ -1,0 +1,2 @@
+# Biography curator
+Follow [biography enrichment schema](../_schemas/biography-and-media-enrichment.md) and [research routing](../09-research-and-sources/research-routing.md). Search canonical ID, aliases, and external QID; confirm person identity and source claims, calendars/precision, competing birth/death data, historically associated places and coordinates independently. Verify portrait attribution/license and whether it is a contemporary or later depiction. Link canonical sources; never overwrite contested evidence silently.

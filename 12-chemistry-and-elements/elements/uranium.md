@@ -27,3 +27,7 @@ In the late 1930s, experiments with uranium led to the discovery of nuclear fiss
 - [Department of Energy: discovery of fission](https://www.osti.gov/opennet/manhattan-project-history/Events/1890s-1939/discovery_fission.htm).
 - [Radiogenic isotopes](../../03-discoveries-and-theories/radiogenic-isotopes.md).
 - [Chapter 6: fission and the periodic table](../../01-learning-paths/the-disappearing-spoon/chapter-6/README.md).
+
+## Companion study: geochronology
+
+See [lead isotopes](lead.md#isotopes), [Patterson's 1956 paper](../../09-research-and-sources/primary-sources/patterson-age-meteorites-earth-1956.md) and [the Veritasium guide on Midgley and Patterson](../../01-learning-paths/veritasium/thomas-midgley-leaded-fuel.md).

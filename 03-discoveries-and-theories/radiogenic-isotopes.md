@@ -24,3 +24,7 @@ and helps explain why geochronologists pay attention to argon retention.
 ## Sources
 
 - [CIAAW, Argon isotopic composition and radiogenic production](https://www.ciaaw.org/argon.htm).
+
+## Lead isotopes and geochronology
+
+The stable daughters Pb-206 and Pb-207 result from U-238 and U-235 decay, respectively. Compare [lead](../12-chemistry-and-elements/elements/lead.md), [uranium](../12-chemistry-and-elements/elements/uranium.md), [Patterson's 1956 paper](../09-research-and-sources/primary-sources/patterson-age-meteorites-earth-1956.md), and [the Veritasium learning guide](../01-learning-paths/veritasium/thomas-midgley-leaded-fuel.md). Source: [CIAAW lead](https://www.ciaaw.org/lead.htm), accessed 2026-12-23.

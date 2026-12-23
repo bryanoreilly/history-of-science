@@ -26,6 +26,7 @@ This index grows as entries are researched; it is not a complete periodic table.
 | 61 | Pm | [Promethium](elements/promethium.md) | [Moseley’s missing step](../02-people/henry-moseley.md), fission products and lanthanide chemistry |
 | 64 | Gd | [Gadolinium](elements/gadolinium.md) | Rare-earth separation and MRI contrast |
 | 74 | W | [Tungsten](elements/tungsten.md) | Wolfram, heat tolerance and wear-resistant carbide |
+| 82 | Pb | [Lead](elements/lead.md) | [Leaded gasoline](../05-technologies/leaded-gasoline.md), radiogenic dating, pollution |
 | 92 | U | [Uranium](elements/uranium.md) | Fission, nuclear energy and [radiogenic isotopes](../03-discoveries-and-theories/radiogenic-isotopes.md) |
 | 94 | Pu | [Plutonium](elements/plutonium.md) | Discovery beyond uranium and spacecraft power |
 

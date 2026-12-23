@@ -32,3 +32,8 @@ Bibliography, source records, research questions, and evidence notes.
 - [McFarland et al.: childhood lead exposure (2022)](primary-sources/mcfarland-lead-exposure-2022.md)
 - [WHO: Lead poisoning](primary-sources/who-lead-poisoning.md)
 - [UNEP: global leaded petrol phaseout (2021)](primary-sources/unep-leaded-petrol-2021.md)
+
+## Atmospheric optics and particle detection
+
+- [Veritasium rainbows: transcript and evidence](primary-sources/veritasium-rainbows.md)
+- [Wilson: Nobel lecture on the cloud method (1927)](primary-sources/wilson-cloud-chamber-1927.md)

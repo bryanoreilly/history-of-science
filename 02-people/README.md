@@ -17,3 +17,5 @@ Canonical records for historical figures in science, mathematics, medicine, tech
 
 - [Thomas Midgley Jr.](thomas-midgley-jr.md) — leaded gasoline and CFC refrigerants.
 - [Clair Patterson](clair-patterson.md) — isotope dating and environmental lead.
+
+- [Charles Thomson Rees Wilson](charles-thomson-rees-wilson.md) — atmospheric optics and cloud chamber.

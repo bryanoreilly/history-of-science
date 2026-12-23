@@ -17,3 +17,7 @@ Cities, regions, expedition sites, observatories, publication locations, and oth
 
 - [Beaver Falls, Pennsylvania](beaver-falls.md) — Midgley's birthplace.
 - [Dayton, Ohio](dayton-ohio.md) — early automotive research and fuel sale.
+
+## Atmospheric optics
+
+- [Ben Nevis summit observatory](ben-nevis-observatory.md).

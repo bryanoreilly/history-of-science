@@ -7,3 +7,5 @@ Longitudinal trees for ideas and theories.
 - [Biology before Darwin](biology-before-darwin.md): weighing, illustration, naming, and evidence of extinction.
 
 - [Liquid helium and superfluidity](liquid-helium.md): low-temperature physics and primary evidence.
+
+- [Rainbow optics and particle detection](rainbow-optics.md).

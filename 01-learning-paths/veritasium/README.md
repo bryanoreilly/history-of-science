@@ -8,6 +8,7 @@ Each video gets a separate Markdown study guide and a stable local ID (`VERT-000
 | --- | --- | --- | --- |
 | VERT-0002 | [Stealth is so much weirder than I thought...](f-117-stealth-flight.md) | 2026-12-07 | Developing |
 | VERT-0001 | [Quantum physics with liquid helium](quantum-physics-liquid-helium.md) | 2026-11-04 | Developing |
+| VERT-0004 | [What They (Probably) Don't Teach You About Rainbows At School](rainbows-and-light.md) | 2024-12-01 | Developing |
 | VERT-0003 | [The Man Who Accidentally Killed The Most People In History](thomas-midgley-leaded-fuel.md) | 2022-04-22 | Developing |
 
 ## Stealth is so much weirder than I thought

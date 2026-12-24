@@ -41,3 +41,5 @@ Bibliography, source records, research questions, and evidence notes.
 - [The Disappearing Spoon — book and chapters](books/the-disappearing-spoon.md)
 - [Gasoline blend and molecular structure reference](primary-sources/fuel-composition-reference.md)
 - [Carbon reference](primary-sources/carbon-reference.md)
+
+- [Chemical foundations reference](primary-sources/chemical-foundations-reference.md)

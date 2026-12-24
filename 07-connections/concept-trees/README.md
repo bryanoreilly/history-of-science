@@ -9,3 +9,5 @@ Longitudinal trees for ideas and theories.
 - [Liquid helium and superfluidity](liquid-helium.md): low-temperature physics and primary evidence.
 
 - [Rainbow optics and particle detection](rainbow-optics.md).
+
+- [Chemical foundations](chemical-foundations.md): molecular and formula-unit composition, alloys and gases.

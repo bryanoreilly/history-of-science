@@ -160,3 +160,7 @@ Further geography to resolve: the specific Dayton laboratory and first service s
 ## Source links
 
 The [episode source catalog](../../09-research-and-sources/primary-sources/veritasium-midgley.md) lists actual transcript access and corroborating technical/historical references with claim locators. Sources checked 2026-12-23; captions are not proof of all historical or scientific claims.
+
+## Refrigerant chemistry companion
+
+[CFC-11](../../12-chemistry-and-elements/compounds/cfc-11.md) and [CFC-12](../../12-chemistry-and-elements/compounds/cfc-12.md) are distinct compounds within the historical refrigerants family. See [chemical foundations sources](../../09-research-and-sources/primary-sources/chemical-foundations-reference.md).

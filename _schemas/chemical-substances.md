@@ -4,7 +4,7 @@ The record types are additive: existing elements, technologies, concepts and lea
 
 ## Compound
 
-Store at `12-chemistry-and-elements/compounds/<name>.md`; type `compound`. Require id, name, status, formula (plain ASCII molecular formula or formula unit), structure (human-readable connectivity or structural description), and nonempty unique `element_ids` resolving to canonical element records. Optional `smiles`, aliases and verified external_ids (CAS/PubChem). Do not force a molecular representation onto network solids or ionic formula units. Report measured properties with units, conditions, source and uncertainty. Include history, applications, hazards, and source-backed diagrams; no hazardous formulation or handling instructions.
+Store at `12-chemistry-and-elements/compounds/<name>.md`; type `compound`. Require id, name, status, formula (plain ASCII molecular formula or formula unit), structure (human-readable connectivity or structural description), and nonempty unique `element_ids` resolving to canonical element records. Optional `structure_kind` distinguishes network solid, ionic lattice or crystal formula unit from discrete molecular structures. Optional `smiles`, aliases and verified external_ids (CAS/PubChem). Do not force a molecular representation onto network solids or ionic formula units. Report measured properties with units, conditions, source and uncertainty. Include history, applications, hazards, and source-backed diagrams; no hazardous formulation or handling instructions.
 
 ## Mixture
 

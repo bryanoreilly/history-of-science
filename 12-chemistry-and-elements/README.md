@@ -17,12 +17,19 @@ This index grows as entries are researched; it is not a complete periodic table.
 | 1 | H | [Hydrogen](elements/hydrogen.md) | [Stellar fusion](../03-discoveries-and-theories/nucleosynthesis.md), water, and isotopes |
 | 2 | He | [Helium](elements/helium.md) | [Noble gases](../03-discoveries-and-theories/noble-gases.md), [superfluidity](../03-discoveries-and-theories/superfluidity.md) |
 | 6 | C | [Carbon](elements/carbon.md) | Organic chemistry, hydrocarbons and allotropes |
+| 7 | N | [Nitrogen](elements/nitrogen.md) | [Atmospheric air](mixtures/atmospheric-air.md) |
 | 8 | O | [Oxygen](elements/oxygen.md) | [Conservation of mass](../03-discoveries-and-theories/conservation-of-mass.md), [phlogiston theory](../03-discoveries-and-theories/phlogiston-theory.md) |
+| 9 | F | [Fluorine](elements/fluorine.md) | [CFC-12](compounds/cfc-12.md) |
+| 11 | Na | [Sodium](elements/sodium.md) | [Sodium chloride](compounds/sodium-chloride.md) |
 | 14 | Si | [Silicon](elements/silicon.md) | Volcanic silicates, chip-grade silicon, and [the planar process](../02-people/jean-hoerni.md) |
+| 17 | Cl | [Chlorine](elements/chlorine.md) | [Salt](compounds/sodium-chloride.md) and [CFC-11](compounds/cfc-11.md) |
 | 18 | Ar | [Argon](elements/argon.md) | [Noble gases](../03-discoveries-and-theories/noble-gases.md), [radiogenic isotopes](../03-discoveries-and-theories/radiogenic-isotopes.md), [fractional distillation](../03-discoveries-and-theories/fractional-distillation.md) |
 | 21 | Sc | [Scandium](elements/scandium.md) | Eka-boron, light alloys and fuel-cell ceramics |
 | 26 | Fe | [Iron](elements/iron.md) | [Nucleosynthesis](../03-discoveries-and-theories/nucleosynthesis.md), crustal ores, and steel |
+| 29 | Cu | [Copper](elements/copper.md) | [Bronze](mixtures/bronze.md) and [brass](mixtures/brass.md) |
+| 30 | Zn | [Zinc](elements/zinc.md) | [Brass](mixtures/brass.md) |
 | 32 | Ge | [Germanium](elements/germanium.md) | [Periodic prediction](../03-discoveries-and-theories/periodic-table.md), zinc byproducts, and [Kilby’s circuit](../02-people/jack-kilby.md) |
+| 50 | Sn | [Tin](elements/tin.md) | [Bronze](mixtures/bronze.md) |
 | 60 | Nd | [Neodymium](elements/neodymium.md) | Didymium, permanent magnets and optics |
 | 61 | Pm | [Promethium](elements/promethium.md) | [Moseley’s missing step](../02-people/henry-moseley.md), fission products and lanthanide chemistry |
 | 64 | Gd | [Gadolinium](elements/gadolinium.md) | Rare-earth separation and MRI contrast |

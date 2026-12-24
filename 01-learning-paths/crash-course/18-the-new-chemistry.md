@@ -46,3 +46,7 @@ The episode uses the chemical revolution to ask how a scientific community chang
 
 - [Alchemy, Episode 10](10-alchemy.md) and [Newton and Leibniz, Episode 17](17-newton-and-leibniz.md) provide earlier context.
 - [Chemistry & Elements](../../12-chemistry-and-elements/README.md) connects oxygen's role in chemical reactions to [Argon](../../12-chemistry-and-elements/elements/argon.md)'s contrasting role as an air constituent and shielding gas. Avoid treating either as the whole of air.
+
+## Chemical foundations companion
+
+[Water](../../12-chemistry-and-elements/compounds/water.md), [carbon dioxide](../../12-chemistry-and-elements/compounds/carbon-dioxide.md), [atmospheric air](../../12-chemistry-and-elements/mixtures/atmospheric-air.md) and [iron(III) oxide](../../12-chemistry-and-elements/compounds/iron-iii-oxide.md) illustrate the differences between elements, compounds, and mixtures. [Sources](../../09-research-and-sources/primary-sources/chemical-foundations-reference.md).

@@ -28,3 +28,7 @@ Molecules, phases and heat transfer; gas pressure, ultraviolet light, photochemi
 - [EPA ozone-depleting substances](https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances) — atmospheric breakdown, ozone loss, uses and Montreal Protocol.
 - [Journal of Chemical Education historical case study](https://doi.org/10.1021/ed300098d), abstract.
 - [Veritasium study guide](../01-learning-paths/veritasium/thomas-midgley-leaded-fuel.md). Accessed 2026-12-23.
+
+## Canonical compounds
+
+[CFC-11](../12-chemistry-and-elements/compounds/cfc-11.md) · [CFC-12](../12-chemistry-and-elements/compounds/cfc-12.md).

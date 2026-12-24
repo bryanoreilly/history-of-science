@@ -13,7 +13,7 @@ status: stub
 
 ## Source and coverage
 
-This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The individual book entries and page numbers have not been examined; the resources below are independent suggested connections, not a verified list of the book's contents. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
+This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The supplied contents spreads now verify entry starting pages and credited names; the individual reading pages have not been examined. The related resources below are independent suggestions, not evidence of book coverage. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
 
 ## Study focus
 
@@ -76,4 +76,20 @@ Draw a circle and an ellipse, mark their centers and foci, and explain which mea
 
 ## Individual big ideas
 
-No individual book entries have been reviewed yet. Add independently sourced pages for the actual ideas as they are studied, with a verified title and edition/page locator. Link them here without changing this era's ID or inferring personal completion.
+[Complete DK timeline](timeline.md) · 15 cataloged ideas in this period. Entries are contents-only stubs pending research.
+
+- [8. The heliocentric model](entries/0008.md) — p. 34; Nicolaus Copernicus
+- [9. Elliptical planetary motion](entries/0009.md) — p. 40; Johannes Kepler
+- [10. Acceleration in free fall](entries/0010.md) — p. 42; Galileo Galilei
+- [11. Earth as a magnet](entries/0011.md) — p. 44; William Gilbert
+- [12. Experiment as a method of inquiry](entries/0012.md) — p. 45; Francis Bacon
+- [13. Gas pressure and volume](entries/0013.md) — p. 46; Robert Boyle
+- [14. Wave and particle models of light](entries/0014.md) — p. 50; Christiaan Huygens
+- [15. Observing a transit of Venus](entries/0015.md) — p. 52; Jeremiah Horrocks
+- [16. Development of organisms](entries/0016.md) — p. 53; Jan Swammerdam
+- [17. Microscopy and cells](entries/0017.md) — p. 54; Robert Hooke
+- [18. Rock strata and superposition](entries/0018.md) — p. 55; Nicolas Steno
+- [19. Microscopic life](entries/0019.md) — p. 56; Antonie van Leeuwenhoek
+- [20. Measuring light's speed](entries/0020.md) — p. 58; Ole Rømer
+- [21. Species and reproduction](entries/0021.md) — p. 60; John Ray
+- [22. Universal gravitation](entries/0022.md) — p. 62; Isaac Newton

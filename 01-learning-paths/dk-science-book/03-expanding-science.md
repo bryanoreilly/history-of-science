@@ -13,7 +13,7 @@ status: stub
 
 ## Source and coverage
 
-This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The individual book entries and page numbers have not been examined; the resources below are independent suggested connections, not a verified list of the book's contents. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
+This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The supplied contents spreads now verify entry starting pages and credited names; the individual reading pages have not been examined. The related resources below are independent suggestions, not evidence of book coverage. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
 
 ## Study focus
 
@@ -69,4 +69,20 @@ A sealed container has a total mass of 250 g before a reaction. What mass should
 
 ## Individual big ideas
 
-No individual book entries have been reviewed yet. Add independently sourced pages for the actual ideas as they are studied, with a verified title and edition/page locator. Link them here without changing this era's ID or inferring personal completion.
+[Complete DK timeline](timeline.md) · 15 cataloged ideas in this period. Entries are contents-only stubs pending research.
+
+- [23. The classification of organisms](entries/0023.md) — p. 74; Carl Linnaeus
+- [24. Latent heat and phase change](entries/0024.md) — p. 76; Joseph Black
+- [25. Hydrogen and combustible gases](entries/0025.md) — p. 78; Henry Cavendish
+- [26. Trade winds and atmospheric circulation](entries/0026.md) — p. 80; George Hadley
+- [27. The Gulf Stream](entries/0027.md) — p. 81; Benjamin Franklin
+- [28. Oxygen and phlogiston-era chemistry](entries/0028.md) — p. 82; Joseph Priestley
+- [29. Conservation of matter in reactions](entries/0029.md) — p. 84; Antoine Lavoisier
+- [30. Air and plant growth](entries/0030.md) — p. 85; Jan Ingenhousz
+- [31. Discovering planets](entries/0031.md) — p. 86; William Herschel
+- [32. Gravitation and the speed of light](entries/0032.md) — p. 88; John Michell
+- [33. Electric current and batteries](entries/0033.md) — p. 90; Alessandro Volta
+- [34. Deep geological time](entries/0034.md) — p. 96; James Hutton
+- [35. Measuring gravitational attraction](entries/0035.md) — p. 102; Nevil Maskelyne
+- [36. Plant reproduction and fertilization](entries/0036.md) — p. 104; Christian Sprengel
+- [37. Definite proportions in compounds](entries/0037.md) — p. 105; Joseph Proust

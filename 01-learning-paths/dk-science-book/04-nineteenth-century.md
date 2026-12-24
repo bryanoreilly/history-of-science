@@ -13,7 +13,7 @@ status: stub
 
 ## Source and coverage
 
-This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The individual book entries and page numbers have not been examined; the resources below are independent suggested connections, not a verified list of the book's contents. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
+This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The supplied contents spreads now verify entry starting pages and credited names; the individual reading pages have not been examined. The related resources below are independent suggestions, not evidence of book coverage. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
 
 ## Study focus
 
@@ -70,4 +70,36 @@ Plot any four or more measured element properties from the [periodic-table readi
 
 ## Individual big ideas
 
-No individual book entries have been reviewed yet. Add independently sourced pages for the actual ideas as they are studied, with a verified title and edition/page locator. Link them here without changing this era's ID or inferring personal completion.
+[Complete DK timeline](timeline.md) · 31 cataloged ideas in this period. Entries are contents-only stubs pending research.
+
+- [38. Light interference experiments](entries/0038.md) — p. 110; Thomas Young
+- [39. Relative atomic masses](entries/0039.md) — p. 112; John Dalton
+- [40. Electrochemistry and electrolysis](entries/0040.md) — p. 114; Humphry Davy
+- [41. Stratigraphic geological mapping](entries/0041.md) — p. 115; William Smith
+- [42. Fossils and extinct animals](entries/0042.md) — p. 116; Mary Anning
+- [43. Inheritance of acquired traits](entries/0043.md) — p. 118; Jean-Baptiste Lamarck
+- [44. Chemical composition and atomic proportions](entries/0044.md) — p. 119; Jöns Jakob Berzelius
+- [45. Current and magnetic fields](entries/0045.md) — p. 120; Hans Christian Ørsted
+- [46. Electromagnetic induction](entries/0046.md) — p. 121; Michael Faraday
+- [47. Mathematics of heat flow](entries/0047.md) — p. 122; Joseph Fourier
+- [48. Organic synthesis from inorganic substances](entries/0048.md) — p. 124; Friedrich Wöhler
+- [49. Atmospheric deflection and rotating reference frames](entries/0049.md) — p. 126; Gaspard-Gustave de Coriolis
+- [50. The Doppler effect](entries/0050.md) — p. 127; Christian Doppler
+- [51. Glacial landscapes](entries/0051.md) — p. 128; Louis Agassiz
+- [52. Nature as an interconnected system](entries/0052.md) — p. 130; Alexander von Humboldt
+- [53. Light speed in different media](entries/0053.md) — p. 136; Léon Foucault
+- [54. Mechanical work and heat](entries/0054.md) — p. 138; James Joule
+- [55. Statistical mechanics](entries/0055.md) — p. 139; Ludwig Boltzmann
+- [56. Synthetic plastics](entries/0056.md) — p. 140; Leo Baekeland
+- [57. Evolution by natural selection](entries/0057.md) — p. 142; Charles Darwin
+- [58. Weather prediction](entries/0058.md) — p. 150; Robert FitzRoy
+- [59. Biogenesis and microorganisms](entries/0059.md) — p. 156; Louis Pasteur
+- [60. The structure of benzene](entries/0060.md) — p. 160; August Kekulé
+- [61. Ratios in inheritance](entries/0061.md) — p. 166; Gregor Mendel
+- [62. Birds and dinosaur relationships](entries/0062.md) — p. 172; Thomas Henry Huxley
+- [63. Periodic patterns of elements](entries/0063.md) — p. 174; Dmitri Mendeleev
+- [64. Electromagnetic theory of light](entries/0064.md) — p. 180; James Clerk Maxwell
+- [65. X-rays](entries/0065.md) — p. 186; Wilhelm Röntgen
+- [66. Earth's internal structure](entries/0066.md) — p. 188; Richard Dixon Oldham
+- [67. Atomic radioactivity](entries/0067.md) — p. 190; Marie Curie
+- [68. Viruses and infectious agents](entries/0068.md) — p. 196; Martinus Beijerinck

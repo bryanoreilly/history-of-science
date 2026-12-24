@@ -13,7 +13,7 @@ status: stub
 
 ## Source and coverage
 
-This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The individual book entries and page numbers have not been examined; the resources below are independent suggested connections, not a verified list of the book's contents. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
+This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The supplied contents spreads now verify entry starting pages and credited names; the individual reading pages have not been examined. The related resources below are independent suggestions, not evidence of book coverage. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
 
 ## Study focus
 
@@ -68,4 +68,21 @@ Imagine two instruments measuring different aspects of an atom. Write down what 
 
 ## Individual big ideas
 
-No individual book entries have been reviewed yet. Add independently sourced pages for the actual ideas as they are studied, with a verified title and edition/page locator. Link them here without changing this era's ID or inferring personal completion.
+[Complete DK timeline](timeline.md) · 16 cataloged ideas in this period. Entries are contents-only stubs pending research.
+
+- [69. Quantization of energy](entries/0069.md) — p. 202; Max Planck
+- [70. The nuclear model of the atom](entries/0070.md) — p. 206; Ernest Rutherford
+- [71. Spacetime and gravitation](entries/0071.md) — p. 214; Albert Einstein
+- [72. Continental drift](entries/0072.md) — p. 222; Alfred Wegener
+- [73. Chromosomes and heredity](entries/0073.md) — p. 224; Thomas Hunt Morgan
+- [74. Wave mechanics of particles](entries/0074.md) — p. 226; Erwin Schrödinger
+- [75. Quantum uncertainty](entries/0075.md) — p. 234; Werner Heisenberg
+- [76. Expansion of the universe](entries/0076.md) — p. 236; Edwin Hubble
+- [77. Early-universe expansion](entries/0077.md) — p. 242; Georges Lemaître
+- [78. Matter and antimatter](entries/0078.md) — p. 246; Paul Dirac
+- [79. Limits of stellar stability](entries/0079.md) — p. 248; Subrahmanyan Chandrasekhar
+- [80. Behavior and knowledge in living systems](entries/0080.md) — p. 249; Konrad Lorenz
+- [81. Missing cosmic mass](entries/0081.md) — p. 250; Fritz Zwicky
+- [82. Universal computation](entries/0082.md) — p. 252; Alan Turing
+- [83. The chemical bond](entries/0083.md) — p. 254; Linus Pauling
+- [84. Nuclear energy and atomic nuclei](entries/0084.md) — p. 260; J. Robert Oppenheimer

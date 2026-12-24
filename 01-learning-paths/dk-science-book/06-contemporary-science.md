@@ -13,7 +13,7 @@ status: stub
 
 ## Source and coverage
 
-This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The individual book entries and page numbers have not been examined; the resources below are independent suggested connections, not a verified list of the book's contents. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
+This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The supplied contents spreads now verify entry starting pages and credited names; the individual reading pages have not been examined. The related resources below are independent suggestions, not evidence of book coverage. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
 
 ## Study focus
 
@@ -72,4 +72,29 @@ Pick a technology from the linked material. Trace a material property, an experi
 
 ## Individual big ideas
 
-No individual book entries have been reviewed yet. Add independently sourced pages for the actual ideas as they are studied, with a verified title and edition/page locator. Link them here without changing this era's ID or inferring personal completion.
+[Complete DK timeline](timeline.md) · 24 cataloged ideas in this period. Entries are contents-only stubs pending research.
+
+- [85. Stellar origins of the elements](entries/0085.md) — p. 270; Fred Hoyle
+- [86. Mobile genetic elements](entries/0086.md) — p. 271; Barbara McClintock
+- [87. Quantum electrodynamics](entries/0087.md) — p. 272; Richard Feynman
+- [88. Chemical origins of life](entries/0088.md) — p. 274; Harold Urey, Stanley Miller
+- [89. The molecular structure of DNA](entries/0089.md) — p. 276; James Watson, Francis Crick
+- [90. Many-worlds interpretation of quantum mechanics](entries/0090.md) — p. 284; Hugh Everett III
+- [91. Machine learning through games](entries/0091.md) — p. 286; Donald Michie
+- [92. Unification of fundamental forces](entries/0092.md) — p. 292; Sheldon Glashow
+- [93. Carbon dioxide and global warming](entries/0093.md) — p. 294; Charles Keeling
+- [94. Sensitivity to initial conditions](entries/0094.md) — p. 296; Edward Lorenz
+- [95. Quantum fields and the vacuum](entries/0095.md) — p. 298; Peter Higgs
+- [96. Symbiosis and evolution](entries/0096.md) — p. 300; Lynn Margulis
+- [97. Quarks and particle classification](entries/0097.md) — p. 302; Murray Gell-Mann
+- [98. Unifying theories in physics](entries/0098.md) — p. 308; Gabriele Veneziano
+- [99. Black hole radiation](entries/0099.md) — p. 314; Stephen Hawking
+- [100. Gaia and Earth system interactions](entries/0100.md) — p. 315; James Lovelock
+- [101. Fractals and natural forms](entries/0101.md) — p. 316; Benoit Mandelbrot
+- [102. Quantum models of computation](entries/0102.md) — p. 317; Yuri Manin
+- [103. Gene transfer across species](entries/0103.md) — p. 318; Michael Syvanen
+- [104. Fullerene molecules](entries/0104.md) — p. 320; Harry Kroto
+- [105. Human gene therapy](entries/0105.md) — p. 322; William French Anderson
+- [106. Synthetic biology and new organisms](entries/0106.md) — p. 324; Craig Venter
+- [107. Cloning and biological development](entries/0107.md) — p. 326; Ian Wilmut
+- [108. Planets beyond the solar system](entries/0108.md) — p. 327; Geoffrey Marcy

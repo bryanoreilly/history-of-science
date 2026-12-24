@@ -11,4 +11,6 @@ Sam Kean uses the periodic table to tell the history of the elements and the peo
 - [Chapter 5 — Elements in Times of War](chapter-5/README.md)
 - [Chapter 6 — Completing the Table … with a Bang](chapter-6/README.md)
 
+- [Chapter 7 — Extending the Table, Expanding the Cold War](chapter-7/README.md)
+
 [Back to Learning Paths](../README.md)

@@ -11,6 +11,8 @@ status: developing
 
 ## Overview and history
 
+For material composition, see the distinct [historical leaded gasoline mixture](../12-chemistry-and-elements/mixtures/leaded-gasoline.md) and [tetraethyllead compound](../12-chemistry-and-elements/compounds/tetraethyllead.md).
+
 Thomas Midgley Jr., Charles Kettering and Thomas Boyd's industrial research identified tetraethyllead as an effective fuel antiknock additive in 1921. The first retail sale took place in [Dayton, Ohio](../08-places-and-maps/places/dayton-ohio.md) in February 1923. TEL is an organolead compound, Pb(C2H5)4, distinct from elemental lead. Raising fuel knock resistance supported higher-compression spark-ignition engine designs.
 
 ## Scientific prerequisites

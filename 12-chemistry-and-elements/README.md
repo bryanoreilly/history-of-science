@@ -16,6 +16,7 @@ This index grows as entries are researched; it is not a complete periodic table.
 | --- | --- | --- | --- |
 | 1 | H | [Hydrogen](elements/hydrogen.md) | [Stellar fusion](../03-discoveries-and-theories/nucleosynthesis.md), water, and isotopes |
 | 2 | He | [Helium](elements/helium.md) | [Noble gases](../03-discoveries-and-theories/noble-gases.md), [superfluidity](../03-discoveries-and-theories/superfluidity.md) |
+| 6 | C | [Carbon](elements/carbon.md) | Organic chemistry, hydrocarbons and allotropes |
 | 8 | O | [Oxygen](elements/oxygen.md) | [Conservation of mass](../03-discoveries-and-theories/conservation-of-mass.md), [phlogiston theory](../03-discoveries-and-theories/phlogiston-theory.md) |
 | 14 | Si | [Silicon](elements/silicon.md) | Volcanic silicates, chip-grade silicon, and [the planar process](../02-people/jean-hoerni.md) |
 | 18 | Ar | [Argon](elements/argon.md) | [Noble gases](../03-discoveries-and-theories/noble-gases.md), [radiogenic isotopes](../03-discoveries-and-theories/radiogenic-isotopes.md), [fractional distillation](../03-discoveries-and-theories/fractional-distillation.md) |
@@ -42,7 +43,9 @@ This index grows as entries are researched; it is not a complete periodic table.
 Use the [element schema](../_schemas/chemical-element.md) and
 [Markdown template](../_templates/element.md).
 
-## Compounds and mixtures (pilot)
+## Compounds and mixtures
 
+- [Compound index](compounds/README.md) — distinct chemical substances and structures.
+- [Mixture index](mixtures/README.md) — blends with variable composition.
 - [Fuel composition comparison](fuel-composition-comparison.md)
-- [Proposed compound and mixture conventions](../_schemas/learning-path-visual-links.md#proposed-compounds-and-mixtures-standard-pilot-no-id-migration)
+- [Chemical substance schema](../_schemas/chemical-substances.md)

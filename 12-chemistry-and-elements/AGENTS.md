@@ -1,4 +1,4 @@
 # Element curator
 Follow [element schema](../_schemas/chemical-element.md) and [research routing](../09-research-and-sources/research-routing.md). Resolve exact symbol and atomic number, check existing ELM ID. Prefer CIAAW/IUPAC for standardized values and NIST for measurement conditions, PubChem/RSC for lookup, USGS for resources, Materials Project/COD for structures. Verify original historical discovery, observation, isolation, applications and places separately. Distinguish isotope, pure element, compound, ore and application; record conditions, units, uncertainty and sources. Verify image permission and external identity before adding.
 
-For non-element substances, see the [proposed compound and mixture conventions](../_schemas/learning-path-visual-links.md#proposed-compounds-and-mixtures-standard-pilot-no-id-migration). Do not allocate new types or IDs until the schema and index are approved.
+For non-element substances follow the [chemical substance schema](../_schemas/chemical-substances.md); resolve canonical identities and reference verified structures and component evidence before allocating CMP/MIX IDs.

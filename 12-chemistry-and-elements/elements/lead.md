@@ -48,6 +48,8 @@ Lead-acid batteries are an important modern application. Historical uses include
 
 ## Connections
 
+- [Tetraethyllead compound](../compounds/tetraethyllead.md) and [historical leaded gasoline mixture](../mixtures/leaded-gasoline.md).
+
 - [Thomas Midgley Jr.](../../02-people/thomas-midgley-jr.md) and [leaded gasoline](../../05-technologies/leaded-gasoline.md).
 - [Clair Patterson](../../02-people/clair-patterson.md), [uranium](uranium.md), and [radiogenic isotopes](../../03-discoveries-and-theories/radiogenic-isotopes.md).
 - [Veritasium guide](../../01-learning-paths/veritasium/thomas-midgley-leaded-fuel.md).

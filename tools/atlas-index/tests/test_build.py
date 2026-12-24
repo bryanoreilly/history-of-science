@@ -48,6 +48,29 @@ class BuildTests(unittest.TestCase):
         self.assertTrue(report["errors"])
         self.assertEqual(old,(self.output/"history-of-science.sqlite").read_bytes())
         self.assertTrue((self.output/"validation-failed.json").exists())
+    def chemical(self,folder,file,metadata):
+        path=self.root/"12-chemistry-and-elements"/folder/file
+        path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_text("---\n"+metadata+"\n---\nTest chemical record.\n")
+    def test_chemical_records(self):
+        self.chemical("elements","hydrogen.md","id: ELM-0001\ntype: element\nname: Hydrogen\nstatus: developing\natomic_number: 1")
+        self.chemical("compounds","test.md","id: CMP-0001\ntype: compound\nname: Example compound\nstatus: developing\nformula: H2O\nstructure: test\nelement_ids: [ELM-0001]")
+        self.chemical("mixtures","test.md","id: MIX-0001\ntype: mixture\nname: Example mixture\nstatus: developing\ncomposition_kind: range\ncomponents: [{id: CMP-0001, role: constituent, basis: volume_percent, minimum: 5, maximum: 10}]")
+        report=mod.build(self.root,self.output,"fixture")
+        self.assertEqual(report["errors"],[])
+        self.assertEqual(report["types"]["compound"],1)
+        self.assertEqual(report["types"]["mixture"],1)
+        db=sqlite3.connect(self.output/"history-of-science.sqlite")
+        self.assertEqual(db.execute("SELECT entity_id FROM entity_labels WHERE label='H2O'").fetchone()[0],"CMP-0001")
+        db.close()
+    def test_invalid_chemical_records(self):
+        self.chemical("compounds","test.md","id: CMP-0001\ntype: compound\nname: Example\nstatus: developing\nformula: H2O\nstructure: test\nelement_ids: [ELM-9999]")
+        self.chemical("mixtures","a.md","id: MIX-0001\ntype: mixture\nname: A\nstatus: developing\nformula: H2O\ncomposition_kind: range\ncomponents: [{id: MIX-0002, role: base, basis: volume_percent, minimum: 90, maximum: 20}]")
+        self.chemical("mixtures","b.md","id: MIX-0002\ntype: mixture\nname: B\nstatus: developing\ncomposition_kind: range\ncomponents: [{id: MIX-0001, role: base}]")
+        report=mod.build(self.root,self.output,"fixture")
+        messages=" ".join(e["message"] for e in report["errors"])
+        for expected in ("valid element IDs","single molecular formula","composition bounds","composition cycle"):
+            self.assertIn(expected,messages)
     def test_dangling_relationship(self):
         self.put("07-connections/c.md","CT-0001","connection-tree","Example Tree","PER-0001 | developed | CON-9999 | Example | source")
         report=mod.build(self.root,self.output,"fixture")

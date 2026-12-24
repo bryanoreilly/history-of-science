@@ -8,4 +8,6 @@ These files define the lightweight structure for the repository. They are intent
 
 - [Optional external identifiers](external-identifiers.md)
 
-- [Learning-path visual links and compound/mixture proposal](learning-path-visual-links.md)
+- [Learning-path visual links](learning-path-visual-links.md)
+
+- [Chemical compounds and mixtures](chemical-substances.md)

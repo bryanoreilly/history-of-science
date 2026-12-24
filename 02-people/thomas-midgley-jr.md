@@ -47,3 +47,7 @@ Both technologies solved immediate design problems while externalizing severe lo
 - [Episode source catalog](../09-research-and-sources/primary-sources/veritasium-midgley.md).
 
 Accessed 2026-12-23.
+
+### Portrait search review (2026-12-24)
+
+The [Science History Institute original archival portrait](https://digital.sciencehistory.org/works/9s161624t) and [Commons file rights statement](https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Midgley_Jr..jpg) identify the portrait and state No Known Copyright, but do not establish a conclusive license. [Other Commons portrait](https://commons.wikimedia.org/wiki/File:Thomas_Midgley_Jr.jpg) has an anonymous claim and weak original source; [WikiTree-derived photo](https://commons.wikimedia.org/wiki/File:Midgley_via_wikitree.jpg) lacks established authorship/dedicator authority. [PICRYL Library of Congress candidate](https://picryl.com/media/dr-thomas-midgley-jr) reports public domain, but exact original LOC item and permissions were not independently located. Retain links instead of embedding pending stronger evidence.

@@ -41,3 +41,8 @@ This index grows as entries are researched; it is not a complete periodic table.
 
 Use the [element schema](../_schemas/chemical-element.md) and
 [Markdown template](../_templates/element.md).
+
+## Compounds and mixtures (pilot)
+
+- [Fuel composition comparison](fuel-composition-comparison.md)
+- [Proposed compound and mixture conventions](../_schemas/learning-path-visual-links.md#proposed-compounds-and-mixtures-standard-pilot-no-id-migration)

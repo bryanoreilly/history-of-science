@@ -7,3 +7,5 @@ These files define the lightweight structure for the repository. They are intent
 - [Biography and media enrichment](biography-and-media-enrichment.md)
 
 - [Optional external identifiers](external-identifiers.md)
+
+- [Learning-path visual links and compound/mixture proposal](learning-path-visual-links.md)

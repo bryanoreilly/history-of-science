@@ -25,7 +25,7 @@ status: developing
 
 ### An engineering success with a hidden cost
 
-Imagine trying to design a better automobile in the early twentieth century. You want an engine that can produce more useful work from a given amount of gasoline. But as you push the technology forward, an unpleasant metallic knocking noise starts to interfere. A chemical additive seems to solve the problem beautifully. Years later, researchers find that the same element released from millions of cars has entered the environment and people's bodies. The story of Thomas Midgley Junior is a case study in the difference between making a product work and understanding everything that product does.
+Imagine trying to design a better automobile in the early twentieth century. You want an engine that can produce more useful work from a given amount of gasoline. But as you push the technology forward, an unpleasant metallic knocking noise starts to interfere. A chemical additive seems to solve the problem beautifully. Years later, researchers find that the same element released from millions of cars has entered the environment and people's bodies. The story of [Thomas Midgley Junior](../../02-people/thomas-midgley-jr.md) is a case study in the difference between making a product work and understanding everything that product does.
 
 ### Why an engine knocks
 
@@ -37,17 +37,17 @@ The octane rating measures a fuel's resistance to knock under specified test con
 
 ### The hidden journey of lead
 
-In 1921, Midgley and colleagues working under Charles Kettering discovered that adding a small amount of tetraethyllead to gasoline greatly improved knock resistance. Tetraethyllead is an organometallic compound; a lead atom is bonded to carbon-containing groups. It is different from the solid metal you might see in an old wheel weight. The additive altered the chemistry of unwanted autoignition, and it became commercially attractive.
+In 1921, [Midgley](../../02-people/thomas-midgley-jr.md) and colleagues working under Charles Kettering discovered that adding a small amount of tetraethyllead to gasoline greatly improved knock resistance. Tetraethyllead is an organometallic compound; a lead atom is bonded to carbon-containing groups. It is different from the solid metal you might see in an old wheel weight. The additive altered the chemistry of unwanted autoignition, and it became commercially attractive. Unlike a modern ethanol blend such as E10, historical leaded gasoline used a small amount of an organolead additive, not a ten-percent lead fraction. Gasoline itself is a mixture of many hydrocarbons. Ethanol is an oxygen-containing molecule, while tetraethyllead has a central lead atom bonded to four carbon-containing groups.
 
 The trouble is that the lead atoms did not disappear when the gasoline burned. Combustion changes chemical bonds, not the identities of ordinary atomic nuclei. Lead-containing products left automobile exhausts and could settle into soil and dust. Repeated across a growing fleet of vehicles, what seemed like a small quantity in one tank became an enormous environmental source. Occupational poisonings revealed serious danger early on, but proving the wider, cumulative consequences was a different scientific challenge.
 
 ### A geological clock and a contamination mystery
 
-The episode connects Midgley's story to geochemist Clair Patterson, who was trying to determine the age of Earth. Radioactive uranium eventually becomes particular isotopes of lead. Isotopes are atoms of the same element with different numbers of neutrons. Because decay occurs statistically at known rates, particular isotope ratios provide clocks for geological materials.
+The episode connects [Midgley](../../02-people/thomas-midgley-jr.md)'s story to geochemist [Clair Patterson](../../02-people/clair-patterson.md), who was trying to determine the age of Earth. Radioactive uranium eventually becomes particular isotopes of lead. Isotopes are atoms of the same element with different numbers of neutrons. Because decay occurs statistically at known rates, particular isotope ratios provide clocks for geological materials.
 
-But imagine trying to weigh a grain of sand while stray grains keep falling onto your balance. In isotope analysis, minute quantities of modern lead can distort the ratios you're trying to measure. Patterson had to develop exceptionally clean methods to distinguish lead that belonged to his samples from contamination. Using meteorite isotope evidence, he published an age estimate of approximately four and a half billion years in 1956. The meteorites provide information about the early solar system, not the date when a particular meteorite hit Earth.
+But imagine trying to weigh a grain of sand while stray grains keep falling onto your balance. In isotope analysis, minute quantities of modern lead can distort the ratios you're trying to measure. [Patterson](../../02-people/clair-patterson.md) had to develop exceptionally clean methods to distinguish lead that belonged to his samples from contamination. Using meteorite isotope evidence, he published an age estimate of approximately four and a half billion years in 1956. The meteorites provide information about the early solar system, not the date when a particular meteorite hit Earth.
 
-Patterson's struggle with contamination raised a further question. How much lead was naturally present in the environment, and how much had people added? By comparing environmental records, including ocean samples and older deposits, researchers could investigate how industrial activity altered lead concentrations. Chemistry had become a way to reconstruct the history of pollution.
+[Patterson](../../02-people/clair-patterson.md)'s struggle with contamination raised a further question. How much lead was naturally present in the environment, and how much had people added? By comparing environmental records, including ocean samples and older deposits, researchers could investigate how industrial activity altered lead concentrations. Chemistry had become a way to reconstruct the history of pollution.
 
 ### From molecules to public health
 
@@ -57,7 +57,7 @@ International efforts eventually removed leaded road gasoline; the global phaseo
 
 ### A second discovery, a different atmospheric problem
 
-Midgley's team also helped develop chlorofluorocarbon refrigerants, often called CFCs. Compared with several refrigerants used at the time, these compounds offered practical advantages, including chemical stability and lower acute hazards in ordinary use. But the very stability that made them useful near the ground allowed some of them to reach the stratosphere.
+[Midgley](../../02-people/thomas-midgley-jr.md)'s team also helped develop chlorofluorocarbon refrigerants, often called CFCs. Compared with several refrigerants used at the time, these compounds offered practical advantages, including chemical stability and lower acute hazards in ordinary use. But the very stability that made them useful near the ground allowed some of them to reach the stratosphere.
 
 High-energy ultraviolet light can break CFC molecules apart there and release reactive chlorine. A chlorine atom can participate in a cycle of reactions that destroys ozone and regenerates the chlorine, allowing it to take part again. Ozone consists of three oxygen atoms and helps absorb harmful ultraviolet radiation from the Sun. CFC-driven ozone depletion and greenhouse warming are distinct problems, even though some chemicals contribute to both. The Montreal Protocol of 1987 organized international action against ozone-depleting substances.
 
@@ -65,18 +65,23 @@ High-energy ultraviolet light can break CFC molecules apart there and release re
 
 The remarkable lesson is that the same scientific tools that improve a technology can expose its unintended consequences. Engine design led to a chemical additive; nuclear physics and clean laboratories revealed a pollution problem; atmospheric chemistry explained the risk of a different industrial invention. An engineer needs to ask not only whether a solution works today, but where the materials and their reaction products go tomorrow, and what evidence would show a long-term problem. That is the difference between evaluating a component and evaluating a whole system.
 
+## Visual chemistry companion
+
+- [Fuel composition and molecular structure comparison](../../12-chemistry-and-elements/fuel-composition-comparison.md) — historical leaded gasoline versus modern ethanol blends; no preparation or handling instructions.
+- [Composition and structure evidence](../../09-research-and-sources/primary-sources/fuel-composition-reference.md).
+
 ## Episode map and summary
 
 Approximate start times refer to inspected transcript segments, not independently verified video frames.
 
 | Time | Topic | Study takeaway |
 | --- | --- | --- |
-| [0:54](https://www.youtube.com/watch?v=IV3dnLzthDA&t=54s) | Patterson's measurements | Radiometric dating requires reliable isotope ratios; stray lead corrupts small samples. |
+| [0:54](https://www.youtube.com/watch?v=IV3dnLzthDA&t=54s) | [Patterson](../../02-people/clair-patterson.md)'s measurements | Radiometric dating requires reliable isotope ratios; stray lead corrupts small samples. |
 | [2:54](https://www.youtube.com/watch?v=IV3dnLzthDA&t=174s) | Early automobiles | Greater engine compression made resistance to knock a design challenge. |
 | [5:58](https://www.youtube.com/watch?v=IV3dnLzthDA&t=358s) | Octane ratings | Fuel performance is a measured resistance to knock, not a statement of literal fuel composition. |
 | [7:08](https://www.youtube.com/watch?v=IV3dnLzthDA&t=428s) | Additive research | Kettering's team found tetraethyllead effective in 1921, but its toxic properties were already a concern. |
 | [10:30](https://www.youtube.com/watch?v=IV3dnLzthDA&t=630s) | Occupational and public risks | Industrial exposure and public demonstrations of supposed safety were different from long-term population evidence. |
-| [12:46](https://www.youtube.com/watch?v=IV3dnLzthDA&t=766s) | Clean measurements | Removing contamination enabled precise dating; Patterson then investigated industrial lead in the environment. |
+| [12:46](https://www.youtube.com/watch?v=IV3dnLzthDA&t=766s) | Clean measurements | Removing contamination enabled precise dating; [Patterson](../../02-people/clair-patterson.md) then investigated industrial lead in the environment. |
 | [14:51](https://www.youtube.com/watch?v=IV3dnLzthDA&t=891s) | Ocean and ice records | Compare historical deposition and spatial distributions to separate background from pollution. |
 | [16:03](https://www.youtube.com/watch?v=IV3dnLzthDA&t=963s) | Health and epidemiology | Childhood exposure is especially harmful; population impact estimates require assumptions and uncertainty. |
 | [20:11](https://www.youtube.com/watch?v=IV3dnLzthDA&t=1211s) | Refrigerants | CFC stability was valuable in appliances but became a liability in the atmosphere. |
@@ -92,7 +97,7 @@ Tetraethyllead, Pb(C2H5)4 (TEL), is an organometallic compound, not metallic lea
 
 ### How lead established the age of Earth
 
-[Clair Patterson](../../02-people/clair-patterson.md) used isotope analysis and rigorous contamination control. Uranium-238 ultimately produces lead-206 and uranium-235 produces lead-207. Thorium-232 produces lead-208. Zircon often incorporates uranium and excludes much initial lead, but that is not an absolute guarantee of zero nonradiogenic lead. Meteorites supply a record of the early solar system. Patterson's 1956 paper estimated 4.55 ± 0.07 billion years; it did not date the Canyon Diablo impact itself. See [radiogenic isotopes](../../03-discoveries-and-theories/radiogenic-isotopes.md), [uranium](../../12-chemistry-and-elements/elements/uranium.md), [lead](../../12-chemistry-and-elements/elements/lead.md) and the [1956 paper record](../../09-research-and-sources/primary-sources/patterson-age-meteorites-earth-1956.md).
+[Clair Patterson](../../02-people/clair-patterson.md) used isotope analysis and rigorous contamination control. Uranium-238 ultimately produces lead-206 and uranium-235 produces lead-207. Thorium-232 produces lead-208. Zircon often incorporates uranium and excludes much initial lead, but that is not an absolute guarantee of zero nonradiogenic lead. Meteorites supply a record of the early solar system. [Patterson](../../02-people/clair-patterson.md)'s 1956 paper estimated 4.55 ± 0.07 billion years; it did not date the Canyon Diablo impact itself. See [radiogenic isotopes](../../03-discoveries-and-theories/radiogenic-isotopes.md), [uranium](../../12-chemistry-and-elements/elements/uranium.md), [lead](../../12-chemistry-and-elements/elements/lead.md) and the [1956 paper record](../../09-research-and-sources/primary-sources/patterson-age-meteorites-earth-1956.md).
 
 ### Lead and public health
 
@@ -102,7 +107,7 @@ A 2022 study estimated historical childhood exposure for over 170 million US res
 
 ### A second technological tradeoff: refrigerants
 
-Midgley's team developed CFC refrigerants as comparatively less flammable and acutely hazardous alternatives in the late 1920s. Their chemical persistence allowed atmospheric transport to the stratosphere, where ultraviolet light can release chlorine radicals. Those radicals can catalyze ozone destruction, reducing the shield against ultraviolet radiation. CFCs are also greenhouse gases. The 1987 Montreal Protocol initiated coordinated control. See [CFC refrigerants](../../05-technologies/cfc-refrigerants.md) and [EPA ozone-depleting substances](https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances). Ozone depletion and climate warming are distinct phenomena.
+[Midgley](../../02-people/thomas-midgley-jr.md)'s team developed CFC refrigerants as comparatively less flammable and acutely hazardous alternatives in the late 1920s. Their chemical persistence allowed atmospheric transport to the stratosphere, where ultraviolet light can release chlorine radicals. Those radicals can catalyze ozone destruction, reducing the shield against ultraviolet radiation. CFCs are also greenhouse gases. The 1987 Montreal Protocol initiated coordinated control. See [CFC refrigerants](../../05-technologies/cfc-refrigerants.md) and [EPA ozone-depleting substances](https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances). Ozone depletion and climate warming are distinct phenomena.
 
 ## People and elements
 
@@ -116,11 +121,11 @@ Midgley's team developed CFC refrigerants as comparatively less flammable and ac
 
 | Location | Science or historical association |
 | --- | --- |
-| [Beaver Falls, Pennsylvania](../../08-places-and-maps/places/beaver-falls.md) | Midgley's birthplace, 1889 (locality pin). |
-| [Cornell University](../../08-places-and-maps/institutions/cornell-university.md) | Midgley's mechanical engineering education, graduated 1911. |
+| [Beaver Falls, Pennsylvania](../../08-places-and-maps/places/beaver-falls.md) | [Midgley](../../02-people/thomas-midgley-jr.md)'s birthplace, 1889 (locality pin). |
+| [Cornell University](../../08-places-and-maps/institutions/cornell-university.md) | [Midgley](../../02-people/thomas-midgley-jr.md)'s mechanical engineering education, graduated 1911. |
 | [Dayton, Ohio](../../08-places-and-maps/places/dayton-ohio.md) | Delco research and first retail sale of leaded gasoline, 1923 (city proxy). |
-| [University of Chicago](../../08-places-and-maps/institutions/university-of-chicago.md) | Patterson's doctoral research, PhD 1951. |
-| [Caltech, Pasadena](../../08-places-and-maps/institutions/caltech.md) | Patterson joined 1952; meteorite dating and lead pollution work. |
+| [University of Chicago](../../08-places-and-maps/institutions/university-of-chicago.md) | [Patterson](../../02-people/clair-patterson.md)'s doctoral research, PhD 1951. |
+| [Caltech, Pasadena](../../08-places-and-maps/institutions/caltech.md) | [Patterson](../../02-people/clair-patterson.md) joined 1952; meteorite dating and lead pollution work. |
 
 Further geography to resolve: the specific Dayton laboratory and first service station, 1924 New Jersey production facility, and individual ocean/ice sampling sites. Do not interpret the locality or campus markers as the exact historic rooms.
 
@@ -129,7 +134,7 @@ Further geography to resolve: the specific Dayton laboratory and first service s
 - 1921 — GM team identifies TEL's antiknock properties; 1923 — first retail sale in Dayton.
 - 1924–1925 — poisoning incidents and public-health controversy.
 - 1928 — CFC refrigerant development; 1930 — public introduction.
-- 1956 — Patterson publishes Earth-age estimate.
+- 1956 — [Patterson](../../02-people/clair-patterson.md) publishes Earth-age estimate.
 - 1987 — Montreal Protocol agreed; 2021 — leaded road petrol ends globally.
 - 2022 — Veritasium video and McFarland et al. childhood-exposure study.
 

@@ -11,3 +11,5 @@ For every person record, preserve the canonical ID and curate `born`, `died`, an
 Dates preserve original calendars and precision; use year-only or approximate dates for uncertain records rather than fabricate a full date. Source dates can be displayed alongside curated dates. Never merge automatically based on Wikidata alone.
 
 Repeat this enrichment check for each new biography or element. Keep media URLs and attribution in GitHub rather than duplicating binary assets; hosting may cache appropriately sized thumbnails. Before publication, validate YAML, canonical ID uniqueness, relative links, coordinate ranges, and individual file-page license.
+
+Use the [media search ladder](learning-path-visual-links.md#media-search-ladder) before concluding that an image is unavailable; document each source and retain link-only access for uncertain rights.

@@ -11,19 +11,39 @@ status: developing
 
 ## Source
 
-Sam Kean, *The Disappearing Spoon*, chapter 1. The existing chapter summary is retained; the additions below are supplementary study notes, not a verified exhaustive inventory of the audiobook.
+Sam Kean, *The Disappearing Spoon*, chapter 1. The listening guide synthesizes the earlier notes, accessible chapter summaries, and independent references; not a verified full audiobook transcript.
+
+## Listening summary
+
+### Reading the map of matter
+
+What if you could predict how an unfamiliar material would behave simply by knowing where it belongs on a chart? That is the promise of the [periodic table](../../../03-discoveries-and-theories/periodic-table.md). Each box represents an element, defined by the number of protons in its nucleus. Move across a row and the proton count increases. In an ordinary neutral atom, so does the electron count. Move down a column, though, and you encounter a recurring pattern in the arrangement of outer electrons. This repetition helps explain why some elements produce remarkably similar kinds of chemical reactions.
+
+Consider sodium and chlorine. A sodium atom can lose an electron while a chlorine atom can gain one. The resulting charged particles attract and arrange themselves in a repeating crystal. The compound, sodium chloride, has properties that are quite different from either of the elements alone. It is an example of a larger principle: understanding a substance requires more than counting its constituent atoms. We must understand how they are connected.
+
+### When chemistry becomes physics
+
+On the far right are the [noble gases](../../../03-discoveries-and-theories/noble-gases.md). Their particularly stable electron arrangements make ordinary chemical reactions uncommon, although some heavier members can form compounds. [Helium](../../../12-chemistry-and-elements/elements/helium.md) is an interesting case because its weak interactions make it unusually hard to liquefy. In [Leiden](../../../08-places-and-maps/places/leiden.md), very low temperatures made it possible to investigate electrical resistance in mercury. Under suitable conditions, that resistance vanishes: superconductivity. Liquid helium itself exhibits another surprising phenomenon, [superfluidity](../../../03-discoveries-and-theories/superfluidity.md), in which it can flow without ordinary viscous dissipation. Neither effect means helium has suddenly become highly chemically reactive. These are collective physical properties that emerge in cold matter, where quantum effects become important on a larger scale.
+
+### The language of bonds
+
+The chemist [Gilbert N. Lewis](../../../02-people/gilbert-n-lewis.md) helped make sense of the relationship between electrons and bonds. Imagine two atoms sharing a pair of electrons, rather than transferring an electron entirely from one to the other. That is the central idea behind a covalent bond. Lewis extended this thinking to acids and bases: a Lewis acid accepts an electron pair, while a Lewis base supplies one. This allows us to describe reactions that need not involve the usual transfer of a hydrogen ion.
+
+The same logic helps explain why the table is not a simple rectangle. For transition metals and especially the lanthanides, added electrons can occupy more internal orbitals. Their outer chemistry may remain similar across several neighboring elements. Separating rare-earth elements is therefore not simply a matter of knowing their atomic numbers; chemists need processes that exploit small differences in behavior.
+
+### Another set of shells
+
+The physicist [Maria Goeppert Mayer](../../../02-people/maria-goeppert-mayer.md) helped uncover a striking parallel inside the nucleus. Her career included long periods when women faced institutional barriers to paid academic work. She shared the 1963 Nobel Prize in Physics for the nuclear shell model. Protons and neutrons can occupy nuclear energy levels. Certain counts give especially stable configurations, called magic numbers. This is a separate model from the electron shells responsible for ordinary chemistry. For example, an oxygen nucleus with eight protons and eight neutrons has closed shells in the nuclear model. The number of neutrons can vary without changing the elemental identity; these variants are isotopes. Nuclear stability is also relevant to the elements made in stars, though stellar reaction pathways, not shell closure alone, explain cosmic abundances.
+
+The table therefore connects three scales: nuclear structure determines which element we have, electron structure shapes its chemistry, and collective behavior creates properties of materials. Learning to move between those scales makes the chart a remarkably useful map, rather than a list to memorize.
+
+## Listening summary sources
+
+- [Book and chapter coverage catalog](../../../09-research-and-sources/books/the-disappearing-spoon.md), accessed 2026-12-24. Original educational synthesis; full text/audio not consulted. The semiconductor timeline and earlier periodic classifications extend the chapter for study.
 
 ## Topics Covered
 
 Periodic organization, bonding, cryogenic physics, and nuclear structure.
-
-## Summary
-
-Kean starts with the odd shape of the periodic table. Its columns group elements with similar outer-electron arrangements, so an element’s position gives clues about how it reacts. Noble gases such as helium have filled outer shells and rarely react under ordinary conditions. Sodium readily loses an electron, while chlorine readily gains one. The resulting ions attract each other, forming sodium chloride. [Chapter excerpt](https://www.abebooks.com/9780316051644/Disappearing-Spoon-True-Tales-Madness-0316051640/plp#:~:text=Geography%20Is%20Destiny)
-
-The chapter uses helium to show what can happen even when an element is chemically quiet. Liquid helium made it possible to cool mercury until the mercury became superconducting. At still lower temperatures, liquid helium itself can become a superfluid. Kean then turns to the center and bottom of the table, where transition metals and lanthanides can resemble their neighbors because added electrons often occupy orbitals farther inside the atom. [Chapter excerpt](https://www.abebooks.com/9780316051644/Disappearing-Spoon-True-Tales-Madness-0316051640/plp#:~:text=Geography%20Is%20Destiny)
-
-Two scientists give the chapter its historical thread. **Gilbert N. Lewis** used electrons to explain bonding and broadened the definition of an acid. In his model, a base supplies an electron pair and an acid accepts it to form a bond. **Maria Goeppert Mayer** worked without pay for much of her early career and helped develop the nuclear shell model, which explains why certain numbers of protons or neutrons give nuclei extra stability. She shared the 1963 Nobel Prize in Physics. [Chapter excerpt](https://www.abebooks.com/9780316051644/Disappearing-Spoon-True-Tales-Madness-0316051640/plp#:~:text=Geography%20Is%20Destiny) · [IUPAC definition of a Lewis acid](https://goldbook.iupac.org/terms/view/L03508/html)
 
 ## What to remember
 

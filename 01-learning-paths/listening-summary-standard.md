@@ -4,7 +4,7 @@ Applies to every new or substantively revised learning-path entry, including boo
 
 ## Required section
 
-Use the exact level-two heading **Listening summary** after source and coverage information and before reference tables. Nest optional spoken headings at level three. Write complete, original, coherent paragraphs that work without a screen. A short source note and detailed evidence, timelines, exercises, maps and cross-references remain separate. The Atlas extracts this section for read-aloud; do not duplicate the same narrative elsewhere.
+Use the exact level-two heading **Listening summary** after source and coverage information and before reference tables. Nest optional spoken headings at level three. Write complete, original, coherent paragraphs that work without a screen. A short source note and detailed evidence, timelines, exercises, maps and cross-references remain separate. The Atlas defaults to this section for read-aloud; extended and selected-section reading can include other eligible prose without duplication.
 
 ## Editorial requirements
 
@@ -21,3 +21,31 @@ The reference pilot is [Veritasium: rainbows](veritasium/rainbows-and-light.md).
 ## Links and visual aids
 
 Follow the [learning-path links and visual enrichment standard](../_schemas/learning-path-visual-links.md): link each unambiguous known biography mention with normal relative Markdown, request a vetted first-mention portrait for Atlas, and separate visual captions from spoken text.
+
+
+## Extended reading and section selection
+
+Keep the required Listening summary as the conversational default. Write supplemental historical, scientific and engineering explanations as ordinary level-two sections after it, with level-three headings as needed. Extended reading combines the summary and eligible supplemental prose; selected-section reading allows learners to choose an individual heading, including optional review exercises. Use complete prose and meaningful canonical link labels. Do not duplicate the listening summary simply to enable extended reading.
+
+The Atlas skips tables, fenced code, diagrams, reference/navigation sections, maps and citation-only material by default. Keep references in their own sections or as separate trailing links; avoid raw URLs or dense citations in the narrative. A scientific diagram can have a separate natural-language explanation rather than an automatically narrated caption. Review and exercises are selectable separately, not included in extended reading by default.
+
+Optional author instructions are standalone Markdown comments immediately following a heading (blank lines allowed):
+
+```markdown
+## Additional explanation
+<!-- narration: extended -->
+
+Original explanatory prose.
+
+## Review exercises
+<!-- narration: review -->
+
+Optional questions.
+
+## References
+<!-- narration: skip -->
+```
+
+An instruction applies to that heading and its descendants, until the next heading of equal or higher level. Skip takes precedence over descendant instructions. Use extended only for eligible explanatory prose, and never to force tables or source lists into playback. No new canonical YAML fields are required. Markdown comments are hidden in the Atlas rendered view.
+
+The Atlas's [narration implementation standard](https://science-atlas-knowledge.linenhatch13.chatgpt.site/docs/narration-standard.md) documents voice selection, playback pacing, Follow text, individual reading scopes and SSML export. Device voice preferences and progress are browser-local and are not part of the canonical repository.

@@ -17,7 +17,7 @@ IDENT = re.compile(r"^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*-\d+$")
 EDGE = re.compile(r"^\s*([A-Z][A-Z0-9-]*-\d+)\s*\|")
 LINK = re.compile(r"(?<!!)\[[^\]\n]+\]\(([^)\s]+)(?:\s+[\"'][^)]*[\"'])?\)")
 EXPECTED = {"person":"PER", "discovery":"CON", "experiment":"EXP", "technology":"TEC",
-            "mathematics":"MAT", "place":"PLC", "source":"SRC", "element":"ELM", "connection-tree":"CT"}
+            "mathematics":"MAT", "place":"PLC", "source":"SRC", "element":"ELM", "compound":"CMP", "mixture":"MIX", "connection-tree":"CT"}
 STATUSES = {"stub","developing","reviewed","well-sourced"}
 
 def dump(value):
@@ -97,6 +97,55 @@ def build(root, destination, revision=None):
             issue(errors,rel,"Element ID/atomic number mismatch")
         docs[ident]={"id":ident,"name":name,"type":typ,"status":status,"path":rel,"metadata":meta,"front":m[1],"body":src[m.end():],"line_offset":src[:m.end()].count("\n")}
         by_path[rel]=ident
+    mixture_graph={}
+    for ident,d in docs.items():
+        m=d["metadata"]; rel=d["path"]; typ=d["type"]
+        if typ not in ("compound","mixture"): continue
+        folder="compounds" if typ=="compound" else "mixtures"
+        if not rel.startswith(f"12-chemistry-and-elements/{folder}/"):
+            issue(errors,rel,"Chemical record in wrong folder")
+        if typ=="compound":
+            if not all(isinstance(m.get(k),str) and m[k].strip() for k in ("formula","structure")):
+                issue(errors,rel,"Compound requires formula and structure")
+            els=m.get("element_ids")
+            if not isinstance(els,list) or not els or any(not isinstance(x,str) or docs.get(x,{}).get("type")!="element" for x in els):
+                issue(errors,rel,"Compound requires valid element IDs")
+            elif len(els)!=len(set(els)):
+                issue(errors,rel,"Duplicate constituent element")
+        else:
+            if any(k in m for k in ("formula","smiles","structure")):
+                issue(errors,rel,"Mixture must not have a single molecular formula or structure")
+            if not isinstance(m.get("composition_kind"),str) or not m["composition_kind"].strip():
+                issue(errors,rel,"Mixture requires composition kind")
+            parts=m.get("components"); mixture_graph[ident]=[]
+            if not isinstance(parts,list):
+                issue(errors,rel,"Mixture components must be a list");continue
+            seen=set()
+            for part in parts:
+                if not isinstance(part,dict):
+                    issue(errors,rel,"Invalid mixture component");continue
+                target=part.get("id")
+                if not isinstance(target,str) or target==ident or docs.get(target,{}).get("type") not in ("compound","mixture","element"):
+                    issue(errors,rel,"Invalid mixture component ID");continue
+                if target in seen: issue(errors,rel,"Duplicate mixture component")
+                seen.add(target)
+                if docs[target]["type"]=="mixture": mixture_graph[ident].append(target)
+                if not isinstance(part.get("role"),str) or not part["role"].strip():
+                    issue(errors,rel,"Mixture component requires role")
+                numeric=[part[k] for k in ("minimum","maximum","nominal") if k in part]
+                if numeric:
+                    if part.get("basis") not in ("volume_percent","mass_percent","mole_percent") or any(type(v) not in (int,float) or not 0<=v<=100 for v in numeric):
+                        issue(errors,rel,"Invalid mixture composition basis or bounds")
+                    elif part.get("minimum",0)>part.get("maximum",100) or not part.get("minimum",0)<=part.get("nominal",part.get("minimum",0))<=part.get("maximum",100):
+                        issue(errors,rel,"Inconsistent mixture composition bounds")
+    def check_cycle(node,active,done):
+        if node in active:
+            issue(errors,docs[node]["path"],"Mixture composition cycle");return
+        if node in done:return
+        for child in mixture_graph.get(node,[]):check_cycle(child,active|{node},done)
+        done.add(node)
+    done=set()
+    for node in mixture_graph:check_cycle(node,set(),done)
     destination.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=destination) as td:
         stage=Path(td); db=sqlite3.connect(stage/"history-of-science.sqlite")
@@ -117,7 +166,7 @@ def build(root, destination, revision=None):
                            (ident,namespace,normalized,origin))
             for namespace, in db.execute("SELECT namespace FROM external_identifiers WHERE entity_id=? GROUP BY namespace HAVING count(DISTINCT value)>1",(ident,)):
                 issue(warnings,rel,f"Conflicting external identity claims: {namespace}")
-            labels = sorted({(k,str(v)) for k in ("aliases","fields","tags","roles","symbol","classification") for v in values(m.get(k)) if v not in (None,"")})
+            labels = sorted({(k,str(v)) for k in ("aliases","fields","tags","roles","symbol","classification","formula","composition_kind") for v in values(m.get(k)) if v not in (None,"")})
             db.executemany("INSERT INTO entity_labels VALUES (?,?,?)",[(ident,k,v) for k,v in labels])
             db.execute("INSERT INTO entity_search VALUES (?,?,?,?)",(ident,d["name"]," ".join(v for k,v in labels),d["body"]))
             for k in ("date","born","died","discovery_year","published"):

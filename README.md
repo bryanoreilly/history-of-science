@@ -25,7 +25,7 @@ The repository is the knowledge base. Books, videos, courses, lectures, and play
 09-research-and-sources/     Bibliography, source records, and research questions
 10-review/                   Quizzes, flashcards, and review guides
 11-simulations/              Simulation candidates for future interactive work
-12-chemistry-and-elements/  Chemistry topic index and canonical element records
+12-chemistry-and-elements/  Chemistry index, canonical elements, compounds and mixtures
 _templates/                  Markdown templates for new records
 _schemas/                    Repository conventions and lightweight schemas
 ```

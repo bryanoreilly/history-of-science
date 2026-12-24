@@ -9,7 +9,45 @@ status: developing
 
 # Chapter 5 — Elements in Times of War
 
-## Chapter summary
+## Listening summary
+
+### When an element becomes a strategic resource
+
+In the previous chapter, we explored how the universe made the elements. Now imagine that those elements are sitting inside minerals in the ground. Their existence alone does not make them useful. People have to find deposits, separate the right substances, and learn what each material can do. The ability to do so can shape economies, agriculture, diplomacy and conflict.
+
+Consider nitrogen. Nearly four-fifths of the atmosphere consists of nitrogen gas. Yet most plants cannot simply use that gas directly. The two nitrogen atoms are held together by a particularly strong bond. Industrial chemistry overcame part of this obstacle by turning [nitrogen](../../../12-chemistry-and-elements/elements/nitrogen.md) and [hydrogen](../../../12-chemistry-and-elements/elements/hydrogen.md) into ammonia. Fritz Haber demonstrated the underlying chemistry, while Carl Bosch and his colleagues developed industrial-scale production. Ammonia became foundational to modern fertilizer manufacture.
+
+Haber's career also demonstrates the ethical complexity of applied science. He supported chemical warfare during the First World War. The agricultural achievement and the wartime decisions are historically connected through one scientist and an industrial society, but the latter was not an inevitable outcome of the former. A physical discovery does not determine how people should use it.
+
+### The importance of properties, not just rarity
+
+Think about a cutting tool that must keep its shape while rubbing against metal and becoming hot. Ordinary materials can soften or wear rapidly. Certain metals and compounds are useful because they resist those stresses.
+
+[Tungsten](../../../12-chemistry-and-elements/elements/tungsten.md) has an exceptionally high melting point; its carbide is a hard compound used in wear-resistant tools. Molybdenum is another metal in the same periodic-table group and helps improve certain steels. These different uses illustrate why engineers select materials for a combination of properties, not simply for their melting point. During wartime, demand for such materials and access to ore deposits became strategic concerns. The struggle over Portuguese tungsten illustrates the influence that trade and geography could have on industry.
+
+There is a useful historical connection here. The Elhuyar brothers obtained tungsten metal from a mineral in Spain in 1783. The chemistry that made a new element recognizable later became part of an industrial supply chain its discoverers could hardly have imagined.
+
+### Three metals, three very different jobs
+
+[Gadolinium](../../../12-chemistry-and-elements/elements/gadolinium.md) has strong magnetic properties. In some MRI examinations, a carefully designed gadolinium-containing compound affects how nearby hydrogen nuclei return toward equilibrium after being disturbed by a radio-frequency pulse. That changes image contrast. The agent is a compound, not a piece of elemental gadolinium placed in the body.
+
+[Neodymium](../../../12-chemistry-and-elements/elements/neodymium.md) demonstrates a different relationship between electron structure and technology. Neodymium ions in suitable crystals can help generate laser light. In a different combination, neodymium, iron and boron make powerful permanent magnets. One element can therefore serve distinct jobs depending on its chemical and physical surroundings.
+
+[Scandium](../../../12-chemistry-and-elements/elements/scandium.md) is useful in some aluminum alloys. Small additions influence the internal structure and strength of the metal. Its discovery also tested a prediction that [Dmitri Mendeleev](../../../02-people/dmitri-mendeleev.md) made when he organized the periodic table. The historical identification of an element and the engineering development of a useful alloy may be separated by many decades.
+
+The names can be confusing. Gadolinium is not gallium, the low-melting metal we encountered in the book's disappearing-spoon story. Nor is it palladium. The periodic table assigns each its own proton count and distinctive chemical behavior.
+
+### The human side of a supply chain
+
+An electronic device also connects us to mining and metallurgy. Coltan is a term for ores or concentrates containing tantalum and niobium minerals; it is not an element. Tantalum can be useful in compact capacitors, while niobium has major applications in steels. Kean links mineral demand to conflict and exploitation in the Democratic Republic of the Congo. The connection is real, but the conflict has multiple causes, and not all mining there finances armed groups.
+
+Follow an object backward from the product to the processed material, the ore, the mine and the people working in the supply chain. This chapter reminds us that materials science is not isolated from history. When a new property becomes technologically valuable, the consequences can reach far beyond the laboratory.
+
+## Listening summary sources
+
+- [Book and chapter coverage catalog](../../../09-research-and-sources/books/the-disappearing-spoon.md), accessed 2026-12-24. Original companion explanation based on published coverage and independent references below; full audiobook and book text were not consulted.
+
+## Chapter notes
 
 Chapter 4 asked where nuclei came from. Chapter 5 asks what happens once people can **identify, separate and use** particular elements. Kean moves from the conflicting legacies of industrial chemistry to competition over metal supplies, then to the range of uses for less familiar elements. The recurring lesson is that a useful property creates demand, but geology, refining, trade and political decisions determine who can meet it.
 

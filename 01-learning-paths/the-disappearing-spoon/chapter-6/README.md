@@ -17,6 +17,42 @@ These are original study notes on [Sam Kean’s Chapter 6](https://samkean.com/b
 
 **Learn first:** The proton count gives the atomic number; changing the neutron count makes a different isotope of the same element. **Recommended:** [Chapter 3’s periodic-table story](../chapter-3/README.md) and [Chapter 4’s isotope examples](../chapter-4/README.md).
 
+## Listening summary
+
+### A table with missing numbers
+
+Imagine that the periodic table is a row of numbered houses. You can see houses sixty and sixty-two, but the space for sixty-one is empty. How can you be confident the missing number really belongs there?
+
+In the nineteenth century, [Dmitri Mendeleev](../../../02-people/dmitri-mendeleev.md) organized elements partly by their chemical behavior and atomic weights, making remarkably useful predictions. In 1913 and 1914, [Henry Moseley](../../../02-people/henry-moseley.md) used characteristic X-rays to reveal a more fundamental ordering. When elements emit X-rays from transitions involving inner electrons, the measured energies follow a pattern tied to nuclear charge. In modern terms, that charge tells us how many protons are in the nucleus.
+
+This changed the status of a gap in the [periodic table](../../../03-discoveries-and-theories/periodic-table.md). It was no longer merely an awkward gap between substances with different weights. There was a particular missing atomic number to look for. [Moseley](../../../02-people/henry-moseley.md) died during the First World War in 1915, before seeing the remaining gaps filled. His measurements continued to guide later researchers.
+
+### Why atoms of one element can have different masses
+
+An element is defined by its proton count, but nuclei also contain neutrons. James Chadwick's discovery of the neutron in 1932 helped explain why atoms of the same element could have different masses. We call those variations isotopes.
+
+Think of two nuclei containing the same number of protons. Add a neutron to one and it is still the same element, though it may have a different stability or radioactive lifetime. Change the number of protons and it becomes an entirely different element. Radioactive decay can therefore alter the identity of an atom, while ordinary chemical reactions cannot.
+
+The distinction is central to what happened next. In 1938, Otto Hahn and Fritz Strassmann found evidence of unexpectedly light products in work with [uranium](../../../12-chemistry-and-elements/elements/uranium.md). Lise Meitner and Otto Frisch explained the result as nuclear fission. Instead of simply modifying a large nucleus, the process splits it into smaller nuclei. The difference in nuclear binding energy means that a substantial amount of energy can be released.
+
+### Nuclear science changes history
+
+The discoveries opened new possibilities for energy research and for military applications. During the Second World War, enormous government programs brought scientists, engineers and industrial workers together. Uranium and the newly identified element [plutonium](../../../12-chemistry-and-elements/elements/plutonium.md) became central to the Manhattan Project. Its culmination in the atomic bombings of Hiroshima and Nagasaki brought devastating human consequences. The episode illustrates how fundamental discoveries can become entangled with political decisions, and why scientific responsibility cannot end at the walls of a laboratory.
+
+The research also required new ways of calculating complicated physical problems. The Monte Carlo method uses repeated randomized trials to estimate quantities that are difficult to calculate directly. Think of estimating the probability of winning a card game by shuffling and playing it thousands of times. Each game is uncertain, but an average across many trials can become informative. The technique now appears in fields as diverse as statistics, engineering, finance and medical research.
+
+### The missing element that finally appeared
+
+Return to the empty house between [neodymium](../../../12-chemistry-and-elements/elements/neodymium.md) and samarium. Researchers Jacob Marinsky, Lawrence Glendenin and Charles Coryell identified [promethium](../../../12-chemistry-and-elements/elements/promethium.md), element sixty-one, in 1945 at Oak Ridge. Their discovery was publicly announced in 1947. All isotopes of promethium are radioactive, which helps explain why it was so elusive in the search for stable rare-earth minerals.
+
+The announcement did not receive the extraordinary public attention that the new atomic age had attracted. Yet this was a scientific achievement in its own right: a predicted gap in the table had been filled. Modern research continues to investigate how promethium behaves chemically, including a 2024 study of its ions in solution.
+
+There are two separate frontiers here. One is filling the missing spaces within a known range of atomic numbers. The other is extending the table beyond the heaviest element scientists had previously identified. Chapter 7 takes us to that second frontier, where discovery itself became an international competition.
+
+## Listening summary sources
+
+- [Book and chapter coverage catalog](../../../09-research-and-sources/books/the-disappearing-spoon.md), accessed 2026-12-24. Original companion explanation based on published coverage and independent references below; full audiobook and book text were not consulted.
+
 ## From a missing number to new elements
 
 | Milestone | What changed |

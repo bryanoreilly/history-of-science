@@ -17,3 +17,12 @@ Independent reference links retained in each chapter, including IUPAC Lewis acid
 - [Chapter 1](../../01-learning-paths/the-disappearing-spoon/chapter-1/README.md)
 - [Chapter 2](../../01-learning-paths/the-disappearing-spoon/chapter-2/README.md)
 - [Chapter 3](../../01-learning-paths/the-disappearing-spoon/chapter-3/README.md)
+
+## Chapters 4–7 — listening narratives
+
+Accessed 2026-12-24: [LitCharts 4](https://www.litcharts.com/lit/the-disappearing-spoon/chapter-4-where-atoms-come-from-we-are-all-star-stuff), [SuperSummary Part 2](https://www.supersummary.com/the-disappearing-spoon/part-2/) (accessible coverage for Chapters 4–7), and the author’s chapter order. These are topic guides, not transcripts. Independent sources in the chapter records support the science and chronology; modern neutron-star, promethium and IUPAC updates are explicitly supplementary.
+
+- [Chapter 4](../../01-learning-paths/the-disappearing-spoon/chapter-4/README.md)
+- [Chapter 5](../../01-learning-paths/the-disappearing-spoon/chapter-5/README.md)
+- [Chapter 6](../../01-learning-paths/the-disappearing-spoon/chapter-6/README.md)
+- [Chapter 7](../../01-learning-paths/the-disappearing-spoon/chapter-7/README.md)

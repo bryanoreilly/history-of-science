@@ -13,7 +13,7 @@ status: stub
 
 ## Source and coverage
 
-This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The individual book entries and page numbers have not been examined; the resources below are independent suggested connections, not a verified list of the book's contents. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
+This is an original study-route scaffold based on the chronological section range in the [2014 edition catalog](../../09-research-and-sources/books/dk-the-science-book.md). The supplied contents spreads now verify entry starting pages and credited names; the individual reading pages have not been examined. The related resources below are independent suggestions, not evidence of book coverage. A source-specific listening summary will be added to each big-idea entry once its text or other adequate evidence is available. No reading progress is implied.
 
 ## Study focus
 
@@ -59,4 +59,12 @@ Sketch two ways to explain an apparent motion in the sky. Identify one additiona
 
 ## Individual big ideas
 
-No individual book entries have been reviewed yet. Add independently sourced pages for the actual ideas as they are studied, with a verified title and edition/page locator. Link them here without changing this era's ID or inferring personal completion.
+[Complete DK timeline](timeline.md) · 7 cataloged ideas in this period. Entries are contents-only stubs pending research.
+
+- [1. Predicting solar eclipses](entries/0001.md) — p. 20; Thales of Miletus
+- [2. Four classical roots of matter](entries/0002.md) — p. 21; Empedocles
+- [3. Earth's circumference](entries/0003.md) — p. 22; Eratosthenes
+- [4. Human origins and animal relationships](entries/0004.md) — p. 23; Al-Tusi
+- [5. Buoyancy and displaced liquid](entries/0005.md) — p. 24; Archimedes
+- [6. Sunlight and moonlight](entries/0006.md) — p. 26; Zhang Heng
+- [7. Rectilinear light and vision](entries/0007.md) — p. 28; Alhazen

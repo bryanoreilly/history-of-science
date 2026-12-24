@@ -2,7 +2,7 @@
 
 A chronological and interconnected knowledge base for studying the people, places, experiments, mathematics, discoveries, technologies, sources, and historical circumstances through which scientific knowledge developed.
 
-The repository is the knowledge base. Books, videos, courses, lectures, and playlists are learning paths through it.
+The repository is the knowledge base. Books, videos, courses, lectures, and playlists are [Learning Companions](01-learning-paths/README.md) (learning paths) through it.
 
 ## Organizing Axes
 

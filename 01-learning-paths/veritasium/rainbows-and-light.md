@@ -130,3 +130,7 @@ Creator chapter markers from the video description; source catalog records the i
 - [OpenStax, University Physics, Dispersion](https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion) — wavelength-dependent refractive index, Snell's law.
 - [Wilson, Nobel lecture, 1927](../../09-research-and-sources/primary-sources/wilson-cloud-chamber-1927.md) — historical first-person account.
 - [Typed relationship tree](../../07-connections/concept-trees/rainbow-optics.md).
+
+## Chemistry companion
+
+[Water](../../12-chemistry-and-elements/compounds/water.md) and [atmospheric air](../../12-chemistry-and-elements/mixtures/atmospheric-air.md) connect the optical boundary to material composition. [Chemical foundations sources](../../09-research-and-sources/primary-sources/chemical-foundations-reference.md).

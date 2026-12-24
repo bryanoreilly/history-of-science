@@ -26,3 +26,7 @@ The scan connects helium’s solar identification with its origin and recovery o
 3. Are the Sun fusing hydrogen into helium and rocks producing helium by alpha decay the same process? Both change nuclei, but one joins light nuclei while the other emits a helium-4 nucleus from a heavier one.
 
 [Source record: scanned Hydrogen and Helium entries](../../09-research-and-sources/books/the-elements-theodore-gray.md). Study notes are original; the scans are not reproduced.
+
+## Chemistry companion
+
+[Water](../../12-chemistry-and-elements/compounds/water.md), [methane](../../12-chemistry-and-elements/compounds/methane.md), [natural gas](../../12-chemistry-and-elements/mixtures/natural-gas.md). [Evidence catalog](../../09-research-and-sources/primary-sources/chemical-foundations-reference.md).

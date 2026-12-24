@@ -36,3 +36,7 @@ products required.
 
 - [Linde, history and technological progress of air separation, pp. 3–5](https://assets.linde.com/-/media/global/engineering/engineering/home/products-and-services/process-plants/air-separation-plants/air-separation-plants-history-and-technological-progress-2019.pdf).
 - [Linde Engineering, Air separation plants](https://www.linde-engineering.com/products-and-services/process-plants/air-separation-plants).
+
+## Canonical feed mixture
+
+[Atmospheric air](../12-chemistry-and-elements/mixtures/atmospheric-air.md) and [nitrogen](../12-chemistry-and-elements/elements/nitrogen.md).

@@ -11,7 +11,33 @@ status: developing
 
 ## First listening pass
 
-This is a companion to the opening of [Sam Kean's Chapter 3](https://samkean.com/books/the-disappearing-spoon/table-of-contents/), not a transcript or a completed chapter summary. The Lavoisier-to-Mendeleev timeline supplies historical context. Add the listener's takeaways from the rest of the chapter on the next pass.
+This is a companion study guide to [Sam Kean's Chapter 3](https://samkean.com/books/the-disappearing-spoon/table-of-contents/), not a transcript. Published chapter summaries support the topic coverage, and independent sources support the science and historical context; exact page and audiobook timestamps are not verified.
+
+## Listening summary
+
+### Where do new elements hide?
+
+Imagine trying to identify a tiny amount of an unfamiliar substance in a mineral that looks much like all the others. To a nineteenth-century chemist, finding a new element could take years of separation and measurements. Two improvements changed that search: instruments for identifying elements, and an organizational system that told scientists what might still be missing.
+
+At Heidelberg, Robert Bunsen and Gustav Kirchhoff used heated samples and a spectroscope to identify distinctive colors. Atoms can emit particular wavelengths when excited electrons drop between energy levels. Splitting light into a spectrum reveals a series of lines that act like a signature. Bunsen and Kirchhoff used this technique in the discovery of cesium and rubidium. It links the chemistry of matter with the physics of light, and eventually with astronomy, where spectra reveal the composition of otherwise unreachable stars. The [Heidelberg historical marker](../../../08-places-and-maps/places/heidelberg-spectroscopy.md) commemorates this connection.
+
+### Turning a collection into a prediction
+
+Earlier, [Antoine-Laurent Lavoisier](../../../02-people/antoine-laurent-lavoisier.md) had organized substances according to what chemists could establish through decomposition and measurement. That was not yet a periodic table. Later, [Stanislao Cannizzaro](../../../02-people/stanislao-cannizzaro.md) helped provide a more consistent basis for comparing atomic weights. [Dmitri Mendeleev](../../../02-people/dmitri-mendeleev.md) credited this intellectual advance. His own scientific career was made possible in large part by his mother, Maria, who traveled with him to obtain an education after the family experienced severe hardship. She died in 1850, the year he entered the Main Pedagogical Institute in St. Petersburg. [Julius Lothar Meyer](../../../02-people/julius-lothar-meyer.md) pursued an independent periodic classification.
+
+The striking innovation of [Mendeleev](../../../02-people/dmitri-mendeleev.md) was to treat a gap in a table as evidence of something that might be discovered rather than as a mistake to hide. Chemical similarities and other patterns helped Mendeleev predict the properties of several unknown elements. Gallium, found by Paul-Émile Lecoq de Boisbaudran in 1875, offered an independent test of the predicted element below aluminium. Subsequent measurements supported the relationship. This is how a scientific framework gains credibility: it makes a prediction before the relevant evidence exists, and researchers can then try to disprove it.
+
+Gallium also supplies the memorable title of the book. It melts just above ordinary room temperature, so a gallium object can lose its solid shape in warm surroundings. It has not dissolved into nothing; the atoms have changed their arrangement and can now move past one another. Melting, dissolution and chemical reaction are three different phenomena.
+
+### A mine that became a scientific treasure
+
+The story of porcelain illustrates another link between materials and discovery. The search for useful ceramic raw materials drew attention to minerals such as feldspar. At the [Ytterby mine](../../../08-places-and-maps/places/ytterby-mine.md) in Sweden, unusual rocks attracted chemical investigation. Johan Gadolin identified a previously unknown earth from a mineral sample in the 1790s. An earth was an oxide-like material, not necessarily an isolated pure element. Further separation and analysis over generations revealed a remarkable family of elements. Yttrium, terbium, erbium and ytterbium carry names derived from the locality. The mine furnished mineral material; the analytical discoveries were made by different researchers in different laboratories.
+
+This is a good place to connect Chapter 1's electron arrangements with Chapter 3's historical puzzle. Rare-earth elements are chemically similar, so early researchers often had mixtures that seemed like single substances. Repeated separations and independent measurements were essential. The modern periodic table ultimately uses atomic number, not atomic weight, as its organizing principle, thanks to work including [Henry Moseley](../../../02-people/henry-moseley.md)'s X-ray measurements. But the earlier table remains an example of the power of prediction. The development of instruments, chemical separation and quantitative patterns transformed a collection of substances into a coherent, testable science.
+
+## Listening summary sources
+
+- [Book and chapter coverage catalog](../../../09-research-and-sources/books/the-disappearing-spoon.md), accessed 2026-12-24. Original educational synthesis; full text/audio not consulted. The semiconductor timeline and earlier periodic classifications extend the chapter for study.
 
 ## Start with the two biographies
 

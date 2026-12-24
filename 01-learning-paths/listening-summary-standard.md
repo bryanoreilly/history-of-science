@@ -17,3 +17,7 @@ Use the exact level-two heading **Listening summary** after source and coverage 
 7. Review by reading it aloud or evaluating it as spoken prose. Confirm that a listener could follow the explanation with the screen off; check source accuracy, completeness, relevant cross-disciplinary connections, heading boundaries, and absence of private progress or copied text. Add concise references, exercises, and graph links separately.
 
 The reference pilot is [Veritasium: rainbows](veritasium/rainbows-and-light.md). Existing entries may have a brief Summary or no comparable narrative; upgrade them selectively when revisiting or through an explicitly authorized backfill. Atlas should label legacy fallback summaries honestly, not imply that all entries meet this standard.
+
+## Links and visual aids
+
+Follow the [learning-path links and visual enrichment standard](../_schemas/learning-path-visual-links.md): link each unambiguous known biography mention with normal relative Markdown, request a vetted first-mention portrait for Atlas, and separate visual captions from spoken text.

@@ -37,3 +37,6 @@ Bibliography, source records, research questions, and evidence notes.
 
 - [Veritasium rainbows: transcript and evidence](primary-sources/veritasium-rainbows.md)
 - [Wilson: Nobel lecture on the cloud method (1927)](primary-sources/wilson-cloud-chamber-1927.md)
+
+- [The Disappearing Spoon — book and chapters](books/the-disappearing-spoon.md)
+- [Gasoline blend and molecular structure reference](primary-sources/fuel-composition-reference.md)

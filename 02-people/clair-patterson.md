@@ -39,15 +39,7 @@ enrichment:
     longitude: -93.360277777778
     precision: 0.00027777777777778
     maps_url: https://www.google.com/maps?q=41.667222222222,-93.360277777778
-  media:
-    file: Clair-patterson.jpg-e1660456364696.jpg
-    source_url: https://commons.wikimedia.org/wiki/File:Clair-patterson.jpg-e1660456364696.jpg
-    original_url: https://upload.wikimedia.org/wikipedia/commons/3/30/Clair-patterson.jpg-e1660456364696.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-    license: Public domain
-    license_url: ''
-    credit: Unknown authorUnknown author
-    caption: Historical portrait or depiction of Clair Cameron Patterson
-    kind: historical depiction
+  media_note: "Portrait copyright under active review; see Caltech Archives source. No embedded portrait pending permission."
 ---
 
 # Clair Patterson
@@ -72,3 +64,7 @@ At the [University of Chicago](../08-places-and-maps/institutions/university-of-
 - [1956 paper source record](../09-research-and-sources/primary-sources/patterson-age-meteorites-earth-1956.md).
 - [Lead](../12-chemistry-and-elements/elements/lead.md) and [leaded gasoline](../05-technologies/leaded-gasoline.md).
 - [Veritasium study guide](../01-learning-paths/veritasium/thomas-midgley-leaded-fuel.md).
+
+### Portrait rights review (2026-12-24)
+
+The [previous Commons portrait](https://commons.wikimedia.org/wiki/File:Clair-patterson.jpg-e1660456364696.jpg) was nominated for deletion on 2026-11-23 owing to uncertain copyright and dating; the earlier public-domain claim is not reliable enough for reuse. [Caltech Archives portrait record](https://digital.archives.caltech.edu/collections/Images/CCP145.5-1/) and [Caltech historical account with laboratory photos](https://www.caltech.edu/about/news/getting-lead-out-47935) establish visual provenance, but open reuse permission was not confirmed. Link to these, not a copied or embedded image.

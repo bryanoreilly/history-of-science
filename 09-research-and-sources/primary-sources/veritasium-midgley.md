@@ -30,3 +30,7 @@ All links below were inspected 2026-12-23 at the indicated access level.
 - [EPA ozone-depleting substances](https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances): UV decomposition and chlorine/bromine chemistry; [EPA lead in air](https://www.epa.gov/lead/lead-air): ongoing aviation emissions.
 
 [Learning guide](../../01-learning-paths/veritasium/thomas-midgley-leaded-fuel.md)
+
+## Listening-summary backfill (2026-12-23)
+
+Reopened the Sum.video timestamped transcript (24:57; ending 24:54). Rechecked [WHO: Lead poisoning and health](https://www.who.int/en/news-room/fact-sheets/detail/lead-poisoning-and-health) (health consequences and lack of known safe blood-lead concentration) and [EPA: Information on ozone and ozone depletion](https://www.epa.gov/ozone-layer-protection/information-ozone-and-ozone-depletion) and [Ozone-depleting substances](https://www.epa.gov/ozone-layer-protection/ozone-depleting-substances) (three-atom ozone, UV shielding, stratospheric chemical destruction). Historical and chemistry claims use the existing cited evidence above. Original narrative; no new historical locations asserted.

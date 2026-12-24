@@ -43,3 +43,7 @@ Bibliography, source records, research questions, and evidence notes.
 - [Carbon reference](primary-sources/carbon-reference.md)
 
 - [Chemical foundations reference](primary-sources/chemical-foundations-reference.md)
+
+## General history of science reading
+
+- [DK — The Science Book: Big Ideas Simply Explained](books/dk-the-science-book.md)

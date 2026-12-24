@@ -50,6 +50,8 @@
 
 ## High-Quality Synthesis
 
+- DK. *The Science Book: Big Ideas Simply Explained*. Reference edition: DK Publishing, 2014, ISBN 9781465419651. [Source record and edition notes](books/dk-the-science-book.md).
+
 ## General Educational Material
 
 - CrashCourse. "The New Astronomy: Crash Course History of Science #13." YouTube, uploaded July 9, 2018. https://youtube.com/watch?v=-FYvy3_egHw

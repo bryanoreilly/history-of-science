@@ -16,3 +16,7 @@ MIX-0001 Chemical mixture
 ```
 
 IDs should not be reused after deletion or major reclassification.
+
+## Additive first-release identifiers
+
+REL-#### identifies a reviewed relationship row, not an entity; EVT-#### identifies a historical event; NAR-#### identifies a **narrative candidate**, with a separate candidate stage (not a commitment to curriculum). See [relational records](relational-records.md) and [narrative model](../developer-roadmap/knowledge-architecture/narrative-model.md). CUR, SKL, EXR and SIM prefixes are reserved proposals only; no production curriculum or mastery schema yet.

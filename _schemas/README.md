@@ -11,3 +11,4 @@ These files define the lightweight structure for the repository. They are intent
 - [Learning-path visual links](learning-path-visual-links.md)
 
 - [Chemical compounds and mixtures](chemical-substances.md)
+- [Stable relationships and historical events](relational-records.md)

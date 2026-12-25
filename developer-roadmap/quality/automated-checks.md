@@ -1,0 +1,5 @@
+# Automated checks
+
+Existing build/CI: parse YAML, unique IDs and element numbers, internal referenced paths (limited), endpoints and predicates, source and coordinate presence, SQLite integrity/FK, mixture composition and cycle checks. v1 adds permanent REL conflict/duplicate validation, prerequisite cycles, explicit historical event references/roles and narrative anchor/stage checks, dashboard queue generation and bounded candidates. Legacy source/geo completeness is not universally enforced.
+
+Next: changed-only Markdown anchor/link validation, schema and evidence item validation, ID retirement ledger, source normalization and locator/rights checks, explicit linked-person/place fields for non-DK intake, coordinate precision and Maps agreement, prerequisite completeness and scalable graph checks, computational exercise tests, independent scientific/historical review. External health and drift checks should be non-blocking where network access is transient. No auto-merge when introduced blocking errors or ambiguous identities exist.

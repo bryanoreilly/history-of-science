@@ -1,0 +1,7 @@
+# Intake and validation
+
+Phone recollection, book page, video link or topic → resolve source identity, exact URL/edition/video ID and access → resolve canonical IDs/aliases/types → retrieve actual source and corroborate → create an original listening summary when evidence permits → add linked people, concepts, experiments, mathematics, materials, technologies, places and source records → map only evidence-backed relations, prerequisites and event roles → validate → isolated PR → approved merge → separately authorized Atlas rebuild.
+
+For YouTube verify transcript/caption provider, access, timestamps and completeness or explicitly record the gap; don't invent viewing or reproduce transcripts. For books record provided pages and don't assert unseen chapters. Distinguish personal progress from editorial status. For every relevant person or place link canonical record or mark pending; don't force irrelevant associations. Supply concise change ledger with base/head, IDs reused/added, evidence and unresolved gaps.
+
+Initial QA: YAML, identifiers, edge endpoints, duplicate rows/IDs, FK and integrity, prerequisite cycles, event refs and role/gaps, coverage metrics. Remaining work: all changed link anchors, named entity recognition with review, source locator completeness, coordinate/map agreement and external URL health. Baseline warnings should be reviewed, new blocking errors stop release.

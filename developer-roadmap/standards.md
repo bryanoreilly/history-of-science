@@ -30,3 +30,11 @@ Follow [external IDs schema](../_schemas/external-identifiers.md). External iden
 ## Curator routing
 
 Use scoped guides in learning paths, people and elements; the existing knowledge-engineering workflow covers concepts, experiments, technologies, mathematics and places until specialist skills are expanded. Selective adoption of scientific skills, not a multi-agent framework, is the default.
+
+## December 25 extensions
+
+- [Research and evidence guidelines](research-and-evidence/research-guidelines.md): source/access, named biographies, geography and source quality.
+- [Relational architecture](knowledge-architecture/relational-identifiers.md) and [historical events](knowledge-architecture/historical-events.md): additive ID and validation contracts.
+- [Narrative model](knowledge-architecture/narrative-model.md): provisional workshops and bounded suggestions.
+- [Knowledge health](quality/knowledge-health.md): coverage metrics, not truth or completion scores.
+- [Curriculum and progress](curriculum/learning-design.md), [visualization](visualization/interactive-models.md) and [Atlas design](atlas-design/interface-architecture.md): early standards, not completed production systems.

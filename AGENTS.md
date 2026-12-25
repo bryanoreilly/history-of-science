@@ -7,3 +7,6 @@
 - Run `python -m unittest discover -s tools/atlas-index/tests -v` and `python tools/atlas-index/build.py` before review. Review warnings, changed paths/links and source evidence; do not claim coverage outside tested scope. Generated snapshots do not alter canonical Markdown.
 - Use the existing HoS learning-intake, knowledge-engineering, biography-enrichment, GitHub review and Atlas sync skills where available. Routine changes go via reviewed PR and validation; honor user authorization for major infrastructure, private data, publishing, credentials or automation separately. No force pushes or unrelated changes.
 - Keep the roadmap status and evidence accurate. Do not install external skills or run downloaded automation without inspection and authorization.
+
+- New relationship claims: consult [_schemas/relational-records.md](_schemas/relational-records.md), reserve REL IDs, preserve existing IDs, use compatible predicates and explicit evidence. Events require validated participants/places/source IDs or documented geographic gaps. View generated health metrics as coverage indicators, not fact verification.
+- For educational work, use [.agents/skills/hos-curriculum-design/SKILL.md](.agents/skills/hos-curriculum-design/SKILL.md). Narrative candidates remain provisional; never infer curriculum acceptance or personal mastery.

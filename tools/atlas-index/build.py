@@ -17,7 +17,7 @@ IDENT = re.compile(r"^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*-\d+$")
 EDGE = re.compile(r"^\s*([A-Z][A-Z0-9-]*-\d+)\s*\|")
 LINK = re.compile(r"(?<!!)\[[^\]\n]+\]\(([^)\s]+)(?:\s+[\"'][^)]*[\"'])?\)")
 EXPECTED = {"person":"PER", "discovery":"CON", "experiment":"EXP", "technology":"TEC",
-            "mathematics":"MAT", "place":"PLC", "source":"SRC", "element":"ELM", "compound":"CMP", "mixture":"MIX", "connection-tree":"CT"}
+            "mathematics":"MAT", "place":"PLC", "source":"SRC", "element":"ELM", "compound":"CMP", "mixture":"MIX", "connection-tree":"CT", "historical-event":"EVT", "narrative":"NAR"}
 STATUSES = {"stub","developing","reviewed","well-sourced"}
 
 def dump(value):
@@ -97,6 +97,31 @@ def build(root, destination, revision=None):
             issue(errors,rel,"Element ID/atomic number mismatch")
         docs[ident]={"id":ident,"name":name,"type":typ,"status":status,"path":rel,"metadata":meta,"front":m[1],"body":src[m.end():],"line_offset":src[:m.end()].count("\n")}
         by_path[rel]=ident
+    # Additive record types: validate explicit references; no inference from prose.
+    def refs(d, key, expected=None, required=False):
+        val=d["metadata"].get(key, [])
+        if not isinstance(val,list) or (required and not val) or any(not isinstance(i,str) or i not in docs or (expected and docs[i]["type"]!=expected) for i in val):
+            issue(errors,d["path"],f"Invalid {key} reference(s)")
+            return []
+        if len(val)!=len(set(val)): issue(errors,d["path"],f"Duplicate {key} reference")
+        return val
+    for ident,d in docs.items():
+        m=d["metadata"]
+        if d["type"]=="historical-event":
+            refs(d,"participants","person")
+            refs(d,"related_ids")
+            refs(d,"source_ids","source", required=True)
+            if not m.get("event_kind") or not m.get("date") or m.get("date_precision") not in {"day","month","year","range","approximate","unknown"} or m.get("date_certainty") not in {"established","approximate","disputed","traditional","unknown"}:
+                issue(errors,d["path"],"Event requires date, precision, certainty and kind")
+            places=m.get("places",[])
+            if not isinstance(places,list) or any(not isinstance(p,dict) or not isinstance(p.get("place_id"),str) or docs.get(p.get("place_id"),{}).get("type")!="place" or not isinstance(p.get("role"),str) or not p["role"].strip() for p in places):
+                issue(errors,d["path"],"Invalid event place/role")
+            if not places and not m.get("place_gap"):
+                issue(errors,d["path"],"Event requires known place or documented gap")
+        if d["type"]=="narrative":
+            refs(d,"anchor_ids",required=True)
+            if m.get("narrative_stage") not in {"candidate","prototype","curated","retired"}:
+                issue(errors,d["path"],"Narrative stage must be explicit; curriculum is separate")
     mixture_graph={}
     for ident,d in docs.items():
         m=d["metadata"]; rel=d["path"]; typ=d["type"]
@@ -194,18 +219,37 @@ def build(root, destination, revision=None):
                     db.execute("INSERT OR IGNORE INTO media VALUES (?,?,?,?,?,?,?,?,?)",(ident,*[media.get(k) for k in ("file","source_url","original_url","license","license_url","credit","caption","kind")]))
         # Only explicit five-column relationship rows become semantic edges.
         # Ordinary Markdown hyperlinks are separate cross references, not claims.
+        stable_rows={}
+        semantic_ids={}
         for ident,d in docs.items():
             rel=d["path"]
             for n,line in enumerate(d["body"].splitlines(),d["line_offset"]+1):
                 if d["type"]=="connection-tree" and EDGE.match(line):
-                    parts=[v.strip() for v in line.split("|",4)]
+                    rid=None
+                    if re.match(r"^\s*REL-",line):
+                        all_parts=[v.strip() for v in line.split("|",5)]
+                        rid=all_parts.pop(0)
+                        if not re.fullmatch(r"REL-\d{4,}",rid) or rid in docs:
+                            issue(errors,rel,f"Invalid permanent relationship ID {rid}");continue
+                        parts=all_parts
+                    else: parts=[v.strip() for v in line.split("|",4)]
                     if len(parts)!=5 or not all(parts): issue(errors,rel,f"Malformed relationship at line {n}");continue
                     a,p,b,evidence,citation=parts
                     if a not in docs or b not in docs or p not in terms:
                         issue(errors,rel,f"Unresolved relationship at line {n}: {a} {p} {b}");continue
                     citation_id=citation if citation in docs else None
                     if IDENT.fullmatch(citation) and citation_id is None: issue(warnings,rel,f"Unresolved source ID {citation}")
-                    key="edge-"+hashlib.sha256(dump(parts).encode()).hexdigest()
+                    key=rid or "edge-"+hashlib.sha256(dump(parts).encode()).hexdigest()
+                    if rid:
+                        if rid in stable_rows and stable_rows[rid]!=parts:
+                            issue(errors,rel,f"Conflicting permanent relationship ID {rid}");continue
+                        stable_rows[rid]=parts
+                        triple=(a,p,b)
+                        if triple in semantic_ids and semantic_ids[triple]!=rid:
+                            issue(errors,rel,f"Multiple stable IDs for same directed assertion {triple}");continue
+                        semantic_ids[triple]=rid
+                    # Legacy rows remain compatible, but must not duplicate an ID-assigned assertion.
+
                     db.execute("INSERT OR IGNORE INTO relationships VALUES (?,?,?,?,?,?,?)",(key,a,p,b,evidence,citation,citation_id))
                     db.execute("INSERT OR IGNORE INTO relationship_origins VALUES (?,?,?)",(key,rel,n))
                 for href in LINK.findall(line):
@@ -218,6 +262,21 @@ def build(root, destination, revision=None):
                         db.execute("INSERT OR IGNORE INTO cross_references VALUES (?,?,?,?)",(ident,by_path[target_rel],href,n))
                     elif not target.exists() and target.suffix.lower()==".md":
                         issue(warnings,rel,f"Unresolved Markdown path: {href}")
+        for a,p,b in semantic_ids:
+            if db.execute("SELECT count(*) FROM relationships WHERE source_id=? AND predicate=? AND target_id=? AND edge_key LIKE 'edge-%'",(a,p,b)).fetchone()[0]:
+                issue(errors,"relationships",f"Legacy and permanent IDs duplicate assertion {a} {p} {b}")
+        prereq={}
+        for a,b in db.execute("SELECT source_id,target_id FROM relationships WHERE predicate='requires-knowledge-of'"):
+            prereq.setdefault(a,[]).append(b)
+        active,done=set(),set()
+        def prerequisite_cycle(node):
+            if node in active:
+                issue(errors,"relationships",f"Prerequisite cycle at {node}");return
+            if node in done: return
+            active.add(node)
+            for child in prereq.get(node,[]): prerequisite_cycle(child)
+            active.remove(node);done.add(node)
+        for node in prereq: prerequisite_cycle(node)
         for namespace,value,ids in db.execute("SELECT namespace,value,group_concat(DISTINCT entity_id) FROM external_identifiers GROUP BY namespace,value HAVING count(DISTINCT entity_id)>1 ORDER BY namespace,value"):
             issue(warnings,"external_identifiers",f"Shared identity {namespace}:{value} — review {ids}; not automatically merged")
         db.commit()
@@ -228,12 +287,14 @@ def build(root, destination, revision=None):
         manifest={"schema_version":2,"source_commit":revision,"markdown_files_scanned":len(paths),"counts":counts,
                   "types":dict(db.execute("SELECT type,count(*) FROM entities GROUP BY type")),"integrity":integrity,
                   "foreign_key_errors":foreign_errors,"errors":errors,"warnings":warnings,
-                  "scope":"Numbered directories and root Markdown; templates and schemas excluded from entities. Explicit connection-tree rows only; hyperlinks are separate; anchors not validated."}
+                  "scope":"Numbered directories and root Markdown; templates and schemas excluded from entities. Explicit connection-tree rows only; hyperlinks are separate; anchors not validated.","features":["stable-rel-v1","event-v1","narrative-prototype-v1","knowledge-health-v1"]}
         payload={"manifest":manifest}
         for table in ("entities","relationship_details","cross_references","dates","locations","media","entity_labels","external_identifiers"):
             columns="id,type,name,path,status,metadata_json" if table=="entities" else "*"
             payload[table]=[dict(row) for row in db.execute(f"SELECT {columns} FROM {table} ORDER BY 1,2")]
         for record in payload["entities"]: record["metadata"]=json.loads(record.pop("metadata_json"))
+        payload["knowledge_health"]=health(payload)
+        payload["narrative_candidates"]=narrative_candidates(payload)
         db.close()
         (stage/"manifest.json").write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+"\n")
         (stage/"atlas-index.json").write_text(json.dumps(payload,ensure_ascii=False,separators=(",",":"))+"\n")
@@ -245,6 +306,76 @@ def build(root, destination, revision=None):
                 (stage/fn).replace(destination/fn)
             (destination/"validation-failed.json").unlink(missing_ok=True)
     return manifest
+
+def health(payload):
+    """Deterministic coverage indicators, not judgments of scientific truth."""
+    records={r["id"]:r for r in payload["entities"]}
+    edges=payload["relationship_details"]
+    links=payload["cross_references"]
+    people={i for i,r in records.items() if r["type"]=="person"}
+    places={i for i,r in records.items() if r["type"]=="place"}
+    sources={i for i,r in records.items() if r["type"]=="source"}
+    outgoing={}
+    for e in links: outgoing.setdefault(e["source_id"],set()).add(e["target_id"])
+    dk=[r for r in records.values() if isinstance(r["metadata"].get("dk"),dict)]
+    credited={}
+    missing=[]
+    for r in dk:
+        for p in r["metadata"]["dk"].get("credited_people",[]):
+            name=p.get("name","")
+            linked=p.get("person_id") in people and p.get("person_id") in outgoing.get(r["id"],set())
+            credited.setdefault(name,set()).add(bool(linked))
+            if not linked: missing.append({"id":r["id"],"name":name})
+    credited_count=len(credited)
+    linked_names=sum(v=={True} for v in credited.values())
+    locs=payload["locations"]
+    mapped=[l for l in locs if l.get("maps_url")]
+    maps=[{"id":l["entity_id"],"name":l["name"],"kind":l["kind"]} for l in locs if not l.get("maps_url")]
+    selected=[r for r in records.values() if r["type"]=="learning-path-entry" and r["status"]!="stub"]
+    def coverage(items,targets):
+        return sum(bool(outgoing.get(r["id"],set())&targets) for r in items)
+    events=[r for r in records.values() if r["type"]=="historical-event"]
+    stable=[e for e in edges if e["edge_key"].startswith("REL-")]
+    def metric(id,label,n,d,description,queue=None):
+        return {"id":id,"label":label,"numerator":n,"denominator":d,"description":description,"queue":queue or []}
+    return {"metrics":[
+        metric("dk-biographies","DK featured people linked",linked_names,credited_count,"Unique names with all DK credits resolving to an actual biography link; not biography completeness.",missing),
+        metric("maps","Sourced coordinates with map URLs",len(mapped),len(locs),"Indexed location rows with explicit map URLs; not verification of destination accuracy.",maps),
+        metric("stable-rel","Permanent relationship IDs",len(stable),len(edges),"Explicit relationship rows with REL IDs; existing hash-key rows remain compatible."),
+        metric("learning-people","Non-stub learning entries linking people",coverage(selected,people),len(selected),"Navigation coverage indicator; not proof a biography is needed on every entry.",[{"id":r["id"],"name":r["name"]} for r in selected if not outgoing.get(r["id"],set())&people]),
+        metric("learning-places","Non-stub learning entries linking places",coverage(selected,places),len(selected),"Navigation coverage; some topics have no material location.",[{"id":r["id"],"name":r["name"]} for r in selected if not outgoing.get(r["id"],set())&places]),
+        metric("learning-sources","Non-stub learning entries linking source records",coverage(selected,sources),len(selected),"Canonical source links only; does not count web citations or assess claims.",[{"id":r["id"],"name":r["name"]} for r in selected if not outgoing.get(r["id"],set())&sources]),
+        metric("event-places","Events with a declared place",sum(bool(r["metadata"].get("places")) for r in events),len(events),"Declared place role, not exact site proof.")
+    ],"unmeasured":["Claim-level citation sufficiency","Unmarked people and places in prose","Prerequisite completeness","External map-link accuracy","Exercise solution validation","Live GitHub/Atlas freshness beyond pinned commit"]}
+
+def narrative_candidates(payload):
+    """Bounded deterministic two-hop exploration of explicit evidence rows.
+    Trails are suggestions, never inferred transitive historical assertions.
+    """
+    by={r["id"]:r for r in payload["entities"]}
+    edges=payload["relationship_details"]
+    adjacent={}
+    for e in edges:
+        if not e["evidence"] or not e["citation"]: continue
+        for i in (e["source_id"],e["target_id"]): adjacent.setdefault(i,[]).append(e)
+    result=[]
+    for r in by.values():
+        if r["type"]!="narrative": continue
+        anchors=r["metadata"].get("anchor_ids",[])
+        if not isinstance(anchors,list): continue
+        found={}
+        for a in anchors:
+            for e in adjacent.get(a,[]):
+                found[e["edge_key"]]=e
+        direct=list(found.values())
+        for e in direct:
+            for node in (e["source_id"],e["target_id"]):
+                for other in adjacent.get(node,[]):
+                    found.setdefault(other["edge_key"],other)
+        # Prioritize direct and specific relations; order remains deterministic.
+        sorted_edges=sorted(found.values(),key=lambda e:(e["edge_key"] not in {x["edge_key"] for x in direct},e["predicate"]=="connected-to",e["edge_key"]))[:24]
+        result.append({"id":r["id"],"stage":r["metadata"].get("narrative_stage"),"anchor_ids":anchors,"candidate_edges":sorted_edges,"total_candidates":len(found),"limit":24})
+    return result
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

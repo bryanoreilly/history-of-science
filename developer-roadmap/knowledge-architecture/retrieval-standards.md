@@ -1,0 +1,5 @@
+# Retrieval and indexing
+
+Canonical Markdown is the source of truth; SQLite/FTS5, JSON, health metrics, source links, event views and narrative candidates are generated on a pinned approved commit. Use exact IDs, aliases, external identifiers and scoped type filters first; bounded FTS fallback; use typed adjacency for historical assertions and incoming/outgoing Markdown links for navigation. Read only selected source records and direct evidence; never ask an LLM to scan the whole repository merely to find an ID.
+
+Build deterministically; compare manifests and validate foreign keys, duplicate IDs, schema, coordinates, source links and prerequisite cycles. Last known good snapshot must survive a failed build. Benchmark exact-ID, alias, source, location, two-hop graph and prerequisite lookup using median/p95 latency, result recall, context bytes read and test queries; measure before optimizing. Incremental index, source cache and semantic retrieval remain planned, not installed. Record provenance, freshness and provider limits; avoid unbounded API or browser requests.

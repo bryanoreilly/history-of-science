@@ -1,0 +1,3 @@
+# Atlas interface architecture
+
+Atlas is a public read-only prototype over pinned approved Markdown/index artifacts; not a canonical editor. Preserve overview, chemistry, timeline, map, graph, knowledge explorer, learning companion and audio. Development contains Roadmap, Knowledge health, Research guidelines, Narrative workshop and design/curriculum/visualization standards. Prototype candidates are not finished curriculum. Link record IDs to details and existing canonical sources. Show coordinate source and precision, explicit or derived Google Maps link for sourced coordinates, and gaps. Expose no private progress, credentials or writer permissions.

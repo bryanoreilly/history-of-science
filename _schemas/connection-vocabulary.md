@@ -61,3 +61,11 @@ source-id | relationship | target-id | evidence | source
 - `modeled-by`: The target equation or model makes a prediction about the source under stated conditions.
 - `transported-by-diffusion`: The source species is transported by diffusion in the cited setting.
 - `used-with-material`: The target is the host or working material for the stated application. Name its role in the evidence.
+
+## Knowledge-engine v1 additions
+
+- `experimentally-confirmed`: A specific experiment supplies evidence for the target claim within the stated conditions.
+- `requires-knowledge-of`: Pedagogical dependency from learning topic to prerequisite, not a historical causal relationship.
+- `occurred-at`: Event to historically associated place; preserve role, precision and evidence.
+
+Prefer the optional stable six-column REL row in [relational records](relational-records.md). Legacy five-column rows continue unchanged.

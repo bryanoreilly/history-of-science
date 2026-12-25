@@ -57,7 +57,7 @@
       "status": "partial",
       "summary": "Preserve canonical IDs; index existing enrichment Wikidata QIDs and optional external IDs. Flag duplicate claims, never merge automatically.",
       "evidence": "_schemas/external-identifiers.md; tools/atlas-index",
-      "next": "Backfill missing element/person/place/source identifiers with verified attribution; model qualifiers and prerequisite edges later."
+      "next": "Stable REL v1 and event pilot; migrate legacy rows in place, refine qualifiers and evidence."
     },
     {
       "id": "KE-06",
@@ -65,7 +65,7 @@
       "status": "partial",
       "summary": "Extend existing SQLite/FTS5 prototype with bounded command-line lookup, evidence-backed relations, backlinks, source records and ID audit.",
       "evidence": "tools/atlas-index/query.py",
-      "next": "Benchmark versus selective search; incremental index and optional semantic retrieval remain future work."
+      "next": "Bounded narrative discovery/coverage queries; benchmark actual retrieval and consider incremental index."
     },
     {
       "id": "KE-07",
@@ -73,7 +73,7 @@
       "status": "partial",
       "summary": "Portable research routing and indexed lookup skills; scoped instructions for learning paths, people and elements; reuse five existing HoS skills.",
       "evidence": "AGENTS.md; .agents/skills/; scoped AGENTS.md",
-      "next": "Expand specialized concept, geography, technology, mathematics, citation and Atlas curator workflows as needed."
+      "next": "Curriculum-design skill and standards added; expand scoped curator workflows and review learning outcomes."
     },
     {
       "id": "KE-08",
@@ -81,7 +81,7 @@
       "status": "partial",
       "summary": "Codify identity, source, chronology, geography, units, uncertainty, graph, freshness, copyright, security and regression policies.",
       "evidence": "developer-roadmap/standards.md",
-      "next": "Machine-enforce more of these rules gradually with baseline-aware validation."
+      "next": "Research/evidence, architecture, curriculum, progress and visualization standards; enforce claim/location gaps gradually."
     },
     {
       "id": "KE-09",
@@ -89,7 +89,7 @@
       "status": "partial",
       "summary": "Existing GitHub Actions builds and tests SQLite; regression tests include lookup and external-ID behavior.",
       "evidence": "tools/atlas-index/tests; .github/workflows/atlas-index.yml",
-      "next": "Add strict changed-only link and anchor checks, citation/measurement/graph checks and separate non-blocking external health jobs."
+      "next": "REL/event/narrative validation, prerequisite cycle checks and health coverage; strengthen changed-only citation/link/geo checks."
     },
     {
       "id": "KE-10",
@@ -113,7 +113,7 @@
       "status": "partial",
       "summary": "Roadmap and categorized resource explorer; static snapshot from approved commit.",
       "evidence": "Science Atlas; developer-roadmap/",
-      "next": "Verify deployment separately; future incremental sync, richer prerequisite/timeline/map queries and measured retrieval improvements."
+      "next": "Knowledge health and narrative workshop, guidance and design docs; verify deployment separately, future incremental sync."
     }
   ],
   "phases": [
@@ -146,6 +146,163 @@
       "title": "6 · Science Atlas integration",
       "status": "partial",
       "detail": "Static explorer and roadmap; keep publication separate. Future query graphs and unattended sync require design and authorization."
+    }
+  ],
+  "philosophy": "Collect knowledge systematically. Connect it accurately. Tell it compellingly. Teach it progressively. Reinforce it through application.",
+  "architecture_layers": [
+    "Canonical scientific knowledge",
+    "Evidence-backed relations and historical events",
+    "Narrative discovery and workshop",
+    "Reviewed curriculum and assessments",
+    "Portable Atlas experience"
+  ],
+  "development_documents": [
+    {
+      "title": "Knowledge architecture",
+      "path": "knowledge-architecture/README.md",
+      "section": "architecture"
+    },
+    {
+      "title": "Relational identifiers",
+      "path": "knowledge-architecture/relational-identifiers.md",
+      "section": "architecture"
+    },
+    {
+      "title": "Historical events",
+      "path": "knowledge-architecture/historical-events.md",
+      "section": "architecture"
+    },
+    {
+      "title": "Narrative discovery",
+      "path": "knowledge-architecture/narrative-model.md",
+      "section": "architecture"
+    },
+    {
+      "title": "Retrieval standards",
+      "path": "knowledge-architecture/retrieval-standards.md",
+      "section": "architecture"
+    },
+    {
+      "title": "Loose domain board",
+      "path": "knowledge-architecture/domain-board.md",
+      "section": "architecture"
+    },
+    {
+      "title": "Research guidelines",
+      "path": "research-and-evidence/research-guidelines.md",
+      "section": "research"
+    },
+    {
+      "title": "Claim-level provenance",
+      "path": "research-and-evidence/claim-provenance.md",
+      "section": "research"
+    },
+    {
+      "title": "Intake and validation",
+      "path": "research-and-evidence/intake-and-validation.md",
+      "section": "research"
+    },
+    {
+      "title": "Learning design",
+      "path": "curriculum/learning-design.md",
+      "section": "curriculum"
+    },
+    {
+      "title": "Academic benchmarks",
+      "path": "curriculum/academic-benchmarks.md",
+      "section": "curriculum"
+    },
+    {
+      "title": "Exercise standards",
+      "path": "curriculum/exercise-standards.md",
+      "section": "curriculum"
+    },
+    {
+      "title": "Learner progress and retention",
+      "path": "curriculum/mastery-and-retention.md",
+      "section": "curriculum"
+    },
+    {
+      "title": "Interactive models",
+      "path": "visualization/interactive-models.md",
+      "section": "visualization"
+    },
+    {
+      "title": "Rendering standards",
+      "path": "visualization/rendering-standards.md",
+      "section": "visualization"
+    },
+    {
+      "title": "Model validation",
+      "path": "visualization/model-validation.md",
+      "section": "visualization"
+    },
+    {
+      "title": "Knowledge health",
+      "path": "quality/knowledge-health.md",
+      "section": "quality"
+    },
+    {
+      "title": "Automated checks",
+      "path": "quality/automated-checks.md",
+      "section": "quality"
+    },
+    {
+      "title": "Atlas interface architecture",
+      "path": "atlas-design/interface-architecture.md",
+      "section": "design"
+    },
+    {
+      "title": "Design decisions",
+      "path": "atlas-design/design-decisions.md",
+      "section": "design"
+    },
+    {
+      "title": "Migration strategy",
+      "path": "atlas-design/migration-strategy.md",
+      "section": "design"
+    }
+  ],
+  "implementation_priorities": [
+    {
+      "title": "Knowledge health",
+      "status": "partial",
+      "detail": "Generated coverage indicators and queues; extend to claim evidence, prerequisites, name/place and remote freshness checks."
+    },
+    {
+      "title": "Relational architecture",
+      "status": "partial",
+      "detail": "Stable REL pilot, historical event contract and narrative suggestions; expand evidence qualifiers and retrofit legacy edges in place."
+    },
+    {
+      "title": "Research and QA",
+      "status": "partial",
+      "detail": "Research and intake standards, event/REL/prerequisite and narrative tests; expand citation, link, biography and location checks."
+    },
+    {
+      "title": "Retrieval",
+      "status": "partial",
+      "detail": "Existing deterministic bounded index; benchmark performance and recall, then consider incremental/cached retrieval."
+    },
+    {
+      "title": "Release pipeline",
+      "status": "partial",
+      "detail": "Pinned rebuild and CI; improve regression coverage and separate authorized sync; no scheduler yet."
+    },
+    {
+      "title": "Curriculum",
+      "status": "partial",
+      "detail": "Provisional narrative workshops, learning design and original optics exercises; curate and test learning outcomes."
+    },
+    {
+      "title": "Visualization",
+      "status": "partial",
+      "detail": "Model families, responsive rendering and validation standards; build tested lightweight pilots before advanced models."
+    },
+    {
+      "title": "Personalized learning",
+      "status": "planned",
+      "detail": "Four provisional progress dimensions; private learner data, mastery and social experience require further workshop."
     }
   ]
 }

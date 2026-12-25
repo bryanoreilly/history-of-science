@@ -58,3 +58,7 @@ python tools/atlas-index/query.py route "Disappearing Spoon"
 ```
 
 Exact IDs, names, labels and external identifiers are preferred; escaped FTS terms provide fallback. The related command separates explicit evidence-backed typed edges from Markdown cross-references, and sources returns linked canonical source records (not every external URL). Index schema v2 derives external identifiers from existing enrichment QIDs and optional `external_ids`; conflicting or shared identities are warnings, not automatic merges. No canonical schema migration is required. Source routing uses the registry without a database or network. Rebuild after changes (HEAD freshness is checked for the default index, but uncommitted edits require explicit rebuild). See the [developer roadmap](../../developer-roadmap/README.md).
+
+## Additive knowledge-engine features
+
+Stable REL rows opt into a persistent edge_key; legacy hash rows are unchanged. Historical event and narrative records are canonical (with separate narrative stage); references and prerequisite cycles are validated. Export includes `knowledge_health` (explicit denominators, coverage descriptions and review queues) and `narrative_candidates` (bounded, original explicit evidence rows, direct and one additional hop, never inferred causal claims). The JSON is derived, and the schema remains compatible with existing SQLite readers. See [relational records](../../_schemas/relational-records.md) and [health dashboard](../../developer-roadmap/quality/knowledge-health.md).

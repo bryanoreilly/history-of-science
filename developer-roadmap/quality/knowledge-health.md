@@ -1,0 +1,5 @@
+# Knowledge health dashboard (v1)
+
+The index generates metrics for DK featured people with real biography links; indexed location rows with map URLs; permanent REL IDs; non-stub learning entries linking canonical people, places and source records; and events with declared place roles. Each includes numerator, denominator, interpretation and applicable review queue. No empty denominator is an achievement; show not applicable. No-link is a research cue, not proof of editorial failure. Missing map URL is not a coordinate verification problem by itself.
+
+Display pinned source commit and validation errors/warnings, counts and unresolved queues; distinguish baseline from current snapshot. Unmeasured: evidence sufficiency, named people/places not tagged, prerequisite completeness, external-link/map accuracy, exercise/solution validity, remote freshness until compared with current main. Add changed-only gates and coverage once measured. Don't advertise zero index errors as comprehensive fact-checking.
